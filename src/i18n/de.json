@@ -21,7 +21,7 @@
     "offline": "Sie sind offline. Bereits geöffnete Rechner funktionieren weiter.", "skip": "Zum Inhalt springen"
   },
   "dur": { "y": "{n} J.", "m": "{n} Mon." },
-  "units": { "yr": "Jahre", "mo": "Nr.", "%": "%" },
+  "units": { "hw": "Std./Woche", "yr": "Jahre", "mo": "Nr.", "%": "%" },
   "cats": {
     "ai": "KI & Technik", "energy": "Energie & E-Auto", "build": "Bau & Technik", "finance": "Private Finanzen", "edu": "Mathe, Lernen & Küche"
   },

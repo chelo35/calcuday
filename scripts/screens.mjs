@@ -6,14 +6,25 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const OUT = process.env.OUT || new URL('../reports/screens/', import.meta.url).pathname; fs.mkdirSync(OUT, { recursive: true });
 const DSF = +(process.env.DSF || 1);
 const srv = await serve(4175); const B = 'http://localhost:4175'; const b = await chromium.launch();
-const shots = [
+const SETS = {
+  step1: [
   ['home-desktop-light', '/', 1440, 900, 'light', false],
   ['home-mobile-dark', '/tr/', 390, 844, 'dark', false],
   ['mortgage-desktop-light', '/mortgage-calculator/', 1440, 900, 'light', true],
   ['mortgage-desktop-dark-compare', '/de/tilgungsrechner-sondertilgung/', 1440, 900, 'dark', 'compare'],
   ['mortgage-mobile-light', '/tr/konut-kredisi-hesaplama/', 390, 844, 'light', true],
   ['mortgage-mobile-dark', '/pt/simulador-financiamento-imobiliario/?method=linear', 390, 844, 'dark', false]
-];
+  ],
+  finance: [
+    ['rent-vs-buy-desktop-light', '/rent-vs-buy-calculator/', 1440, 900, 'light', true],
+    ['compound-interest-mobile-dark', '/tr/bilesik-faiz-hesaplama/', 390, 844, 'dark', true],
+    ['debt-payoff-desktop-dark', '/de/schulden-tilgen-rechner/', 1440, 900, 'dark', false],
+    ['salary-net-mobile-light', '/tr/brutten-nete-maas-hesaplama/', 390, 844, 'light', true],
+    ['inflation-desktop-light', '/pt/calculadora-inflacao/', 1440, 900, 'light', false],
+    ['home-desktop-dark', '/es/', 1440, 900, 'dark', false]
+  ]
+};
+const shots = SETS[process.env.SET || 'step1'];
 for (const [name, u, w, h, theme, full] of shots) {
   const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: DSF });
   await ctx.addInitScript((t) => localStorage.setItem('cd:theme', t), theme);

@@ -20,11 +20,13 @@
     if (f === 'pct') return new Intl.NumberFormat(loc, { style: 'percent', maximumFractionDigits: 1 }).format(v / 100);
     if (f === 'dur') {
       var m = Math.round(v), y = Math.floor(m / 12), r = m % 12, out = [];
-      if (y) out.push(ctx.dur.y.replace('{n}', y));
-      if (r || !y) out.push(ctx.dur.m.replace('{n}', r));
+      if (y) out.push(y === 1 && ctx.dur.y1 ? ctx.dur.y1 : ctx.dur.y.replace('{n}', y));
+      if (r || !y) out.push(r === 1 && ctx.dur.m1 ? ctx.dur.m1 : ctx.dur.m.replace('{n}', r));
       return out.join(' ');
     }
+    if (f === 'txt') return String(v);
     if (f === 'int') return String(Math.round(v));
+    if (f === 'num1') return new Intl.NumberFormat(loc, { maximumFractionDigits: 1 }).format(v);
     return new Intl.NumberFormat(loc, { maximumFractionDigits: 2 }).format(v);
   }
 
@@ -75,10 +77,10 @@
   var CH = { donut: donut, hbars: hbars, line: line };
 
   function render(res, S, ctx) {
-    if (res.error) return { error: true };
+    if (res.error) return { error: true, key: res.error };
     var kpis = res.kpis.map(function (k) {
-      var sub = k.sub ? tpl(S[k.sub], k.subV != null ? fmt(k.subV, k.subF, ctx) : '') : '';
-      return '<div class="kpi' + (k.tone ? ' ' + k.tone : '') + '"><span class="kl">' + esc(S[k.k]) + '</span><b class="kv">' + esc(fmt(k.v, k.f, ctx)) + '</b><span class="ks">' + esc(sub) + '</span></div>';
+      var sub = k.sub ? tpl(S[k.sub], k.subV != null ? (k.subF === 'key' ? S[k.subV] : fmt(k.subV, k.subF, ctx)) : '') : '';
+      return '<div class="kpi' + (k.tone ? ' ' + k.tone : '') + '"><span class="kl">' + esc(S[k.k]) + '</span><b class="kv">' + esc(k.f === 'key' ? (S[k.v] || k.v) : fmt(k.v, k.f, ctx)) + '</b><span class="ks">' + esc(sub) + '</span></div>';
     }).join('');
     var charts = res.charts.map(function (c) {
       return '<figure class="chart' + (c.wide ? ' wide' : '') + '"><figcaption>' + esc(S[c.t]) + '</figcaption>' + CH[c.type](c, S, ctx) + '</figure>';
@@ -87,7 +89,7 @@
     if (res.table) {
       var t = res.table;
       table = '<table><thead><tr>' + t.cols.map(function (c) { return '<th scope="col">' + esc(S[c]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
-        t.rows.map(function (r) { return '<tr>' + r.map(function (v, i) { return (i ? '<td>' : '<th scope="row">') + esc(fmt(v, t.f[i], ctx)) + (i ? '</td>' : '</th>'); }).join('') + '</tr>'; }).join('') + '</tbody></table>';
+        t.rows.map(function (r) { return '<tr>' + r.map(function (v, i) { return (i ? '<td>' : '<th scope="row">') + esc(t.f[i] === 'key' ? (S[v] || v) : t.f[i] === 'txt' ? v : fmt(v, t.f[i], ctx)) + (i ? '</td>' : '</th>'); }).join('') + '</tr>'; }).join('') + '</tbody></table>';
     }
     return { kpis: kpis, charts: charts, table: table, tableTitle: res.table ? S[res.table.t] : '' };
   }

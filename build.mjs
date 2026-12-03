@@ -12,6 +12,10 @@ const json = (p) => JSON.parse(rd(p));
 const site = json('site.json');
 const L = Object.fromEntries(site.langs.map((l) => [l, json(`i18n/${l}.json`)]));
 const Core = require('./src/assets/core.js');
+for (const f of fs.existsSync(path.join(SRC, 'i18n/tools')) ? fs.readdirSync(path.join(SRC, 'i18n/tools')) : []) {
+  const id = f.replace(/\.json$/, ''), all = json(`i18n/tools/${f}`);
+  for (const l of site.langs) { L[l].t[id] = all[l]; L[l].slugs[id] = all[l].slug; }
+}
 const LIVE = fs.readdirSync(path.join(SRC, 'tools')).filter((f) => f.endsWith('.js')).map((f) => f.slice(0, -3));
 const TOOLS = Object.fromEntries(LIVE.map((id) => [id, require(`./src/tools/${id}.js`)]));
 const catOf = (id) => site.categories.find((c) => c.tools.includes(id));
@@ -205,33 +209,33 @@ for (const id of LIVE) {
   for (const lang of site.langs) {
     const t = L[lang], s = t.t[id], u = t.ui, doc = loadDoc(lang, id), cat = catOf(id);
     const pick = (def) => (def[lang] !== undefined ? def[lang] : def._);
-    const inputs = T.inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: pick(i.def) }));
+    const inputs = T.inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: pick(i.def), opt: i.optional || undefined }));
     const vals = Object.fromEntries(inputs.map((i) => [i.id, i.def]));
     const cur = vals.cur;
-    const S = { ...s.k, ...s.c, total: u.total };
+    const S = { ...s.k, ...s.c, ...(s.x || {}), total: u.total };
     const ctx = { locale: t.locale, lang, cur, dur: t.dur };
     const pre = Core.render(T.compute(vals), S, ctx);
+    const lab = (id) => s.l[id] || s.l[id.replace(/\d+$/, '')] || id;
     const field = (i) => {
-      const lab = esc(s.l[i.id]);
-      if (i.type === 'select') {
-        const opts = T.inputs.find((x) => x.id === i.id).options.map((o) => `<option value="${o}"${o === String(i.def) ? ' selected' : ''}>${esc(s.o[o] || o)}</option>`).join('');
-        return `<div class="field"><label for="f-${i.id}">${lab}</label><div class="ctl"><select id="f-${i.id}" name="${i.id}">${opts}</select></div></div>`;
-      }
       const src = T.inputs.find((x) => x.id === i.id);
+      const L1 = `<label for="f-${i.id}">${esc(lab(i.id))}</label>`;
+      if (i.type === 'select') {
+        const opts = src.options.map((o) => `<option value="${o}"${o === String(i.def) ? ' selected' : ''}>${esc(s.o[o] || o)}</option>`).join('');
+        return `<div class="field">${L1}<div class="ctl"><select id="f-${i.id}" name="${i.id}"${T.presets && src.id === 'preset' ? ' data-preset' : ''}>${opts}</select></div></div>`;
+      }
+      if (i.type === 'text') return `<div class="field">${L1}<div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" autocomplete="off" maxlength="40" value="${esc(i.def)}"></div></div>`;
       const unit = src.unit === 'cur' ? `<span class="u" data-cur>${cur}</span>` : src.unit ? `<span class="u">${esc(t.units[src.unit] || src.unit)}</span>` : '';
-      return `<div class="field"><label for="f-${i.id}">${lab}</label><div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" inputmode="decimal" autocomplete="off" value="${i.def}">${unit}</div></div>`;
+      return `<div class="field">${L1}<div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" inputmode="decimal" autocomplete="off" value="${i.def}">${unit}</div></div>`;
     };
-    const main = T.inputs.filter((i) => !i.group);
-    const early = T.inputs.filter((i) => i.group === 'early');
     const byId = Object.fromEntries(inputs.map((i) => [i.id, i]));
-    const fRow = (a, b) => `<div class="row2">${field(byId[a])}${field(byId[b])}</div>`;
+    const row = (r) => r.length === 1 ? field(byId[r[0]]) : `<div class="row${r.length}">${r.map((x) => field(byId[x])).join('')}</div>`;
+    const block = (b) => Array.isArray(b) ? row(b)
+      : b.card ? `<fieldset class="mini"><legend>${esc(lab(b.card))}</legend>${b.rows.map(row).join('')}</fieldset>`
+      : `<details class="grp"${b.closed ? '' : ' open'}><summary>${esc((s.g && s.g[b.g]) || s.group)}</summary>${b.rows.map(block).join('')}</details>`;
     const formHtml = `<form class="card inputs" id="cd-form" novalidate><h2>${esc(u.inputs)}</h2>
-${field(byId.amount)}${fRow('rate', 'ratePeriod')}${fRow('years', 'method')}
-<details class="grp" open><summary>${esc(s.group)}</summary>${field(byId.extra)}${fRow('lump', 'lumpMonth')}${field(byId.mode)}</details>
-${field(byId.cur)}
+${T.layout.map(block).join('\n')}
 <button class="btn" type="button" id="b-reset">${I.reset}${esc(u.reset)}</button>
 </form>`;
-    void main; void early;
     const toolbar = `<div class="bar">
 <button class="btn" type="button" id="b-compare" aria-pressed="false">${I.ab}${esc(u.compare)}</button>
 <button class="btn" type="button" id="b-voice" hidden>${I.mic}${esc(u.voiceFill)}</button>
@@ -269,7 +273,7 @@ ${field(byId.cur)}
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[cat.id], item: abs(base(lang)) + `#cat-${cat.id}` }, { '@type': 'ListItem', position: 3, name: t.tools[id], item: abs(p) }] },
       { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }
     ];
-    const toolBoot = { id, name: t.tools[id], cur, inputs: inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: i.def })), S };
+    const toolBoot = { id, name: t.tools[id], cur, inputs: inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: i.def, opt: i.opt })), S, presets: T.presets || null };
     const scripts = `<script>window.CD.tool=${JSON.stringify(toolBoot).replace(/</g, '\\u003c')}</script>
 <script src="/assets/tools/${id}.js?v=${V}" defer></script>
 <script src="/assets/ux.js?v=${V}" defer></script>`;

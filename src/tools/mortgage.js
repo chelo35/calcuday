@@ -48,6 +48,7 @@
       { id: 'mode', type: 'select', options: ['term', 'payment'], def: { _: 'term' }, group: 'early' },
       { id: 'cur', type: 'select', options: ['USD', 'EUR', 'GBP', 'TRY', 'BRL', 'MXN', 'CHF', 'CAD', 'AUD', 'INR'], def: { _: 'USD', de: 'EUR', fr: 'EUR', es: 'EUR', pt: 'BRL', tr: 'TRY' } }
     ],
+    layout: [['amount'], ['rate', 'ratePeriod'], ['years', 'method'], { g: 'early', rows: [['extra'], ['lump', 'lumpMonth'], ['mode']] }, ['cur']],
     simulate: simulate,
     compute: function (v) {
       var L = +v.amount, n = Math.round(+v.years * 12);

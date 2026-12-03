@@ -20,7 +20,7 @@
     cfg.inputs.forEach(function (i) {
       var el = form.elements[i.id], f = el.closest('.field');
       if (i.type === 'number') {
-        var n = parseNum(el.value);
+        var n = i.opt && String(el.value).trim() === '' ? 0 : parseNum(el.value);
         var bad = isNaN(n) || n < i.min || n > i.max;
         f.classList.toggle('bad', bad); el.setAttribute('aria-invalid', bad ? 'true' : 'false');
         if (bad) ok = false; v[i.id] = n;
@@ -35,7 +35,7 @@
     if (!v) { $('kpis').innerHTML = '<p class="msg" role="alert">' + ui.invalid + '</p>'; return; }
     d.querySelectorAll('[data-cur]').forEach(function (u) { u.textContent = v.cur; });
     var res = T.compute(v), c = ctx(v), out = CDCore.render(res, S, c);
-    if (out.error) { $('kpis').innerHTML = '<p class="msg" role="alert">' + ui.invalid + '</p>'; return; }
+    if (out.error) { $('kpis').innerHTML = '<p class="msg" role="alert">' + CDCore.esc(S[res.error] || ui.invalid) + '</p>'; return; }
     $('kpis').innerHTML = out.kpis; $('charts').innerHTML = out.charts;
     if ($('tbl-body')) $('tbl-body').innerHTML = out.table;
     last = { v: v, res: res, c: c };
@@ -81,7 +81,11 @@
     box.hidden = false;
     var rows = last.res.kpis.map(function (k, i) {
       var a = A.res.kpis[i]; if (!a || a.k !== k.k) return '';
-      var diff = k.v - a.v, cls = Math.abs(diff) < 1e-9 ? '' : ((diff > 0) === (k.k === 'kSaved') ? 'up' : 'down');
+      if (typeof k.v !== 'number' || typeof a.v !== 'number') {
+        var tx = function (x) { return typeof x.v === 'number' ? CDCore.fmt(x.v, x.f, last.c) : CDCore.esc(S[x.v] || x.v); };
+        return '<tr><th scope="row">' + CDCore.esc(S[k.k]) + '</th><td>' + tx(a) + '</td><td>' + tx(k) + '</td><td>–</td></tr>';
+      }
+      var diff = k.v - a.v, dir = k.up !== undefined ? k.up : (k.k === 'kSaved' ? 1 : -1), cls = Math.abs(diff) < 1e-9 || !dir ? '' : ((diff > 0) === (dir > 0) ? 'up' : 'down');
       return '<tr><th scope="row">' + CDCore.esc(S[k.k]) + '</th><td>' + CDCore.fmt(a.v, a.f, A.c) + '</td><td>' + CDCore.fmt(k.v, k.f, last.c) + '</td><td class="' + cls + '">' + (diff > 0 ? '+' : diff < 0 ? '−' : '') + CDCore.fmt(Math.abs(diff), k.f, last.c) + '</td></tr>';
     }).join('');
     $('cmp-body').innerHTML = '<table><thead><tr><th></th><th>' + ui.scenarioA + '</th><th>' + ui.scenarioB + '</th><th>' + ui.diff + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
@@ -169,6 +173,14 @@
     cfg.inputs.forEach(function (i) { form.elements[i.id].value = defs[i.id]; }); run();
   });
   $('recent-clear') && $('recent-clear').addEventListener('click', function () { CD.store.set(RK, '[]'); drawRecent(); });
+
+  /* country / scenario templates: a select[data-preset] fills the fields it lists */
+  form.querySelectorAll('select[data-preset]').forEach(function (sel) {
+    sel.addEventListener('change', function () {
+      var p = cfg.presets && cfg.presets[sel.value]; if (!p) return;
+      Object.keys(p).forEach(function (k) { if (form.elements[k]) form.elements[k].value = p[k]; });
+    });
+  });
 
   var deb; form.addEventListener('input', function () { clearTimeout(deb); deb = setTimeout(run, 120); });
   form.addEventListener('change', run);

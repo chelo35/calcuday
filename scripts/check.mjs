@@ -40,5 +40,22 @@ await p.click('#b-charts'); log(await p.isHidden('#charts'), 'charts hide'); awa
 await p.goto(B + '/tr/konut-kredisi-hesaplama/?amount=3000000&extra=10000', { waitUntil: 'networkidle' });
 log((await p.textContent('#kpis')).includes('3 yıl 10 ay') || (await p.textContent('#kpis')).includes('6 yıl 2 ay'), 'tr URL state restored + monthly-rate example: ' + (await p.textContent('.kpi:nth-child(4) .kv')));
 await p.fill('#f-amount', 'abc'); await p.waitForTimeout(300); log(await p.isVisible('.msg'), 'invalid input shows message');
+// finance group
+await p.goto(B + '/rent-vs-buy-calculator/', { waitUntil: 'networkidle' });
+log((await p.textContent('#kpis')).includes('$1,281,240'), 'rent-vs-buy en default: buy net worth $1,281,240');
+await p.goto(B + '/compound-interest-calculator/', { waitUntil: 'networkidle' });
+log((await p.textContent('.kpi .kv')).includes('$828,314'), 'compound en default: $828,314');
+await p.goto(B + '/debt-payoff-calculator/', { waitUntil: 'networkidle' });
+log((await p.textContent('#kpis')).includes('$528.76'), 'debt en default: avalanche saves $528.76');
+for (let i = 1; i <= 4; i++) await p.fill('#f-m' + i, '1'); await p.fill('#f-extra', '0'); await p.waitForTimeout(300);
+log((await p.textContent('#kpis')).includes('never'), 'debt: unpayable plan shows warning');
+for (let i = 1; i <= 5; i++) await p.fill('#f-b' + i, ''); await p.waitForTimeout(300);
+log((await p.textContent('#kpis')).includes('at least one debt'), 'debt: empty list shows hint');
+await p.goto(B + '/salary-calculator-gross-to-net/', { waitUntil: 'networkidle' });
+log((await p.textContent('.kpi .kv')).includes('$5,152'), 'salary en default: $5,152 net/month');
+await p.selectOption('#f-preset', 'de'); await p.waitForTimeout(300);
+log((await p.inputValue('#f-social')) === '21' && (await p.inputValue('#f-cur')) === 'EUR', 'salary: country template fills rates + currency');
+await p.goto(B + '/tr/enflasyon-hesaplama/', { waitUntil: 'networkidle' });
+log((await p.textContent('#kpis')).includes('2 yıl 8 ay'), 'inflation tr default: halves in 2 yıl 8 ay');
 await browser.close(); srv.close();
 console.log(fails ? `FAILED: ${fails}` : 'ALL CHECKS PASSED'); process.exit(fails ? 1 : 0);
