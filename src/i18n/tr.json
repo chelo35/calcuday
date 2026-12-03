@@ -20,8 +20,8 @@
     "notFoundTitle": "Sayfa bulunamadı", "notFoundText": "Bu sayfa yok ya da taşındı. Yukarıdaki aramayı kullanın veya ana sayfaya dönün.", "backHome": "Ana sayfaya dön",
     "offline": "Çevrimdışısınız. Daha önce açtığınız araçlar çalışmaya devam eder.", "skip": "İçeriğe geç"
   },
-  "dur": { "y": "{n} yıl", "m": "{n} ay" },
-  "units": { "hw": "saat/hafta", "yr": "yıl", "mo": ". ay", "%": "%" },
+  "dur": { "y": "{n} yıl", "m": "{n} ay", "h": "{n} sa", "min": "{n} dk" },
+  "units": { "hw": "saat/hafta", "yr": "yıl", "mo": ". ay", "%": "%", "min": "dk", "mons": "ay", "hmo": "saat/ay", "day": "günde", "dmo": "gün", "tok": "token" },
   "cats": {
     "ai": "Yapay Zekâ & Teknoloji", "energy": "Enerji & Elektrikli Araç", "build": "İnşaat & Mühendislik", "finance": "Bireysel Finans", "edu": "Matematik, Eğitim & Mutfak"
   },

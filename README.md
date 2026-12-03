@@ -22,15 +22,20 @@ Cloudflare Pages settings: **Build command** `node build.mjs` · **Output direct
 | `src/tools/{id}.js` | tool definition (inputs, defaults per language) + `compute()` – shared by build and browser |
 | `src/content/{lang}/{id}.md` | how-to, formula, example, tips, FAQ (sections `## key \| Heading`) |
 | `src/assets/` | `styles.css` (tokens, light/dark), `core.js` (formatting + SVG charts), `app.js` (theme, text/voice search, PWA), `ux.js` (URL state, recent, A/B compare, share, print, voice fill) |
+| `src/data/prices.json` | **the one place for AI model prices** (USD per 1M tokens, `updated` date shown on the page, also published at `/data/prices.json`) |
 | `src/static/` | icons and OG images (regenerate with `npm run images`) |
 
 ## Adding a tool
 
 1. `src/tools/<id>.js` with `inputs` and `compute(values)` returning `{ kpis[4], charts[], table }`.
-2. Add strings under `t.<id>` and a slug under `slugs.<id>` in all six `src/i18n/*.json`.
+2. Add `src/i18n/tools/<id>.json` with slug, labels, options, KPI and chart strings for all six languages.
 3. Write `src/content/<lang>/<id>.md` for all six languages.
 4. `npm test`.
 
 ## Ads
 
 Side rails (160×600) are in the markup but `hidden` and `display:none`. After AdSense approval set `ads.enabled: true` and fill `client`/slot ids in `src/site.json`; the rails then appear only at ≥1280px.
+
+## Updating AI prices
+
+Edit `src/data/prices.json` (rates per 1M tokens, optional `long` rate card above `over` tokens, `batch` multiplier), set `updated` to today and run `npm test`. Nothing else needs to change.

@@ -20,8 +20,8 @@
     "notFoundTitle": "Seite nicht gefunden", "notFoundText": "Diese Seite gibt es nicht oder sie wurde verschoben. Nutzen Sie die Suche oben oder gehen Sie zur Startseite.", "backHome": "Zur Startseite",
     "offline": "Sie sind offline. Bereits geöffnete Rechner funktionieren weiter.", "skip": "Zum Inhalt springen"
   },
-  "dur": { "y": "{n} J.", "m": "{n} Mon." },
-  "units": { "hw": "Std./Woche", "yr": "Jahre", "mo": "Nr.", "%": "%" },
+  "dur": { "y": "{n} J.", "m": "{n} Mon.", "h": "{n} Std.", "min": "{n} Min." },
+  "units": { "hw": "Std./Woche", "yr": "Jahre", "mo": "Nr.", "%": "%", "min": "Min.", "mons": "Monate", "hmo": "Std./Monat", "day": "pro Tag", "dmo": "Tage", "tok": "Token" },
   "cats": {
     "ai": "KI & Technik", "energy": "Energie & E-Auto", "build": "Bau & Technik", "finance": "Private Finanzen", "edu": "Mathe, Lernen & Küche"
   },

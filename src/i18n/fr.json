@@ -20,8 +20,8 @@
     "notFoundTitle": "Page introuvable", "notFoundText": "Cette page n’existe pas ou a été déplacée. Utilisez la recherche ci-dessus ou revenez à l’accueil.", "backHome": "Retour à l’accueil",
     "offline": "Vous êtes hors ligne. Les calculateurs déjà ouverts fonctionnent toujours.", "skip": "Aller au contenu"
   },
-  "dur": { "y1": "1 an", "m1": "1 mois", "y": "{n} ans", "m": "{n} mois" },
-  "units": { "hw": "h/sem.", "yr": "ans", "mo": "n°", "%": "%" },
+  "dur": { "y1": "1 an", "m1": "1 mois", "y": "{n} ans", "m": "{n} mois", "h": "{n} h", "min": "{n} min" },
+  "units": { "hw": "h/sem.", "yr": "ans", "mo": "n°", "%": "%", "min": "min", "mons": "mois", "hmo": "h/mois", "day": "par jour", "dmo": "jours", "tok": "tokens" },
   "cats": {
     "ai": "IA & Tech", "energy": "Énergie & VE", "build": "Construction & Ingénierie", "finance": "Finances perso", "edu": "Maths, Études & Cuisine"
   },

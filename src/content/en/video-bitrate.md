@@ -1,0 +1,48 @@
+---
+title: Video Bitrate & Storage Calculator – File Size, Upload Time | CalcuDay
+description: Turn a video or podcast bitrate into file size per minute and hour, upload time, storage needed over months and monthly delivery traffic. YouTube, streaming, ProRes and MP3 presets.
+h1: Video & Podcast Bitrate Storage Calculator
+lead: Bitrate decides everything that follows: how big each file is, how long the upload takes, how fast your drive or cloud bucket fills and how much traffic your audience pulls.
+---
+## how | How to use it
+1. Choose a format preset such as a YouTube 1080p upload or an MP3 podcast, or enter the video and audio bitrates from your encoder or camera settings.
+2. Add the length of one file, how many you publish per month and how often each is played or downloaded.
+3. Enter your upload speed and how long you keep the files. The cards show size, upload time, the final library and the monthly delivery traffic.
+
+## formula | The bitrate formula
+Bitrate is data per second, so size is bitrate multiplied by time. Network speeds use bits, storage uses bytes, and one byte has eight bits:
+
+```
+total bitrate (Mbps) = video Mbps + audio kbps ÷ 1000
+file size (GB)       = total Mbps × seconds ÷ 8 ÷ 1000 × 1.01
+upload time (s)      = file size (GB) × 8000 ÷ upload Mbps
+library (GB)         = file size × files per month × months
+traffic (GB/month)   = file size × files × plays per file
+```
+
+The 1% term covers container overhead (MP4, MOV, MP3 headers and indexes). Sizes use decimal units, as drive makers and cloud providers do: 1 GB = 1,000 MB.
+
+## example | Example: a channel with eight uploads a month
+A creator uploads **8 videos a month**, each **20 minutes** long, at the 1080p setting of **12 Mbps video plus 384 kbps audio**. Each file weighs **1.88 GB**, or 5.63 GB per hour of footage.
+
+On a **20 Mbps** upload line, each file takes about **13 minutes** to send. Keeping the masters for a year adds 15 GB a month and ends at **180 GB**. If every video gets 2,000 plays and you served them yourself, delivery would be **30 TB a month**; that is why platforms re-encode to lower bitrates for viewers.
+
+Switching to 4K at 45 Mbps makes each file 6.9 GB and the yearly archive 660 GB. A one-hour audio podcast at 128 kbps, by contrast, is only 58 MB.
+
+## tips | Tips for bitrate and storage
+- Upload at the platform’s recommended bitrate or a little above it; it re-encodes anyway, so a huge master only slows your upload.
+- Use H.265 or AV1 for archives. At equal quality they need roughly 30–50% less bitrate than H.264.
+- Speech podcasts sound clean at 96–128 kbps in MP3 or 64 kbps in AAC mono; music needs more.
+
+## faq | Bitrate questions
+### Why is my file a different size than calculated?
+Most encoders use variable bitrate, so busy scenes get more data and still scenes less. The calculator assumes the average bitrate you entered.
+
+### What is the difference between Mbps and MB/s?
+Mbps is megabits per second, MB/s is megabytes per second. Divide Mbps by eight: a 100 Mbps connection moves about 12.5 MB per second.
+
+### How do I find a video’s bitrate?
+Divide the file size by its length, or check the encoder settings. Media players such as VLC also show it under media information.
+
+### Does the upload time include slow-downs?
+No. It assumes your full line speed. Wi-Fi, other devices and server limits often add 10–30%.
