@@ -33,7 +33,11 @@
   function run() {
     var v = read();
     if (!v) { $('kpis').innerHTML = '<p class="msg" role="alert">' + ui.invalid + '</p>'; return; }
-    d.querySelectorAll('[data-cur]').forEach(function (u) { u.textContent = v.cur; });
+    d.querySelectorAll('[data-cur]').forEach(function (u) { u.textContent = v.cur || cfg.cur; });
+    form.querySelectorAll('select[data-preset]').forEach(function (sel) {
+      var p = cfg.presets && cfg.presets[sel.value];
+      if (p && p._u) Object.keys(p._u).forEach(function (k) { var e = form.querySelector('[data-u="' + k + '"]'); if (e) e.textContent = p._u[k]; });
+    });
     var res = T.compute(v), c = ctx(v), out = CDCore.render(res, S, c);
     if (out.error) { $('kpis').innerHTML = '<p class="msg" role="alert">' + CDCore.esc(S[res.error] || ui.invalid) + '</p>'; return; }
     $('kpis').innerHTML = out.kpis; $('charts').innerHTML = out.charts;
@@ -179,7 +183,7 @@
   form.querySelectorAll('select[data-preset]').forEach(function (sel) {
     sel.addEventListener('change', function () {
       var p = cfg.presets && cfg.presets[sel.value]; if (!p) return;
-      Object.keys(p).forEach(function (k) { if (form.elements[k]) form.elements[k].value = p[k]; });
+      Object.keys(p).forEach(function (k) { if (k.charAt(0) !== '_' && form.elements[k]) form.elements[k].value = p[k]; });
     });
   });
 

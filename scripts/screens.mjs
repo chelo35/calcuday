@@ -31,6 +31,17 @@ const SETS = {
     ['video-bitrate-desktop-light', '/fr/calculateur-debit-video-stockage/', 1440, 900, 'light', true],
     ['saas-metrics-mobile-light', '/es/calculadora-saas-churn-ltv-valoracion/', 390, 844, 'light', true],
     ['saas-metrics-desktop-dark', '/pt/calculadora-saas-churn-ltv-valuation/', 1440, 900, 'dark', false]
+  ],
+  energy: [
+    ['ev-vs-gas-desktop-light', '/ev-vs-gas-cost-calculator/', 1440, 900, 'light', true],
+    ['ev-vs-gas-desktop-dark-compare', '/tr/elektrikli-arac-benzinli-maliyet-karsilastirma/', 1440, 900, 'dark', 'compare-ev'],
+    ['ev-vs-gas-mobile-light', '/de/elektroauto-vs-benziner-kostenrechner/', 390, 844, 'light', true],
+    ['solar-roi-desktop-light', '/es/calculadora-rentabilidad-placas-solares/', 1440, 900, 'light', true],
+    ['solar-roi-mobile-dark', '/tr/gunes-paneli-geri-donus-hesaplama/', 390, 844, 'dark', true],
+    ['ac-btu-desktop-dark', '/fr/calculateur-btu-climatisation/', 1440, 900, 'dark', true],
+    ['ac-btu-mobile-light', '/tr/klima-btu-hesaplama/', 390, 844, 'light', true],
+    ['appliance-energy-desktop-light', '/pt/calculadora-consumo-energia-eletrodomesticos/', 1440, 900, 'light', true],
+    ['appliance-energy-mobile-dark', '/appliance-electricity-cost-calculator/', 390, 844, 'dark', true]
   ]
 };
 const shots = SETS[process.env.SET || 'step1'];
@@ -38,8 +49,9 @@ for (const [name, u, w, h, theme, full] of shots) {
   const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: DSF });
   await ctx.addInitScript((t) => localStorage.setItem('cd:theme', t), theme);
   const p = await ctx.newPage(); await p.goto(B + u, { waitUntil: 'networkidle' });
+  if (full === 'compare-ev') { await p.click('#b-compare'); await p.fill('#f-homeShare', '0'); await p.waitForTimeout(400); }
   if (full === 'compare') { await p.click('#b-compare'); await p.fill('#f-rate', '3.2'); await p.waitForTimeout(400); }
-  await p.screenshot({ path: `${OUT}${name}.png`, fullPage: full === true });
+  await p.screenshot({ path: `${OUT}${name}.png`, fullPage: full === true || full === 'compare-ev' });
   await ctx.close();
 }
 await b.close(); srv.close(); console.log('screens →', OUT);

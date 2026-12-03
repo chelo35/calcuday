@@ -73,17 +73,20 @@
   function line(ch, S, ctx) {
     var W = 600, H = 230, pl = 58, pr = 12, pt = 12, pb = 28;
     var all = []; ch.series.forEach(function (s) { all = all.concat(s.v); });
-    var max = Math.max.apply(null, all) || 1, n = ch.x.length;
-    var step = Math.pow(10, Math.floor(Math.log10(max))); var top = Math.ceil(max / step) * step; if (top / step > 6) step *= 2; top = Math.ceil(max / step) * step;
+    var max = Math.max(0, Math.max.apply(null, all)), min = Math.min(0, Math.min.apply(null, all)), n = ch.x.length;
+    if (max - min <= 0) max = 1;
+    var step = Math.pow(10, Math.floor(Math.log10(max - min))), top, bot;
+    var fit = function () { top = Math.ceil(max / step - 1e-9) * step; bot = Math.floor(min / step + 1e-9) * step; };
+    fit(); if ((top - bot) / step > 6) { step *= 2; fit(); }
     var X = function (i) { return pl + (n > 1 ? i / (n - 1) : 0.5) * (W - pl - pr); };
-    var Y = function (v) { return pt + (1 - v / top) * (H - pt - pb); };
+    var Y = function (v) { return pt + (top - v) / (top - bot) * (H - pt - pb); };
     var g = '';
-    for (var t = 0; t <= top + 1e-9; t += step) g += '<line class="grid" x1="' + pl + '" x2="' + (W - pr) + '" y1="' + Y(t).toFixed(1) + '" y2="' + Y(t).toFixed(1) + '"/><text class="ax" x="' + (pl - 6) + '" y="' + (Y(t) + 4).toFixed(1) + '" text-anchor="end">' + esc(fmt(t, ch.f === 'cur' ? 'curShort' : ch.af || 'cmp', ctx)) + '</text>';
+    for (var ti = 0, t = bot; t <= top + 1e-9; t = Math.round((bot + ++ti * step) * 1e6) / 1e6) g += '<line class="grid" x1="' + pl + '" x2="' + (W - pr) + '" y1="' + Y(t).toFixed(1) + '" y2="' + Y(t).toFixed(1) + '"/><text class="ax" x="' + (pl - 6) + '" y="' + (Y(t) + 4).toFixed(1) + '" text-anchor="end">' + esc(fmt(t, ch.f === 'cur' ? 'curShort' : ch.af || 'cmp', ctx)) + '</text>';
     var every = Math.max(1, Math.ceil(n / 8));
     ch.x.forEach(function (x, i) { if ((i % every === 0 && n - 1 - i >= every / 2 + 0.5) || i === n - 1) g += '<text class="ax" x="' + X(i).toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle">' + x + '</text>'; });
     var paths = ch.series.map(function (s, si) {
       var d = s.v.map(function (v, i) { return (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1); }).join('');
-      var area = si === ch.series.length - 1 ? '<path class="area c' + s.c + '" d="' + d + 'L' + X(n - 1).toFixed(1) + ' ' + Y(0) + 'L' + X(0) + ' ' + Y(0) + 'Z"/>' : '';
+      var area = si === ch.series.length - 1 ? '<path class="area c' + s.c + '" d="' + d + 'L' + X(n - 1).toFixed(1) + ' ' + Y(0).toFixed(1) + 'L' + X(0) + ' ' + Y(0).toFixed(1) + 'Z"/>' : '';
       return area + '<path class="ln c' + s.c + '" d="' + d + '"/>';
     }).join('');
     var legend = ch.series.map(function (s) { return '<li><i class="dot c' + s.c + '"></i>' + esc(S[s.k] || s.k) + '</li>'; }).join('');

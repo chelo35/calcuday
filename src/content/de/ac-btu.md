@@ -1,0 +1,44 @@
+---
+title: Klimaanlage berechnen – BTU, kW & Heizlast pro Raum | CalcuDay
+description: Wie viel Kühlleistung braucht ein Raum? Der Rechner ermittelt BTU/h und kW aus Fläche, Raumhöhe, Sonne, Dämmung und Personen und zeigt die Heizlast in Watt.
+h1: Klimaanlage & Heizlast für einen Raum berechnen
+lead: Ein zu kleines Split-Gerät läuft im Juli ununterbrochen, ein zu großes taktet ständig und entfeuchtet schlecht. Ermitteln Sie die passende Größe aus den Eigenschaften Ihres Raumes.
+---
+## how | So gehen Sie vor
+1. Wählen Sie metrische Einheiten und tragen Sie Grundfläche und Raumhöhe ein. Dachgeschosse mit hoher Decke haben mehr Luftvolumen.
+2. Beschreiben Sie den Raum: Sonneneinstrahlung, Dämmstandard, Sommerklima, Zahl der Personen und ob eine Küche dazugehört. Für die Heizlast geben Sie die Normaußentemperatur Ihres Ortes ein.
+3. Lesen Sie Kühllast und empfohlene Gerätegröße ab. Im Bereich „Betriebskosten“ sehen Sie, was die Kühlung pro Saison an Strom kostet.
+
+## formula | Berechnungsgrundlage
+Ausgangswert ist die Faustregel von 20 BTU/h je Quadratfuß bei 2,4 m Raumhöhe, das sind etwa 215 BTU/h oder 63 W je m²:
+
+```
+Raumlast   = m² × 215 × (Höhe ÷ 2,44) × (1 + Sonne + Dämmung + Klima)
+Personen   = + 600 BTU/h ab der dritten Person
+Küche      = + 4.000 BTU/h
+Heizlast W = Raumvolumen m³ × Verlustfaktor × (20 °C − Außentemperatur)
+```
+
+Ein schattiger Raum erhält −10 %, ein Südzimmer +10 %. 1 kW entspricht 3.412 BTU/h. Split-Geräte werden meist als 7.000, 9.000 oder 12.000 BTU/h verkauft, also rund 2, 2,6 oder 3,5 kW.
+
+## example | Beispiel: 20 m² Schlafzimmer
+Ein Schlafzimmer mit **20 m²** und **2,6 m** Deckenhöhe, normaler Sonne, mittlerer Dämmung und mildem Sommer braucht etwa **4.132 BTU/h** (1,2 kW). Das kleinste gängige Split-Gerät mit **7.000 BTU/h** reicht also gut aus.
+
+Bei der Normaußentemperatur von **−12 °C** beträgt die Heizlast rund **1.498 W**. Eine Klimaanlage mit Wärmepumpe kann den Raum in der Übergangszeit also vollständig beheizen.
+
+Läuft das Gerät **4 Stunden an 45 Tagen** mit einem COP von 4, verbraucht es etwa **38 kWh** und kostet bei 0,36 € je kWh rund **13,73 €** pro Sommer.
+
+## tips | Praxistipps
+- Außenliegender Sonnenschutz senkt die Kühllast stärker als jede Innenjalousie.
+- Wählen Sie bei Zwischengrößen das kleinere Inverter-Gerät. Es moduliert und arbeitet effizienter.
+- Mobile Monoblock-Geräte verlieren durch den Abluftschlauch viel Leistung. Planen Sie dort 30 % mehr ein.
+
+## faq | Häufige Fragen
+### Wie viel Watt Kühlleistung pro m² brauche ich?
+Für Wohnräume rechnet man 60–80 W je m², unter dem Dach oder bei großen Glasflächen bis 100 W.
+
+### Was bedeutet SEER oder COP?
+Der COP gibt an, wie viel Kälte pro Kilowattstunde Strom erzeugt wird. Moderne Split-Geräte erreichen saisonal 5 bis 7.
+
+### Brauche ich eine Genehmigung?
+Für das Außengerät können Mietvertrag, Eigentümergemeinschaft oder Bebauungsplan eine Zustimmung verlangen. Klären Sie das vor dem Kauf.
