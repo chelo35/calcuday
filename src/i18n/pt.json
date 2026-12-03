@@ -20,8 +20,8 @@
     "notFoundTitle": "Página não encontrada", "notFoundText": "Esta página não existe ou mudou de endereço. Use a busca acima ou volte ao início.", "backHome": "Voltar ao início",
     "offline": "Você está offline. As calculadoras abertas antes continuam funcionando.", "skip": "Pular para o conteúdo"
   },
-  "dur": { "y": "{n} anos", "m": "{n} meses" },
-  "units": { "yr": "anos", "mo": "nº", "%": "%" },
+  "dur": { "y1": "1 ano", "m1": "1 mês", "y": "{n} anos", "m": "{n} meses" },
+  "units": { "hw": "h/sem.", "yr": "anos", "mo": "nº", "%": "%" },
   "cats": {
     "ai": "IA e Tecnologia", "energy": "Energia e Carro elétrico", "build": "Construção e Engenharia", "finance": "Finanças pessoais", "edu": "Matemática, Estudo e Cozinha"
   },
