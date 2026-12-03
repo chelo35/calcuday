@@ -172,6 +172,15 @@ figcaption{font-weight:650;font-size:.95rem;margin-bottom:12px}
 .ln{fill:none;stroke:var(--c);stroke-width:2.5;stroke-linejoin:round}
 .area{fill:var(--c);opacity:.1}
 .cursor{stroke:var(--faint);stroke-dasharray:3 3}
+.diag svg{width:100%;max-width:560px;height:auto;display:block;margin:0 auto;overflow:visible}
+.dg-fill{fill:color-mix(in srgb,var(--c,var(--c1)) 16%,transparent);stroke:var(--c,var(--c1));stroke-width:2;stroke-linejoin:round}
+.dg-ln{fill:none;stroke:var(--c,var(--ink));stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.dg-dim{fill:none;stroke:var(--faint);stroke-width:1.2;stroke-dasharray:4 3}
+.dg-solid{fill:var(--c,var(--ink));stroke:none}
+.dg-ground{fill:none;stroke:var(--line);stroke-width:3}
+.dg-t{font-size:17px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.dg-t.b{font-weight:700;fill:var(--ink)}
+.dg-t.c1,.dg-t.c2,.dg-t.c3{fill:var(--c);font-weight:700}
 .tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:var(--bg);font-size:.8rem;padding:6px 10px;border-radius:8px;white-space:nowrap;transform:translateX(-50%)}
 .tbl{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
 .tbl>summary{cursor:pointer;padding:14px 16px;font-weight:650}

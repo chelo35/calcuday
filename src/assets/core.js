@@ -9,7 +9,12 @@
     if (f === 'txt' && v != null) return String(v);
     if (v == null || isNaN(v)) return '–';
     var loc = ctx.locale, k = String(f).indexOf(':');
-    if (k > 0) return fmt(v, f.slice(0, k), ctx) + '\u00a0' + f.slice(k + 1);
+    if (k > 0 && f.slice(0, k) === 'si') { /* SI prefix: 0.0021 A -> 2.1 mA */
+      var u0 = f.slice(k + 1), av = Math.abs(v), P = [[1e9, 'G'], [1e6, 'M'], [1e3, 'k'], [1, ''], [1e-3, 'm'], [1e-6, '\u00b5'], [1e-9, 'n']], e = P[3];
+      if (av) { e = P[P.length - 1]; for (var pi = 0; pi < P.length; pi++) if (av >= P[pi][0] * 0.9995) { e = P[pi]; break; } }
+      return new Intl.NumberFormat(loc, { maximumSignificantDigits: 4 }).format(v / e[0]) + '\u00a0' + e[1] + u0;
+    }
+    if (k > 0) return fmt(v, f.slice(0, k), ctx) + (f.charAt(k + 1) === '°' ? '' : '\u00a0') + f.slice(k + 1);
     if (f === 'cur' || f === 'curP') {
       if (f === 'curP') try { return new Intl.NumberFormat(loc, { style: 'currency', currency: ctx.cur, minimumFractionDigits: 2, maximumFractionDigits: Math.abs(v) < 1 ? 3 : 2 }).format(v); } catch (e) { return v.toFixed(3); }
       var big = Math.abs(v) >= 1000;
@@ -20,6 +25,7 @@
       try { return new Intl.NumberFormat(loc, { style: 'currency', currency: ctx.cur, notation: 'compact', maximumFractionDigits: 1 }).format(v); }
       catch (e) { return String(Math.round(v)); }
     }
+    if (f === 'pct2') return new Intl.NumberFormat(loc, { style: 'percent', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(v / 100);
     if (f === 'pct') return new Intl.NumberFormat(loc, { style: 'percent', maximumFractionDigits: 1 }).format(v / 100);
     if (f === 'dur') {
       var m = Math.round(v), y = Math.floor(m / 12), r = m % 12, out = [];
@@ -66,7 +72,7 @@
   function hbars(ch, S, ctx) {
     var max = Math.max.apply(null, ch.data.map(function (d) { return d.v; })) || 1;
     return '<div class="hbars" role="img" aria-label="' + esc(S[ch.t]) + '">' + ch.data.map(function (d) {
-      return '<div class="hb"><div class="hl"><span>' + esc(S[d.k] || d.k) + '</span><b>' + fmt(d.v, ch.f, ctx) + '</b></div><div class="ht"><i class="c' + d.c + '" style="width:' + Math.max(1, d.v / max * 100).toFixed(1) + '%"></i></div></div>';
+      return '<div class="hb"><div class="hl"><span>' + esc(d.kf ? fmt(d.kv, d.kf, ctx) : S[d.k] || d.k) + '</span><b>' + fmt(d.v, ch.f, ctx) + '</b></div><div class="ht"><i class="c' + d.c + '" style="width:' + Math.max(1, d.v / max * 100).toFixed(1) + '%"></i></div></div>';
     }).join('') + '</div>';
   }
 
@@ -94,7 +100,25 @@
     return '<div class="linec" data-chart="' + data + '"><svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(S[ch.t]) + '">' + g + paths + '<line class="cursor" y1="' + pt + '" y2="' + (H - pb) + '" x1="-9" x2="-9"/></svg><div class="tip" hidden></div><ul class="legend inline">' + legend + '</ul></div>';
   }
 
-  var CH = { donut: donut, hbars: hbars, line: line };
+  /* schematic drawings (stairs profile, roof section, circuit): tools return primitives, text is localized here */
+  function diagram(ch, S, ctx) {
+    var out = '', n = function (x) { return (+x).toFixed(1); };
+    ch.items.forEach(function (it) {
+      var c = it.c ? ' c' + it.c : '', cls = ' class="dg-' + (it.k || (it.p === 'poly' ? 'fill' : 'ln')) + c + '"';
+      if (it.p === 'poly') out += '<polygon' + cls + ' points="' + it.pts.map(function (q) { return n(q[0]) + ',' + n(q[1]); }).join(' ') + '"/>';
+      else if (it.p === 'line') out += '<line' + cls + ' x1="' + n(it.x1) + '" y1="' + n(it.y1) + '" x2="' + n(it.x2) + '" y2="' + n(it.y2) + '"/>';
+      else if (it.p === 'path') out += '<path' + cls + ' d="' + it.d + '"/>';
+      else if (it.p === 'circle') out += '<circle' + cls + ' cx="' + n(it.cx) + '" cy="' + n(it.cy) + '" r="' + n(it.r) + '"/>';
+      else if (it.p === 'text') {
+        var lb = it.s != null ? (S[it.s] != null ? S[it.s] : it.s) : '', val = it.v != null ? fmt(it.v, it.f, ctx) : null;
+        var txt = val == null ? lb : lb.indexOf('{v}') > -1 ? tpl(lb, val) : lb ? lb + ' ' + val : val;
+        out += '<text class="dg-t' + (it.b ? ' b' : '') + c + '" x="' + n(it.x) + '" y="' + n(it.y) + '" text-anchor="' + (it.a || 'middle') + '"' + (it.r ? ' transform="rotate(' + it.r + ' ' + n(it.x) + ' ' + n(it.y) + ')"' : '') + '>' + esc(txt) + '</text>';
+      }
+    });
+    return '<div class="diag"><svg viewBox="0 0 ' + ch.w + ' ' + ch.h + '" role="img" aria-label="' + esc(S[ch.t]) + '">' + out + '</svg></div>';
+  }
+
+  var CH = { donut: donut, hbars: hbars, line: line, diagram: diagram };
 
   function render(res, S, ctx) {
     if (res.error) return { error: true, key: res.error };

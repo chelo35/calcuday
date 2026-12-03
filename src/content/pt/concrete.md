@@ -1,0 +1,47 @@
+---
+title: Calculadora de concreto – m³, sacos e custo do concreto usinado | CalcuDay
+description: Calcule os metros cúbicos de concreto para laje, pilares redondos e escada, com margem de perda, quantidade de sacos de concreto pronto e comparação com o caminhão betoneira.
+h1: Calculadora de volume de concreto e sacos
+lead: Faltar concreto no meio da concretagem deixa uma junta fria; sobrar é dinheiro jogado fora. Informe cada peça da obra uma vez e veja o volume, os sacos e a forma mais barata de comprar.
+---
+## how | Como usar
+1. Preencha comprimento, largura e espessura do contrapiso ou da laje e, se houver, os pilares redondos e a escada. Deixe em zero o que não for usar.
+2. Escolha a margem de perda. De 5 a 10 % cobrem terreno irregular, respingos e o que fica grudado na betoneira.
+3. Informe o peso e o preço do saco e o valor do m³ do concreto usinado. Em «Traço na obra» aparecem cimento, areia, brita e água.
+
+## formula | Como é calculado
+Cada peça vira metros cúbicos e tudo é somado no final:
+
+```
+laje        = comprimento × largura × espessura
+pilar       = π × (diâmetro ÷ 2)² × altura × quantidade
+degrau      = espelho × piso ÷ 2 × largura
+laje rampa  = √(espelho² + piso²) × espessura × largura
+total       = (laje + pilares + escada) × (1 + perda)
+sacos       = total × 2.100 kg/m³ ÷ peso do saco
+cimento     = total × 350 kg/m³
+```
+
+O traço de referência usa por m³ 350 kg de cimento, 750 kg de areia, 1.150 kg de brita e 175 litros de água, algo próximo de um concreto de 25 MPa.
+
+## example | Exemplo: contrapiso, pilares e escada da varanda
+Um contrapiso de **5 × 4 m** com **12 cm** dá 2,40 m³. Quatro pilares de **30 cm** de diâmetro e **3 m** de altura somam 0,85 m³, e uma escada de **12 degraus** de 17,5 × 28 cm com 1 m de largura, mais 0,89 m³.
+
+No total são **4,14 m³** líquidos e **4,43 m³** com 7 % de perda. Em concreto ensacado seriam **372 sacos de 25 kg**, por volta de **R$ 8.184**. O mesmo volume de concreto usinado a R$ 550/m³ custa cerca de **R$ 2.434**.
+
+Se preferir virar o concreto na obra, conte com **31 sacos de cimento de 50 kg**, 3,3 t de areia, 5,1 t de brita e 775 litros de água.
+
+## tips | Dicas
+- Acima de 1 m³ o caminhão quase sempre sai mais barato. Pergunte pela taxa de carga mínima e pela bomba.
+- Confira a espessura em vários pontos: 2 cm a mais em 20 m² viram 0,4 m³ extras.
+- Saco pronto é prático para sapatas pequenas, chumbadores e lugares onde o caminhão não chega.
+
+## faq | Perguntas frequentes
+### Quantos sacos de concreto dão um metro cúbico?
+Cerca de 84 sacos de 25 kg ou 42 sacos de 50 kg.
+
+### Qual resistência de concreto usar em casa?
+A NBR 6118 pede no mínimo 20 MPa para concreto armado; em residências o mais comum é 25 MPa. O projeto estrutural define o valor final.
+
+### O que é a laje da rampa da escada?
+É a placa inclinada que sustenta os degraus. A espessura é medida perpendicular à inclinação, normalmente entre 10 e 15 cm.

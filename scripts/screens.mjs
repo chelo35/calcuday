@@ -42,6 +42,19 @@ const SETS = {
     ['ac-btu-mobile-light', '/tr/klima-btu-hesaplama/', 390, 844, 'light', true],
     ['appliance-energy-desktop-light', '/pt/calculadora-consumo-energia-eletrodomesticos/', 1440, 900, 'light', true],
     ['appliance-energy-mobile-dark', '/appliance-electricity-cost-calculator/', 390, 844, 'dark', true]
+  ],
+  build: [
+    ['concrete-desktop-light', '/tr/beton-hesaplama-torba/', 1440, 900, 'light', true],
+    ['concrete-mobile-dark', '/concrete-calculator-bags/', 390, 844, 'dark', true],
+    ['paint-tile-desktop-dark', '/de/farbe-tapete-fliesen-rechner/', 1440, 900, 'dark', true],
+    ['cable-size-mobile-light', '/tr/kablo-kesiti-gerilim-dusumu-hesaplama/', 390, 844, 'light', true],
+    ['cable-size-desktop-light', '/wire-size-voltage-drop-calculator/', 1440, 900, 'light', true],
+    ['ohms-law-desktop-light', '/pt/calculadora-lei-de-ohm/', 1440, 900, 'light', true],
+    ['ohms-law-mobile-dark', '/tr/ohm-kanunu-guc-hesaplama/', 390, 844, 'dark', true],
+    ['stairs-desktop-dark', '/es/calculadora-escaleras/', 1440, 900, 'dark', true],
+    ['stairs-mobile-light', '/tr/merdiven-basamak-hesaplama/', 390, 844, 'light', true],
+    ['roof-pitch-desktop-light', '/tr/cati-egimi-alan-hesaplama/', 1440, 900, 'light', true],
+    ['roof-pitch-mobile-dark', '/fr/calcul-pente-surface-toiture/', 390, 844, 'dark', true]
   ]
 };
 const shots = SETS[process.env.SET || 'step1'];
