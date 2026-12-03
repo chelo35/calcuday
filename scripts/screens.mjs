@@ -22,6 +22,15 @@ const SETS = {
     ['salary-net-mobile-light', '/tr/brutten-nete-maas-hesaplama/', 390, 844, 'light', true],
     ['inflation-desktop-light', '/pt/calculadora-inflacao/', 1440, 900, 'light', false],
     ['home-desktop-dark', '/es/', 1440, 900, 'dark', false]
+  ],
+  ai: [
+    ['llm-token-cost-desktop-light', '/llm-token-api-cost-calculator/', 1440, 900, 'light', true],
+    ['llm-token-cost-mobile-dark', '/tr/llm-token-api-maliyet-hesaplama/', 390, 844, 'dark', true],
+    ['gpu-vram-desktop-dark', '/de/gpu-vram-rechner-llm/', 1440, 900, 'dark', true],
+    ['gpu-vram-mobile-light', '/tr/gpu-vram-hesaplama-llm/', 390, 844, 'light', false],
+    ['video-bitrate-desktop-light', '/fr/calculateur-debit-video-stockage/', 1440, 900, 'light', true],
+    ['saas-metrics-mobile-light', '/es/calculadora-saas-churn-ltv-valoracion/', 390, 844, 'light', true],
+    ['saas-metrics-desktop-dark', '/pt/calculadora-saas-churn-ltv-valuation/', 1440, 900, 'dark', false]
   ]
 };
 const shots = SETS[process.env.SET || 'step1'];

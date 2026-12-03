@@ -248,3 +248,4 @@ a.tcard:hover{border-color:var(--accent);transform:translateY(-1px)}
   .tbl .scroll{max-height:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.out>.note{color:var(--muted);font-size:.84rem;margin:-6px 2px 0}

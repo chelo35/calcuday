@@ -34,6 +34,7 @@ for (const f of assetFiles) fs.copyFileSync(path.join(SRC, 'assets', f), path.jo
 fs.mkdirSync(path.join(DIST, 'assets/tools'), { recursive: true });
 for (const id of LIVE) fs.copyFileSync(path.join(SRC, 'tools', `${id}.js`), path.join(DIST, 'assets/tools', `${id}.js`));
 fs.cpSync(path.join(SRC, 'static'), DIST, { recursive: true });
+if (fs.existsSync(path.join(SRC, 'data'))) fs.cpSync(path.join(SRC, 'data'), path.join(DIST, 'data'), { recursive: true });
 
 // ---------- urls ----------
 const base = (lang) => (lang === site.defaultLang ? '/' : `/${lang}/`);
@@ -211,8 +212,8 @@ for (const id of LIVE) {
     const pick = (def) => (def[lang] !== undefined ? def[lang] : def._);
     const inputs = T.inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: pick(i.def), opt: i.optional || undefined }));
     const vals = Object.fromEntries(inputs.map((i) => [i.id, i.def]));
-    const cur = vals.cur;
-    const S = { ...s.k, ...s.c, ...(s.x || {}), total: u.total };
+    const cur = vals.cur || T.cur || 'USD';
+    const S = { ...(s.o || {}), ...s.k, ...s.c, ...(s.x || {}), total: u.total };
     const ctx = { locale: t.locale, lang, cur, dur: t.dur };
     const pre = Core.render(T.compute(vals), S, ctx);
     const lab = (id) => s.l[id] || s.l[id.replace(/\d+$/, '')] || id;
@@ -220,8 +221,8 @@ for (const id of LIVE) {
       const src = T.inputs.find((x) => x.id === i.id);
       const L1 = `<label for="f-${i.id}">${esc(lab(i.id))}</label>`;
       if (i.type === 'select') {
-        const opts = src.options.map((o) => `<option value="${o}"${o === String(i.def) ? ' selected' : ''}>${esc(s.o[o] || o)}</option>`).join('');
-        return `<div class="field">${L1}<div class="ctl"><select id="f-${i.id}" name="${i.id}"${T.presets && src.id === 'preset' ? ' data-preset' : ''}>${opts}</select></div></div>`;
+        const opts = src.options.map((o) => `<option value="${o}"${o === String(i.def) ? ' selected' : ''}>${esc(s.o[o] || (src.labels && src.labels[o]) || o)}</option>`).join('');
+        return `<div class="field">${L1}<div class="ctl"><select id="f-${i.id}" name="${i.id}"${T.presets && (src.id === 'preset' || src.preset) ? ' data-preset' : ''}>${opts}</select></div></div>`;
       }
       if (i.type === 'text') return `<div class="field">${L1}<div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" autocomplete="off" maxlength="40" value="${esc(i.def)}"></div></div>`;
       const unit = src.unit === 'cur' ? `<span class="u" data-cur>${cur}</span>` : src.unit ? `<span class="u">${esc(t.units[src.unit] || src.unit)}</span>` : '';
@@ -248,6 +249,7 @@ ${T.layout.map(block).join('\n')}
 </div>`;
     const outHtml = `<div class="out"><h2 class="sr">${esc(u.results)}</h2>${toolbar}
 <div class="kpis" id="kpis" aria-live="polite">${pre.kpis}</div>
+<p class="note" id="res-note"${pre.note ? '' : ' hidden'}>${pre.note}</p>
 <section class="card cmp" id="cmp" hidden aria-live="polite"><p class="note">${esc(u.compareHint)}</p><div class="tbl-wrap" id="cmp-body"></div></section>
 <div class="charts-h"><h2>${esc(u.results)}</h2><button class="btn" type="button" id="b-charts" aria-expanded="true" aria-controls="charts">${I.chart}<span>${esc(u.hideChart)}</span></button></div>
 <div class="charts" id="charts">${pre.charts}</div>
@@ -273,7 +275,7 @@ ${T.layout.map(block).join('\n')}
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[cat.id], item: abs(base(lang)) + `#cat-${cat.id}` }, { '@type': 'ListItem', position: 3, name: t.tools[id], item: abs(p) }] },
       { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }
     ];
-    const toolBoot = { id, name: t.tools[id], cur, inputs: inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: i.def, opt: i.opt })), S, presets: T.presets || null };
+    const toolBoot = { id, name: t.tools[id], cur, inputs: inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: i.def, opt: i.opt })), S, presets: T.presets || null, data: T.data || undefined };
     const scripts = `<script>window.CD.tool=${JSON.stringify(toolBoot).replace(/</g, '\\u003c')}</script>
 <script src="/assets/tools/${id}.js?v=${V}" defer></script>
 <script src="/assets/ux.js?v=${V}" defer></script>`;

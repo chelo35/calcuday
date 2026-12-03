@@ -1,0 +1,27 @@
+{
+  "updated": "2026-12-03",
+  "unit": "USD per 1M tokens, standard (pay-as-you-go) API rates",
+  "notes": "cache = price of cached input (cache hit). long = higher rate card once the prompt exceeds `over` tokens. batch = multiplier for the batch API (DeepSeek: off-peak hours). DeepSeek rates are the peak-hour rates.",
+  "sources": [
+    "https://openai.com/api/pricing/",
+    "https://www.anthropic.com/pricing",
+    "https://ai.google.dev/gemini-api/docs/pricing",
+    "https://api-docs.deepseek.com/quick_start/pricing"
+  ],
+  "models": [
+    { "id": "gpt-6.2-astra", "name": "GPT-6.2 Astra", "vendor": "OpenAI", "in": 8, "cache": 0.4, "out": 40, "ctx": 1050000, "batch": 0.5 },
+    { "id": "gpt-6.2-sol", "name": "GPT-6.2 Sol", "vendor": "OpenAI", "in": 2, "cache": 0.1, "out": 10, "ctx": 1050000, "batch": 0.5 },
+    { "id": "gpt-6.1-terra", "name": "GPT-6.1 Terra", "vendor": "OpenAI", "in": 1, "cache": 0.05, "out": 5, "ctx": 1050000, "batch": 0.5 },
+    { "id": "gpt-6-luna", "name": "GPT-6 Luna", "vendor": "OpenAI", "in": 0.1, "cache": 0.01, "out": 0.5, "ctx": 1050000, "batch": 0.5 },
+    { "id": "gpt-5.4-mini", "name": "GPT-5.4 mini", "vendor": "OpenAI", "in": 0.75, "cache": 0.075, "out": 4.5, "ctx": 400000, "batch": 0.5 },
+    { "id": "claude-fable-5-2", "name": "Claude Fable 5.2", "vendor": "Anthropic", "in": 8, "cache": 0.2, "out": 40, "ctx": 1000000, "batch": 0.5 },
+    { "id": "claude-opus-5-5", "name": "Claude Opus 5.5", "vendor": "Anthropic", "in": 4, "cache": 0.2, "out": 20, "ctx": 1000000, "batch": 0.5 },
+    { "id": "claude-sonnet-5-5", "name": "Claude Sonnet 5.5", "vendor": "Anthropic", "in": 2, "cache": 0.1, "out": 10, "ctx": 1000000, "batch": 0.5 },
+    { "id": "claude-haiku-5-5", "name": "Claude Haiku 5.5", "vendor": "Anthropic", "in": 0.1, "cache": 0.01, "out": 0.5, "ctx": 1000000, "batch": 0.5, "long": { "over": 100000, "in": 0.5, "cache": 0.05, "out": 2.5 } },
+    { "id": "gemini-3.1-pro", "name": "Gemini 3.1 Pro", "vendor": "Google", "in": 2, "cache": 0.2, "out": 12, "ctx": 1000000, "batch": 0.5, "long": { "over": 200000, "in": 4, "cache": 0.4, "out": 18 } },
+    { "id": "gemini-3.5-flash", "name": "Gemini 3.5 Flash", "vendor": "Google", "in": 1.5, "cache": 0.15, "out": 9, "ctx": 1000000, "batch": 0.5 },
+    { "id": "gemini-3.1-flash-lite", "name": "Gemini 3.1 Flash-Lite", "vendor": "Google", "in": 0.25, "cache": 0.025, "out": 1.5, "ctx": 1000000, "batch": 0.5 },
+    { "id": "deepseek-v4-pro", "name": "DeepSeek V4 Pro", "vendor": "DeepSeek", "in": 1.32, "cache": 0.044, "out": 3.96, "ctx": 1000000, "batch": 0.5 },
+    { "id": "deepseek-flash", "name": "DeepSeek V4.1 Flash", "vendor": "DeepSeek", "in": 0.3, "cache": 0.006, "out": 1.2, "ctx": 1000000, "batch": 0.5 }
+  ]
+}

@@ -38,6 +38,7 @@
     if (out.error) { $('kpis').innerHTML = '<p class="msg" role="alert">' + CDCore.esc(S[res.error] || ui.invalid) + '</p>'; return; }
     $('kpis').innerHTML = out.kpis; $('charts').innerHTML = out.charts;
     if ($('tbl-body')) $('tbl-body').innerHTML = out.table;
+    var nt = $('res-note'); if (nt) { nt.innerHTML = out.note; nt.hidden = !out.note; }
     last = { v: v, res: res, c: c };
     writeURL(v); renderCompare(); bindTips(); queueSave(v, res, c);
   }
