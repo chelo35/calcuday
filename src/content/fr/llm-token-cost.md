@@ -27,7 +27,7 @@ Chaque réponse lit **3 000 tokens** et en écrit **800**. Avec **2 000 requête
 
 Avec Claude Sonnet 5.5 (2 $ en entrée, 10 $ en sortie par million), une requête coûte 0,014 $, soit **840 $ par mois** et **14 $ les 1 000 requêtes**. La sortie ne représente qu’un cinquième des tokens mais **57,1 % de la facture**.
 
-Mettre la moitié du prompt en cache ramène le total à **669 $** ; le mode batch le divise par deux, à **420 $**. La même charge coûterait environ 1 680 $ avec Opus 5.5 et 42 $ avec les plus petits modèles, GPT-6 Luna et Claude Haiku 5.5 étant à égalité.
+Mettre la moitié du prompt en cache ramène le total à **669 $** ; le mode batch le divise par deux, à **420 $**. La même charge coûterait environ 1 680 $ avec Opus 5.5 et seulement 34,20 $ avec le modèle le moins cher, Ministral 3 8B.
 
 ## tips | Conseils pour réduire la facture
 - Raccourcissez d’abord les réponses : un token de sortie économisé vaut trois à six tokens d’entrée.

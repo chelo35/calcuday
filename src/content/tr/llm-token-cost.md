@@ -27,7 +27,7 @@ Her yanıt **3.000 girdi token’ı** okuyup **800 token** yazıyor. **Günde 1.
 
 Claude Sonnet 5.5’te (milyon token başına girdi 2 $, çıktı 10 $) bir istek 0,014 $ tutar; ay toplamı **420 $**, yani **1.000 istek başına 14 $**. Çıktı token’ların yalnızca beşte biri olduğu hâlde faturanın **%57,1’ini** oluşturur.
 
-Prompt’un yarısı önbellekten gelirse ay **334,50 $**’a iner; batch API ile **210 $** olur. Aynı yük Opus 5.5’te yaklaşık 840 $, en küçük modellerde ise 21 $ tutar (GPT-6 Luna ile Claude Haiku 5.5 başa baş).
+Prompt’un yarısı önbellekten gelirse ay **334,50 $**’a iner; batch API ile **210 $** olur. Aynı yük Opus 5.5’te yaklaşık 840 $, en ucuz model Ministral 3 8B’de ise yalnızca 17,10 $ tutar.
 
 ## tips | Faturayı düşürmenin yolları
 - Önce çıktıyı kısaltın; kısa ve yapılandırılmış yanıt isteyin. Tasarruf edilen her çıktı token’ı üç ila altı girdi token’ına bedeldir.

@@ -27,7 +27,7 @@ Jede Antwort liest **3.000 Eingabe-Token** und schreibt **800 Token**. Bei **2.0
 
 Mit Claude Sonnet 5.5 (2 $ Eingabe / 10 $ Ausgabe je Million) kostet eine Anfrage 0,014 $, der Monat also **840 $** – **14 $ je 1.000 Anfragen**. Die Ausgabe macht nur ein Fünftel der Token aus, aber **57,1 % der Kosten**.
 
-Liegt die Hälfte des Prompts im Cache, sinkt der Betrag auf **669 $**; per Batch-API halbiert er sich auf **420 $**. Dieselbe Last kostet mit Opus 5.5 rund 1.680 $ und mit den kleinsten Modellen nur 42 $ (GPT-6 Luna und Claude Haiku 5.5 gleichauf).
+Liegt die Hälfte des Prompts im Cache, sinkt der Betrag auf **669 $**; per Batch-API halbiert er sich auf **420 $**. Dieselbe Last kostet mit Opus 5.5 rund 1.680 $ und mit dem günstigsten Modell, Ministral 3 8B, nur 34,20 $.
 
 ## tips | So sparen Sie Token-Kosten
 - Kürzen Sie zuerst die Antworten. Ein eingespartes Ausgabe-Token wiegt drei bis sechs Eingabe-Token auf.
