@@ -1,8 +1,8 @@
 ---
-title: LLM Token ve API Maliyeti Hesaplama – OpenAI, Claude, Gemini, DeepSeek | CalcuDay
+title: LLM Token ve API Maliyeti Hesaplama – OpenAI, Claude, Gemini, Grok, DeepSeek | CalcuDay
 description: İstek başına token ve trafikten aylık yapay zekâ API faturanızı hesaplayın. GPT, Claude, Gemini ve DeepSeek fiyatlarını önbellek ve batch indirimiyle yan yana karşılaştırın.
 h1: Yapay Zekâ LLM Token & API Maliyet Hesaplayıcı
-lead: Tipik bir isteği ve ne sıklıkla çalıştığını tarif edin; araç aynı iş yükünü OpenAI, Anthropic, Google ve DeepSeek’in 14 güncel modelinde fiyatlasın. Faturayı model seçmeden önce görün.
+lead: Tipik bir isteği ve ne sıklıkla çalıştığını tarif edin; araç aynı iş yükünü OpenAI, Anthropic, Google, xAI, Mistral, Alibaba, DeepSeek, Amazon ve Meta’nın 32 güncel modelinde fiyatlasın. Faturayı model seçmeden önce görün.
 ---
 ## how | Nasıl kullanılır?
 1. Kullanmayı düşündüğünüz modeli seçin; bir isteğin gönderdiği token’ları (talimat, belge, sohbet geçmişi) ve yanıt olarak dönen token’ları girin.

@@ -1,8 +1,8 @@
 ---
-title: LLM-Token- & API-Kostenrechner – OpenAI, Claude, Gemini, DeepSeek | CalcuDay
+title: LLM-Token- & API-Kostenrechner – OpenAI, Claude, Gemini, Grok, DeepSeek | CalcuDay
 description: Berechnen Sie die monatlichen KI-API-Kosten aus Token pro Anfrage und Anfragevolumen. GPT, Claude, Gemini und DeepSeek im direkten Preisvergleich, inklusive Cache- und Batch-Rabatt.
 h1: KI-LLM Token- & API-Kostenrechner
-lead: Beschreiben Sie eine typische Anfrage und wie oft sie läuft. Der Rechner bepreist genau diese Last für 14 aktuelle Modelle von OpenAI, Anthropic, Google und DeepSeek – bevor die erste Rechnung kommt.
+lead: Beschreiben Sie eine typische Anfrage und wie oft sie läuft. Der Rechner bepreist genau diese Last für 32 aktuelle Modelle von OpenAI, Anthropic, Google, xAI, Mistral, Alibaba, DeepSeek, Amazon und Meta – bevor die erste Rechnung kommt.
 ---
 ## how | So funktioniert es
 1. Wählen Sie Ihr Modell und tragen Sie ein, wie viele Token eine Anfrage hineinschickt (Systemprompt, Dokumente, Verlauf) und wie viele als Antwort zurückkommen.

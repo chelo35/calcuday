@@ -60,7 +60,7 @@ log((await p.textContent('#kpis')).includes('2 yıl 8 ay'), 'inflation tr defaul
 // AI & tech group
 await p.goto(B + '/llm-token-api-cost-calculator/', { waitUntil: 'networkidle' });
 log((await p.textContent('.kpi .kv')).includes('$840.00'), 'llm en default: Sonnet 5.5 3000/800 × 60k req → $840.00/month');
-log((await p.$$('#charts .hbars .hb')).length === 14 && (await p.textContent('#res-note')).includes('2026-12-03'), 'llm: 14-model bar chart + dated price note');
+log((await p.$$('#charts .hbars .hb')).length === 32 && (await p.textContent('#res-note')).includes('2026-12-03'), 'llm: 32-model bar chart + dated price note');
 await p.fill('#f-cached', '50'); await p.waitForTimeout(300);
 log((await p.textContent('.kpi .kv')).includes('$669.00'), 'llm: 50% cache → $669.00');
 await p.selectOption('#f-mode', 'batch'); await p.fill('#f-cached', '0'); await p.waitForTimeout(300);
