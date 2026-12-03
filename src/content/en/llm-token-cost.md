@@ -27,7 +27,7 @@ Each answer reads **3,000 input tokens** (instructions plus the conversation) an
 
 On Claude Sonnet 5.5 ($2 in / $10 out) one request costs $0.014, so the month comes to **$840**, or **$14 per 1,000 requests**. Output is only a fifth of the tokens but **57.1% of the bill**, because it is five times dearer per token.
 
-Caching half of the prompt drops the month to **$669**; batch pricing halves it to **$420**. The same traffic would cost about $1,680 on Opus 5.5 and $42 on the cheapest small models (GPT-6 Luna and Claude Haiku 5.5 tie).
+Caching half of the prompt drops the month to **$669**; batch pricing halves it to **$420**. The same traffic would cost about $1,680 on Opus 5.5 and only $34.20 on the cheapest model, Ministral 3 8B.
 
 ## tips | Tips to cut the bill
 - Trim output first. Ask for short, structured answers; every saved output token is worth 3–6 input tokens.

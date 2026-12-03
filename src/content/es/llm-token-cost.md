@@ -27,7 +27,7 @@ Cada respuesta lee **3.000 tokens de entrada** y escribe **800**. Con **2.000 pe
 
 Con Claude Sonnet 5.5 (2 $ de entrada y 10 $ de salida por millón), cada petición cuesta 0,014 $: **840 $ al mes** o **14 $ por cada 1.000 peticiones**. La salida es solo una quinta parte de los tokens, pero supone el **57,1 % de la factura**.
 
-Si la mitad del prompt se sirve desde caché, el mes baja a **669 $**; con la API batch queda en **420 $**. La misma carga costaría unos 1.680 $ con Opus 5.5 y 42 $ con los modelos pequeños más baratos (GPT-6 Luna y Claude Haiku 5.5 empatan).
+Si la mitad del prompt se sirve desde caché, el mes baja a **669 $**; con la API batch queda en **420 $**. La misma carga costaría unos 1.680 $ con Opus 5.5 y solo 34,20 $ con el modelo más barato, Ministral 3 8B.
 
 ## tips | Consejos para ahorrar
 - Recorta primero la salida: pide respuestas breves y estructuradas. Cada token de salida ahorrado equivale a entre tres y seis de entrada.
