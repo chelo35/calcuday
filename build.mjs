@@ -16,6 +16,9 @@ for (const f of fs.existsSync(path.join(SRC, 'i18n/tools')) ? fs.readdirSync(pat
   const id = f.replace(/\.json$/, ''), all = json(`i18n/tools/${f}`);
   for (const l of site.langs) { L[l].t[id] = all[l]; L[l].slugs[id] = all[l].slug; }
 }
+const CATS = json('i18n/categories.json');
+for (const l of site.langs) for (const c of site.categories) L[l].slugs[`cat-${c.id}`] = CATS[l][c.id].slug;
+const APPCAT = { finance: 'FinanceApplication', ai: 'DeveloperApplication', energy: 'UtilitiesApplication', build: 'UtilitiesApplication', edu: 'EducationalApplication' };
 const LIVE = fs.readdirSync(path.join(SRC, 'tools')).filter((f) => f.endsWith('.js')).map((f) => f.slice(0, -3));
 const TOOLS = Object.fromEntries(LIVE.map((id) => [id, require(`./src/tools/${id}.js`)]));
 const catOf = (id) => site.categories.find((c) => c.tools.includes(id));
@@ -110,6 +113,7 @@ function head(lang, { title, description, path: p, alternates, jsonld = [], og =
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${abs(p)}">${alt}
@@ -128,7 +132,7 @@ ${site.ads.enabled && site.ads.client ? `<script async src="https://pagead2.goog
 function header(lang, alternates, activeCat) {
   const t = L[lang], u = t.ui;
   const langs = site.langs.map((l) => `<li><a href="${(alternates || {})[l] || base(l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${L[l].name}</a></li>`).join('');
-  const cats = site.categories.map((c) => `<li><a href="${base(lang)}#cat-${c.id}"${c.id === activeCat ? ' aria-current="true"' : ''}>${I[c.icon]}${esc(t.cats[c.id])}</a></li>`).join('');
+  const cats = site.categories.map((c) => `<li><a href="${url(lang, `cat-${c.id}`)}"${c.id === activeCat ? ' aria-current="true"' : ''}>${I[c.icon]}${esc(t.cats[c.id])}</a></li>`).join('');
   return `<a class="skip" href="#main">${esc(u.skip)}</a>
 <header class="hdr"><div class="wrap hdr-in">
 <a class="brand" href="${base(lang)}" aria-label="CalcuDay – ${esc(u.home)}">${I.logo}<span>Calcu<b>Day</b></span></a>
@@ -189,7 +193,7 @@ const orgLd = { '@context': 'https://schema.org', '@type': 'Organization', name:
 for (const lang of site.langs) {
   const t = L[lang], h = t.home, alternates = altFor('home');
   const feat = LIVE.map((id) => `<a class="card feat" href="${url(lang, id)}"><span class="ic">${I[catOf(id).icon]}</span><span><strong>${esc(t.tools[id])}</strong><p>${esc(t.t[id].short)}</p></span></a>`).join('');
-  const cats = site.categories.map((c) => `<section class="cat" id="cat-${c.id}"><h2>${I[c.icon]}${esc(t.cats[c.id])}</h2><div class="grid-t">${c.tools.map((id) => LIVE.includes(id)
+  const cats = site.categories.map((c) => `<section class="cat" id="cat-${c.id}"><h2><a href="${url(lang, `cat-${c.id}`)}">${I[c.icon]}${esc(t.cats[c.id])}</a></h2><div class="grid-t">${c.tools.map((id) => LIVE.includes(id)
     ? `<a class="card tcard" href="${url(lang, id)}">${esc(t.tools[id])}${I.arrow}</a>`
     : `<div class="card tcard soon">${esc(t.tools[id])}<em>${esc(t.ui.soon)}</em></div>`).join('')}</div></section>`).join('');
   const main = `<section class="hero"><div class="badges">${h.badges.map((b) => `<span class="badge">${esc(b)}</span>`).join('')}</div>
@@ -269,13 +273,13 @@ ${T.layout.map(block).join('\n')}
 </div>`;
     const related = cat.tools.filter((x) => x !== id);
     const relHtml = `<section class="cat related" style="margin-top:40px"><h2>${I[cat.icon]}${esc(t.cats[cat.id])}</h2><div class="grid-t">${related.map((x) => LIVE.includes(x) ? `<a class="card tcard" href="${url(lang, x)}">${esc(t.tools[x])}${I.arrow}</a>` : `<div class="card tcard soon">${esc(t.tools[x])}<em>${esc(u.soon)}</em></div>`).join('')}</div></section>`;
-    const crumbs = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li><a href="${base(lang)}#cat-${cat.id}">${esc(t.cats[cat.id])}</a></li><li aria-current="page">${esc(t.tools[id])}</li></ol>`;
+    const crumbs = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li><a href="${url(lang, `cat-${cat.id}`)}">${esc(t.cats[cat.id])}</a></li><li aria-current="page">${esc(t.tools[id])}</li></ol>`;
     const html = `${crumbs}<h1>${esc(doc.meta.h1)}</h1><p class="lead">${esc(doc.meta.lead)}</p>
 <div class="tool">${formHtml}${outHtml}</div>${content}${relHtml}<p class="disclaimer">${esc(u.disclaimer)}</p>`;
     const p = url(lang, id);
     const jsonld = [
-      { '@context': 'https://schema.org', '@type': 'WebApplication', name: t.tools[id], url: abs(p), applicationCategory: 'FinanceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: doc.meta.description },
-      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[cat.id], item: abs(base(lang)) + `#cat-${cat.id}` }, { '@type': 'ListItem', position: 3, name: t.tools[id], item: abs(p) }] },
+      { '@context': 'https://schema.org', '@type': 'WebApplication', name: t.tools[id], url: abs(p), applicationCategory: APPCAT[cat.id], operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: doc.meta.description },
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[cat.id], item: abs(url(lang, `cat-${cat.id}`)) }, { '@type': 'ListItem', position: 3, name: t.tools[id], item: abs(p) }] },
       { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }
     ];
     const toolBoot = { id, name: t.tools[id], cur, inputs: inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: i.def, opt: i.opt })), S, presets: T.presets || null, data: T.data || undefined };
@@ -285,6 +289,26 @@ ${T.layout.map(block).join('\n')}
     write(p, page(lang, { title: doc.meta.title, description: doc.meta.description, path: p, alternates, jsonld, cat: cat.id }, html, scripts));
     pages.push({ alternates, pri: '0.9' });
     report.push({ lang, id, words: words(content) });
+  }
+}
+
+// ---------- category hubs ----------
+for (const c of site.categories) {
+  const key = `cat-${c.id}`, alternates = altFor(key);
+  for (const lang of site.langs) {
+    const t = L[lang], u = t.ui, C = CATS[lang][c.id], p = url(lang, key);
+    const live = c.tools.filter((id) => LIVE.includes(id));
+    const cards = live.map((id) => `<a class="card feat" href="${url(lang, id)}"><span class="ic">${I[c.icon]}</span><span><strong>${esc(t.tools[id])}</strong><p>${esc(t.t[id].short)}</p></span></a>`).join('');
+    const others = site.categories.filter((x) => x.id !== c.id).map((x) => `<a class="card tcard" href="${url(lang, `cat-${x.id}`)}">${esc(t.cats[x.id])}${I.arrow}</a>`).join('');
+    const html = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li aria-current="page">${esc(t.cats[c.id])}</li></ol>
+<section class="hero"><div class="badges"><span class="badge">${esc(CATS[lang].count.replace('{n}', live.length))}</span></div><h1>${esc(C.h1)}</h1><p class="lead">${esc(C.description)}</p></section>
+${cards}<section class="cat related" style="margin-top:40px"><h2>${esc(u.categories)}</h2><div class="grid-t">${others}</div></section>`;
+    const jsonld = [
+      { '@context': 'https://schema.org', '@type': 'CollectionPage', name: C.h1, url: abs(p), inLanguage: lang, description: C.description, mainEntity: { '@type': 'ItemList', itemListElement: live.map((id, i) => ({ '@type': 'ListItem', position: i + 1, name: t.tools[id], url: abs(url(lang, id)) })) } },
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[c.id], item: abs(p) }] }
+    ];
+    write(p, page(lang, { title: C.title, description: C.description, path: p, alternates, jsonld, cat: c.id }, html));
+    pages.push({ alternates, pri: '0.8' });
   }
 }
 
@@ -303,7 +327,7 @@ for (const key of ['about', 'privacy']) {
 for (const lang of site.langs) {
   const u = L[lang].ui;
   const html = `<section class="hero" style="text-align:center;padding:64px 0"><p class="badge">404</p><h1>${esc(u.notFoundTitle)}</h1><p class="lead" style="margin-inline:auto">${esc(u.notFoundText)}</p><a class="btn primary" href="${base(lang)}">${esc(u.backHome)}</a></section>`;
-  write(`${base(lang)}404.html`, page(lang, { title: `${u.notFoundTitle} · CalcuDay`, description: u.notFoundText, path: base(lang) }, html).replace('<head>', '<head>\n<meta name="robots" content="noindex">'));
+  write(`${base(lang)}404.html`, page(lang, { title: `${u.notFoundTitle} · CalcuDay`, description: u.notFoundText, path: base(lang) }, html).replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex">'));
 }
 
 // ---------- sitemap, robots, manifest, sw, headers ----------
