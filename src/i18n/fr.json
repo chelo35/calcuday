@@ -1,0 +1,59 @@
+{
+  "lang": "fr", "locale": "fr-FR", "name": "Français",
+  "ui": {
+    "total": "Total",
+    "search": "Rechercher un calculateur…", "searchLabel": "Rechercher un calculateur", "voiceSearch": "Recherche vocale", "listening": "J’écoute…",
+    "noResults": "Aucun calculateur trouvé. Essayez un autre mot.", "theme": "Activer/désactiver le mode sombre", "language": "Langue",
+    "allTools": "Tous les calculateurs", "soon": "Bientôt", "home": "Accueil", "categories": "Catégories",
+    "inputs": "Vos données", "results": "Résultats", "reset": "Réinitialiser",
+    "showChart": "Afficher les graphiques", "hideChart": "Masquer les graphiques", "showTable": "Afficher le tableau annuel", "hideTable": "Masquer le tableau annuel",
+    "share": "Partager", "copyLink": "Copier le lien", "copied": "Lien copié", "print": "Imprimer / PDF",
+    "voiceFill": "Remplir à la voix", "voiceFillHint": "Dites les nombres dans l’ordre, par ex. « deux cent cinquante mille, trois virgule trois, vingt-cinq ».",
+    "compare": "Comparer A et B", "compareHint": "Votre résultat actuel est enregistré comme scénario A. Modifiez une valeur pour voir le scénario B à côté.",
+    "compareClear": "Fermer la comparaison", "scenarioA": "Scénario A", "scenarioB": "Scénario B", "diff": "Écart",
+    "recent": "Calculs récents", "clearRecent": "Effacer",
+    "howTo": "Mode d’emploi", "formula": "Formule", "example": "Exemple chiffré", "tips": "Conseils", "faq": "Questions fréquentes",
+    "invalid": "Veuillez vérifier les valeurs signalées.",
+    "disclaimer": "Les résultats sont des estimations à titre indicatif et ne constituent pas un conseil financier, juridique ou technique.",
+    "ad": "Publicité", "footerTag": "Des calculateurs gratuits qui tournent à 100 % dans votre navigateur. Rien de ce que vous saisissez ne quitte votre appareil.",
+    "about": "À propos & contact", "privacy": "Confidentialité & conditions", "contact": "Contact",
+    "notFoundTitle": "Page introuvable", "notFoundText": "Cette page n’existe pas ou a été déplacée. Utilisez la recherche ci-dessus ou revenez à l’accueil.", "backHome": "Retour à l’accueil",
+    "offline": "Vous êtes hors ligne. Les calculateurs déjà ouverts fonctionnent toujours.", "skip": "Aller au contenu"
+  },
+  "dur": { "y": "{n} ans", "m": "{n} mois" },
+  "units": { "yr": "ans", "mo": "n°", "%": "%" },
+  "cats": {
+    "ai": "IA & Tech", "energy": "Énergie & VE", "build": "Construction & Ingénierie", "finance": "Finances perso", "edu": "Maths, Études & Cuisine"
+  },
+  "tools": {
+    "llm-token-cost": "Coût des tokens LLM & API IA", "gpu-vram": "VRAM GPU & serveur IA", "video-bitrate": "Débit vidéo & podcast : stockage", "saas-metrics": "SaaS : churn, LTV & valorisation",
+    "ev-vs-gas": "Voiture électrique vs essence sur 5 ans", "solar-roi": "Rentabilité de panneaux solaires", "ac-btu": "Puissance de climatiseur (BTU)", "appliance-energy": "Coût électrique des appareils",
+    "concrete": "Volume de béton & nombre de sacs", "paint-floor-tile": "Métré peinture, parquet & carrelage", "cable-size": "Section de câble & chute de tension", "ohms-law": "Loi d’Ohm & puissance", "stairs": "Calcul d’escalier (marches)", "roof-pitch": "Pente & surface de toiture",
+    "mortgage": "Simulateur de prêt immobilier & remboursement anticipé", "rent-vs-buy": "Louer ou acheter ? Sur 30 ans", "compound-interest": "Intérêts composés & retraite", "debt-payoff": "Rembourser ses dettes : avalanche vs boule de neige", "salary-net": "Salaire brut en net & augmentation", "inflation": "Inflation & pouvoir d’achat",
+    "statistics": "Écart type & intervalle de confiance", "gpa": "Moyenne & note visée à l’examen", "workdays": "Jours ouvrés entre deux dates", "dough-hydration": "Hydratation de pâte à pain & pizza", "recipe-scaler": "Adapter une recette aux portions"
+  },
+  "slugs": { "mortgage": "simulateur-pret-immobilier", "about": "a-propos", "privacy": "confidentialite" },
+  "home": {
+    "badges": ["100 % dans le navigateur", "Fonctionne hors ligne", "6 langues"],
+    "title": "CalcuDay – Calculateurs gratuits : ingénierie, finance & IA",
+    "description": "Des calculateurs rapides et confidentiels pour le crédit immobilier, l’énergie, le bâtiment, les coûts de l’IA et plus. Chiffres clairs, graphiques optionnels, hors ligne.",
+    "h1": "Des calculateurs qui montrent tout le tableau",
+    "lead": "D’abord des chiffres nets, des graphiques si vous le souhaitez. Tout s’exécute dans votre navigateur : instantané, confidentiel et utilisable hors connexion.",
+    "featured": "Pour commencer",
+    "why": [
+      { "t": "Les chiffres d’abord", "d": "Quatre résultats clés en haut, des graphiques repliables et un tableau complet pour le détail." },
+      { "t": "Comparer deux scénarios", "d": "Gardez un résultat comme scénario A, changez une valeur et voyez l’écart côte à côte." },
+      { "t": "Confidentiel par conception", "d": "Ni inscription ni serveur. Vos valeurs restent dans le lien partagé et dans votre navigateur." }
+    ]
+  },
+  "t": {
+    "mortgage": {
+      "short": "Mensualité, coût total des intérêts et gain d’un remboursement anticipé.",
+      "group": "Remboursement anticipé",
+      "l": { "amount": "Montant emprunté", "rate": "Taux nominal", "ratePeriod": "Taux exprimé", "years": "Durée", "method": "Type d’amortissement", "extra": "Versement supplémentaire mensuel", "lump": "Remboursement anticipé ponctuel", "lumpMonth": "Au mois n°", "mode": "Après remboursement", "cur": "Devise" },
+      "o": { "year": "par an", "month": "par mois", "annuity": "Mensualités constantes", "linear": "Amortissement constant (dégressif)", "term": "Réduire la durée", "payment": "Réduire la mensualité" },
+      "k": { "kPayment": "Mensualité", "subMonthly": "capital + intérêts, hors assurance", "subFirst": "première échéance, puis en baisse", "kInterest": "Coût des intérêts", "subTotalPaid": "total remboursé {v}", "kSaved": "Intérêts économisés", "subPct": "{v} d’intérêts en moins", "kPayoff": "Prêt soldé en", "subEarlier": "{v} plus tôt", "kLastPayment": "Nouvelle mensualité", "subWas": "au lieu de {v}" },
+      "c": { "cSplit": "Capital et intérêts", "cCompare": "Coût des intérêts", "cBalance": "Capital restant dû", "lPrincipal": "Capital", "lInterest": "Intérêts", "lWithout": "Sans anticipation", "lWith": "Avec anticipation", "lYear": "Année", "lBalance": "Restant dû", "tSchedule": "Tableau d’amortissement annuel" }
+    }
+  }
+}

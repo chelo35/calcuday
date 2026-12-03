@@ -1,0 +1,59 @@
+{
+  "lang": "en", "locale": "en-US", "name": "English",
+  "ui": {
+    "total": "Total",
+    "search": "Search calculators…", "searchLabel": "Search calculators", "voiceSearch": "Search by voice", "listening": "Listening…",
+    "noResults": "No calculator found. Try another word.", "theme": "Toggle dark mode", "language": "Language",
+    "allTools": "All calculators", "soon": "Soon", "home": "Home", "categories": "Categories",
+    "inputs": "Your numbers", "results": "Results", "reset": "Reset",
+    "showChart": "Show charts", "hideChart": "Hide charts", "showTable": "Show yearly table", "hideTable": "Hide yearly table",
+    "share": "Share", "copyLink": "Copy link", "copied": "Link copied", "print": "Print / Save PDF",
+    "voiceFill": "Fill by voice", "voiceFillHint": "Say the numbers in order, e.g. “three hundred thousand, six point five, thirty”.",
+    "compare": "Compare A vs B", "compareHint": "Your current result is saved as scenario A. Change any input to see scenario B next to it.",
+    "compareClear": "Clear comparison", "scenarioA": "Scenario A", "scenarioB": "Scenario B", "diff": "Difference",
+    "recent": "Recent calculations", "clearRecent": "Clear",
+    "howTo": "How to use", "formula": "Formula", "example": "Example", "tips": "Tips", "faq": "FAQ",
+    "invalid": "Please check the highlighted values.",
+    "disclaimer": "Results are estimates for planning only and are not financial, legal or engineering advice.",
+    "ad": "Advertisement", "footerTag": "Free calculators that run 100% in your browser. Nothing you type leaves your device.",
+    "about": "About & contact", "privacy": "Privacy & terms", "contact": "Contact",
+    "notFoundTitle": "Page not found", "notFoundText": "This page doesn’t exist or has moved. Try the search above or go back home.", "backHome": "Back to home",
+    "offline": "You are offline. Calculators you opened before still work.", "skip": "Skip to content"
+  },
+  "dur": { "y": "{n} yr", "m": "{n} mo" },
+  "units": { "yr": "years", "mo": "#", "%": "%" },
+  "cats": {
+    "ai": "AI & Tech", "energy": "Energy & EV", "build": "Construction & Engineering", "finance": "Personal Finance", "edu": "Math, Study & Kitchen"
+  },
+  "tools": {
+    "llm-token-cost": "AI LLM Token & API Cost Calculator", "gpu-vram": "AI GPU VRAM & Server Calculator", "video-bitrate": "Video & Podcast Bitrate Storage Calculator", "saas-metrics": "SaaS Churn, LTV & Valuation Calculator",
+    "ev-vs-gas": "EV vs Gas Car 5-Year Cost Comparison", "solar-roi": "Rooftop Solar Panel ROI Calculator", "ac-btu": "Room Air Conditioner BTU Calculator", "appliance-energy": "Appliance Electricity Cost Calculator",
+    "concrete": "Concrete Volume & Bag Calculator", "paint-floor-tile": "Paint, Flooring & Tile Estimator", "cable-size": "Cable Size & Voltage Drop Calculator", "ohms-law": "Ohm’s Law & Power Calculator", "stairs": "Stair Step & Stringer Calculator", "roof-pitch": "Roof Pitch & Area Calculator",
+    "mortgage": "Mortgage & Early Payoff Calculator", "rent-vs-buy": "Rent vs Buy 30-Year Calculator", "compound-interest": "Compound Interest & Retirement Calculator", "debt-payoff": "Debt Payoff: Avalanche vs Snowball", "salary-net": "Gross to Net Salary & Raise Calculator", "inflation": "Inflation & Purchasing Power Calculator",
+    "statistics": "Standard Deviation & Confidence Interval", "gpa": "GPA & Final Grade Target Calculator", "workdays": "Business Days Between Two Dates", "dough-hydration": "Bread & Pizza Dough Hydration Calculator", "recipe-scaler": "Recipe & Serving Scaler"
+  },
+  "slugs": { "mortgage": "mortgage-calculator", "about": "about", "privacy": "privacy" },
+  "home": {
+    "badges": ["Runs 100% in your browser", "Works offline", "6 languages"],
+    "title": "CalcuDay – Free Engineering, Finance & AI Calculators",
+    "description": "Fast, private calculators for mortgages, energy, construction, AI costs and more. Clear numbers, optional charts, works offline, free forever.",
+    "h1": "Calculators that show the whole picture",
+    "lead": "Clear numbers first, charts when you want them. Every tool runs in your browser, so it is instant, private and works offline.",
+    "featured": "Start here",
+    "why": [
+      { "t": "Numbers first", "d": "Four headline results on top, charts you can hide and a full table when you need detail." },
+      { "t": "Compare scenarios", "d": "Save a result as scenario A, tweak one input and see the difference side by side." },
+      { "t": "Private by design", "d": "No sign-up, no server. Your inputs live in the link you share and in your own browser." }
+    ]
+  },
+  "t": {
+    "mortgage": {
+      "short": "Monthly payment, total interest and how much extra payments save.",
+      "group": "Early payment plan",
+      "l": { "amount": "Loan amount", "rate": "Interest rate", "ratePeriod": "Rate is quoted", "years": "Loan term", "method": "Repayment type", "extra": "Extra payment every month", "lump": "One-time extra payment", "lumpMonth": "Made in month", "mode": "After extra payments", "cur": "Currency" },
+      "o": { "year": "per year", "month": "per month", "annuity": "Equal payments (annuity)", "linear": "Equal principal (linear)", "term": "Shorten the term", "payment": "Lower the payment" },
+      "k": { "kPayment": "Monthly payment", "subMonthly": "principal + interest", "subFirst": "first payment, then falling", "kInterest": "Total interest", "subTotalPaid": "total paid {v}", "kSaved": "Interest saved", "subPct": "{v} less interest", "kPayoff": "Paid off in", "subEarlier": "{v} sooner", "kLastPayment": "New monthly payment", "subWas": "was {v}" },
+      "c": { "cSplit": "Principal vs interest", "cCompare": "Total interest", "cBalance": "Remaining balance", "lPrincipal": "Principal", "lInterest": "Interest", "lWithout": "Without extra", "lWith": "With extra", "lYear": "Year", "lBalance": "Balance", "tSchedule": "Yearly schedule" }
+    }
+  }
+}

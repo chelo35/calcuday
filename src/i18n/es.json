@@ -1,0 +1,59 @@
+{
+  "lang": "es", "locale": "es-ES", "name": "Español",
+  "ui": {
+    "total": "Total",
+    "search": "Buscar calculadora…", "searchLabel": "Buscar calculadora", "voiceSearch": "Buscar por voz", "listening": "Escuchando…",
+    "noResults": "No hay resultados. Prueba con otra palabra.", "theme": "Cambiar modo oscuro", "language": "Idioma",
+    "allTools": "Todas las calculadoras", "soon": "Pronto", "home": "Inicio", "categories": "Categorías",
+    "inputs": "Tus datos", "results": "Resultados", "reset": "Restablecer",
+    "showChart": "Mostrar gráficos", "hideChart": "Ocultar gráficos", "showTable": "Mostrar tabla anual", "hideTable": "Ocultar tabla anual",
+    "share": "Compartir", "copyLink": "Copiar enlace", "copied": "Enlace copiado", "print": "Imprimir / PDF",
+    "voiceFill": "Rellenar por voz", "voiceFillHint": "Di los números en orden, p. ej. «doscientos mil, dos coma nueve, treinta».",
+    "compare": "Comparar A y B", "compareHint": "Tu resultado actual queda guardado como escenario A. Cambia cualquier dato para ver el escenario B al lado.",
+    "compareClear": "Cerrar comparación", "scenarioA": "Escenario A", "scenarioB": "Escenario B", "diff": "Diferencia",
+    "recent": "Cálculos recientes", "clearRecent": "Borrar",
+    "howTo": "Cómo se usa", "formula": "Fórmula", "example": "Ejemplo práctico", "tips": "Consejos", "faq": "Preguntas frecuentes",
+    "invalid": "Revisa los valores marcados.",
+    "disclaimer": "Los resultados son estimaciones orientativas y no constituyen asesoramiento financiero, legal ni técnico.",
+    "ad": "Publicidad", "footerTag": "Calculadoras gratuitas que funcionan al 100 % en tu navegador. Nada de lo que escribes sale de tu dispositivo.",
+    "about": "Quiénes somos y contacto", "privacy": "Privacidad y condiciones", "contact": "Contacto",
+    "notFoundTitle": "Página no encontrada", "notFoundText": "Esta página no existe o se ha movido. Usa el buscador de arriba o vuelve al inicio.", "backHome": "Volver al inicio",
+    "offline": "Estás sin conexión. Las calculadoras que ya abriste siguen funcionando.", "skip": "Saltar al contenido"
+  },
+  "dur": { "y": "{n} años", "m": "{n} meses" },
+  "units": { "yr": "años", "mo": "n.º", "%": "%" },
+  "cats": {
+    "ai": "IA y Tecnología", "energy": "Energía y Coche eléctrico", "build": "Construcción e Ingeniería", "finance": "Finanzas personales", "edu": "Matemáticas, Estudio y Cocina"
+  },
+  "tools": {
+    "llm-token-cost": "Coste de tokens LLM y API de IA", "gpu-vram": "VRAM de GPU y servidor para IA", "video-bitrate": "Bitrate de vídeo y pódcast: almacenamiento", "saas-metrics": "SaaS: churn, LTV y valoración",
+    "ev-vs-gas": "Coche eléctrico vs gasolina a 5 años", "solar-roi": "Rentabilidad de placas solares", "ac-btu": "Frigorías / BTU de aire acondicionado", "appliance-energy": "Consumo eléctrico de electrodomésticos",
+    "concrete": "Volumen de hormigón y sacos", "paint-floor-tile": "Pintura, tarima y azulejos: cantidades", "cable-size": "Sección de cable y caída de tensión", "ohms-law": "Ley de Ohm y potencia", "stairs": "Cálculo de escaleras (peldaños)", "roof-pitch": "Pendiente y superficie de tejado",
+    "mortgage": "Calculadora de hipoteca y amortización anticipada", "rent-vs-buy": "¿Alquilar o comprar? A 30 años", "compound-interest": "Interés compuesto y jubilación", "debt-payoff": "Pagar deudas: avalancha vs bola de nieve", "salary-net": "Sueldo bruto a neto y subida", "inflation": "Inflación y poder adquisitivo",
+    "statistics": "Desviación estándar e intervalo de confianza", "gpa": "Nota media y nota necesaria en el final", "workdays": "Días laborables entre dos fechas", "dough-hydration": "Hidratación de masa de pan y pizza", "recipe-scaler": "Escalar recetas y raciones"
+  },
+  "slugs": { "mortgage": "calculadora-hipoteca", "about": "quienes-somos", "privacy": "privacidad" },
+  "home": {
+    "badges": ["100 % en tu navegador", "Funciona sin conexión", "6 idiomas"],
+    "title": "CalcuDay – Calculadoras gratis de ingeniería, finanzas e IA",
+    "description": "Calculadoras rápidas y privadas para hipotecas, energía, obra, costes de IA y más. Cifras claras, gráficos opcionales y funcionan sin conexión.",
+    "h1": "Calculadoras que te enseñan el panorama completo",
+    "lead": "Primero las cifras claras y, si quieres, los gráficos. Todo se calcula en tu navegador: al instante, sin registros y también sin internet.",
+    "featured": "Empieza aquí",
+    "why": [
+      { "t": "Cifras primero", "d": "Cuatro resultados clave arriba, gráficos que puedes ocultar y una tabla completa para el detalle." },
+      { "t": "Compara escenarios", "d": "Guarda un resultado como escenario A, cambia un dato y mira la diferencia lado a lado." },
+      { "t": "Privacidad de serie", "d": "Sin registro y sin servidor. Tus datos solo viajan en el enlace que compartes y quedan en tu navegador." }
+    ]
+  },
+  "t": {
+    "mortgage": {
+      "short": "Cuota mensual, intereses totales y cuánto ahorras amortizando antes.",
+      "group": "Amortización anticipada",
+      "l": { "amount": "Importe del préstamo", "rate": "Tipo de interés (TIN)", "ratePeriod": "Tipo expresado", "years": "Plazo", "method": "Sistema de amortización", "extra": "Aportación extra cada mes", "lump": "Amortización puntual", "lumpMonth": "En el mes n.º", "mode": "Al amortizar", "cur": "Moneda" },
+      "o": { "year": "anual", "month": "mensual", "annuity": "Cuota constante (francés)", "linear": "Capital constante (cuota decreciente)", "term": "Reducir plazo", "payment": "Reducir cuota" },
+      "k": { "kPayment": "Cuota mensual", "subMonthly": "capital + intereses", "subFirst": "primera cuota, luego baja", "kInterest": "Intereses totales", "subTotalPaid": "total pagado {v}", "kSaved": "Intereses ahorrados", "subPct": "{v} menos de intereses", "kPayoff": "Hipoteca pagada en", "subEarlier": "{v} antes", "kLastPayment": "Nueva cuota", "subWas": "antes {v}" },
+      "c": { "cSplit": "Capital e intereses", "cCompare": "Intereses totales", "cBalance": "Capital pendiente", "lPrincipal": "Capital", "lInterest": "Intereses", "lWithout": "Sin amortizar", "lWith": "Amortizando", "lYear": "Año", "lBalance": "Pendiente", "tSchedule": "Cuadro de amortización anual" }
+    }
+  }
+}

@@ -1,0 +1,325 @@
+// CalcuDay static site generator. Zero dependencies: `node build.mjs` → dist/
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const ROOT = path.dirname(new URL(import.meta.url).pathname);
+const SRC = path.join(ROOT, 'src'), DIST = path.join(ROOT, 'dist');
+const rd = (p) => fs.readFileSync(path.join(SRC, p), 'utf8');
+const json = (p) => JSON.parse(rd(p));
+const site = json('site.json');
+const L = Object.fromEntries(site.langs.map((l) => [l, json(`i18n/${l}.json`)]));
+const Core = require('./src/assets/core.js');
+const LIVE = fs.readdirSync(path.join(SRC, 'tools')).filter((f) => f.endsWith('.js')).map((f) => f.slice(0, -3));
+const TOOLS = Object.fromEntries(LIVE.map((id) => [id, require(`./src/tools/${id}.js`)]));
+const catOf = (id) => site.categories.find((c) => c.tools.includes(id));
+const esc = Core.esc;
+
+// ---------- asset hashing ----------
+fs.rmSync(DIST, { recursive: true, force: true });
+fs.mkdirSync(path.join(DIST, 'assets'), { recursive: true });
+const assetFiles = fs.readdirSync(path.join(SRC, 'assets'));
+const toolFiles = LIVE.map((id) => `tools/${id}.js`);
+const hash = crypto.createHash('sha1');
+for (const f of assetFiles) hash.update(rd(`assets/${f}`));
+for (const f of toolFiles) hash.update(rd(f));
+const V = hash.digest('hex').slice(0, 8);
+for (const f of assetFiles) fs.copyFileSync(path.join(SRC, 'assets', f), path.join(DIST, 'assets', f));
+fs.mkdirSync(path.join(DIST, 'assets/tools'), { recursive: true });
+for (const id of LIVE) fs.copyFileSync(path.join(SRC, 'tools', `${id}.js`), path.join(DIST, 'assets/tools', `${id}.js`));
+fs.cpSync(path.join(SRC, 'static'), DIST, { recursive: true });
+
+// ---------- urls ----------
+const base = (lang) => (lang === site.defaultLang ? '/' : `/${lang}/`);
+const url = (lang, key) => (key === 'home' ? base(lang) : `${base(lang)}${L[lang].slugs[key]}/`);
+const abs = (u) => site.origin + u;
+
+// ---------- tiny markdown ----------
+const inline = (s) => esc(s)
+  .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/`([^`]+)`/g, '<code>$1</code>')
+  .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
+function md(text) {
+  const out = []; const lines = text.trim().split('\n'); let i = 0;
+  while (i < lines.length) {
+    const ln = lines[i];
+    if (!ln.trim()) { i++; continue; }
+    if (ln.startsWith('```')) { const buf = []; i++; while (i < lines.length && !lines[i].startsWith('```')) buf.push(lines[i++]); i++; out.push(`<pre class="formula">${esc(buf.join('\n'))}</pre>`); continue; }
+    if (ln.startsWith('### ')) { out.push(`<h3>${inline(ln.slice(4))}</h3>`); i++; continue; }
+    if (ln.startsWith('## ')) { out.push(`<h2>${inline(ln.slice(3))}</h2>`); i++; continue; }
+    const ol = /^\d+\.\s/, ul = /^[-*]\s/;
+    if (ol.test(ln) || ul.test(ln)) {
+      const re = ol.test(ln) ? ol : ul, tag = re === ol ? 'ol' : 'ul', items = [];
+      while (i < lines.length && re.test(lines[i])) items.push(`<li>${inline(lines[i++].replace(re, ''))}</li>`);
+      out.push(`<${tag}>${items.join('')}</${tag}>`); continue;
+    }
+    const buf = []; while (i < lines.length && lines[i].trim() && !/^(#|```|\d+\.\s|[-*]\s)/.test(lines[i])) buf.push(lines[i++]);
+    out.push(`<p>${inline(buf.join(' '))}</p>`);
+  }
+  return out.join('\n');
+}
+function loadDoc(lang, name) {
+  const raw = rd(`content/${lang}/${name}.md`);
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  const meta = Object.fromEntries(m[1].split('\n').map((l) => { const k = l.indexOf(':'); return [l.slice(0, k).trim(), l.slice(k + 1).trim()]; }));
+  const sections = {}; let order = [];
+  m[2].split(/^## /m).slice(1).forEach((blk) => {
+    const nl = blk.indexOf('\n'); const head = blk.slice(0, nl).trim(); const body = blk.slice(nl + 1);
+    const [key, title] = head.includes('|') ? head.split('|').map((s) => s.trim()) : [head, head];
+    sections[key] = { title, body }; order.push(key);
+  });
+  return { meta, sections, order, body: m[2] };
+}
+const words = (html) => html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+
+// ---------- icons ----------
+const I = {
+  logo: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#059669"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><rect x="13" y="30" width="16" height="4.5" rx="2.25" fill="#fff"/><rect x="18.75" y="24.25" width="4.5" height="16" rx="2.25" fill="#fff"/><rect x="35" y="25.5" width="16" height="4.5" rx="2.25" fill="#fff"/><rect x="35" y="34.5" width="16" height="4.5" rx="2.25" fill="#fff" opacity=".85"/></svg>`,
+  search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+  mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+  sun: '<svg class="theme-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
+  moon: '<svg class="theme-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
+  globe: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
+  coins: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v5c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M9 15v2c0 1.7 2.7 3 6 3s6-1.3 6-3v-5c0-1.7-2.7-3-6-3"/></svg>',
+  chip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 2v4M14 2v4M10 18v4M14 18v4M2 10h4M2 14h4M18 10h4M18 14h4"/></svg>',
+  bolt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>',
+  ruler: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m3 17 14-14 4 4L7 21z"/><path d="m7 13 2 2M10 10l2 2M13 7l2 2"/></svg>',
+  flask: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7 15h10"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>',
+  print: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></svg>',
+  ab: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg>',
+  chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>',
+  clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  reset: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>'
+};
+
+// ---------- layout ----------
+function head(lang, { title, description, path: p, alternates, jsonld = [], og = `/og/${lang}.png` }) {
+  const t = L[lang];
+  const alt = alternates ? site.langs.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(alternates[l])}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${abs(alternates[site.defaultLang])}">` : '';
+  return `<!doctype html>
+<html lang="${t.locale.slice(0, 2)}" data-theme="light"${site.ads.enabled ? ' class="ads-on"' : ''}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<link rel="canonical" href="${abs(p)}">${alt}
+<meta name="theme-color" content="#F8FAFC">
+<meta property="og:type" content="website"><meta property="og:site_name" content="CalcuDay"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${abs(p)}"><meta property="og:image" content="${abs(og)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="${t.locale.replace('-', '_')}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<script>(function(){try{var t=localStorage.getItem('cd:theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);if(t==='dark')document.querySelector('meta[name=theme-color]').content='#090E17'}catch(e){}})()</script>
+<link rel="stylesheet" href="/assets/styles.css?v=${V}">
+${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
+${site.ads.enabled && site.ads.client ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.ads.client}" crossorigin="anonymous"></script>` : ''}
+</head>`;
+}
+
+function header(lang, alternates, activeCat) {
+  const t = L[lang], u = t.ui;
+  const langs = site.langs.map((l) => `<li><a href="${(alternates || {})[l] || base(l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${L[l].name}</a></li>`).join('');
+  const cats = site.categories.map((c) => `<li><a href="${base(lang)}#cat-${c.id}"${c.id === activeCat ? ' aria-current="true"' : ''}>${I[c.icon]}${esc(t.cats[c.id])}</a></li>`).join('');
+  return `<a class="skip" href="#main">${esc(u.skip)}</a>
+<header class="hdr"><div class="wrap hdr-in">
+<a class="brand" href="${base(lang)}" aria-label="CalcuDay – ${esc(u.home)}">${I.logo}<span>Calcu<b>Day</b></span></a>
+<div class="search" role="search">
+<div class="search-box">${I.search}<label class="sr" for="q">${esc(u.searchLabel)}</label><input id="q" type="search" placeholder="${esc(u.search)}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="q-res" aria-autocomplete="list"><button class="icon-btn" id="q-mic" type="button" hidden aria-label="${esc(u.voiceSearch)}" title="${esc(u.voiceSearch)}">${I.mic}</button></div>
+<ul class="results" id="q-res" role="listbox" hidden></ul>
+</div>
+<div class="tools-r">
+<button class="icon-btn" id="theme" type="button" aria-label="${esc(u.theme)}" title="${esc(u.theme)}">${I.sun}${I.moon}</button>
+<details class="lang"><summary aria-label="${esc(u.language)}">${I.globe}${lang}</summary><ul>${langs}</ul></details>
+</div>
+</div></header>
+<nav class="cats" aria-label="${esc(u.categories)}"><ul>${cats}</ul></nav>`;
+}
+
+const adRail = (side, lang) => `<aside class="ad-rail ad-${side}" aria-label="${esc(L[lang].ui.ad)}"${site.ads.enabled ? '' : ' hidden'}><div>${site.ads.enabled ? `<span class="ad-label">${esc(L[lang].ui.ad)}</span><ins class="adsbygoogle" style="display:block;width:160px;height:600px" data-ad-client="${site.ads.client}" data-ad-slot="${side === 'l' ? site.ads.slotLeft : site.ads.slotRight}"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script>` : ''}</div></aside>`;
+
+function footer(lang) {
+  const t = L[lang], u = t.ui;
+  return `<footer class="ftr"><div class="wrap ftr-in">
+<div><a class="brand" href="${base(lang)}">${I.logo}<span>Calcu<b>Day</b></span></a><p>${esc(u.footerTag)}</p></div>
+<nav aria-label="Footer"><a href="${url(lang, 'about')}">${esc(u.about)}</a><a href="${url(lang, 'privacy')}">${esc(u.privacy)}</a><a href="mailto:${site.email}">${site.email}</a></nav>
+</div><div class="wrap"><p class="disclaimer">© ${new Date().getFullYear()} CalcuDay · ${esc(u.disclaimer)}</p></div></footer>`;
+}
+
+function searchIndex(lang) {
+  const t = L[lang];
+  return site.categories.flatMap((c) => c.tools.map((id) => ({ n: t.tools[id], c: t.cats[c.id], u: LIVE.includes(id) ? url(lang, id) : '', k: L.en.tools[id] })));
+}
+
+function page(lang, opts, mainHtml, scripts = '') {
+  const t = L[lang];
+  const boot = { lang, locale: t.locale, ui: { soon: t.ui.soon, noResults: t.ui.noResults, listening: t.ui.listening, offline: t.ui.offline, copied: t.ui.copied, invalid: t.ui.invalid, showChart: t.ui.showChart, hideChart: t.ui.hideChart, scenarioA: t.ui.scenarioA, scenarioB: t.ui.scenarioB, diff: t.ui.diff, voiceFillHint: t.ui.voiceFillHint }, dur: t.dur, idx: searchIndex(lang) };
+  return `${head(lang, opts)}
+<body>
+${header(lang, opts.alternates, opts.cat)}
+<div class="shell">${adRail('l', lang)}
+<div class="wrap"><main id="main">${mainHtml}</main></div>
+${adRail('r', lang)}</div>
+${footer(lang)}
+<script>window.CD=${JSON.stringify(boot).replace(/</g, '\\u003c')}</script>
+<script src="/assets/core.js?v=${V}" defer></script>
+<script src="/assets/app.js?v=${V}" defer></script>
+${scripts}
+</body></html>`;
+}
+
+const pageMap = new Map(); const pages = { push: (pg) => pageMap.set(JSON.stringify(pg.alternates), pg) }; // for sitemap
+function write(p, html) {
+  const file = path.join(DIST, p.endsWith('/') ? p + 'index.html' : p);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, html);
+}
+const altFor = (key) => Object.fromEntries(site.langs.map((l) => [l, url(l, key)]));
+const orgLd = { '@context': 'https://schema.org', '@type': 'Organization', name: 'CalcuDay', url: site.origin, logo: abs('/icons/icon-512.png'), email: site.email };
+
+// ---------- home ----------
+for (const lang of site.langs) {
+  const t = L[lang], h = t.home, alternates = altFor('home');
+  const feat = LIVE.map((id) => `<a class="card feat" href="${url(lang, id)}"><span class="ic">${I[catOf(id).icon]}</span><span><strong>${esc(t.tools[id])}</strong><p>${esc(t.t[id].short)}</p></span></a>`).join('');
+  const cats = site.categories.map((c) => `<section class="cat" id="cat-${c.id}"><h2>${I[c.icon]}${esc(t.cats[c.id])}</h2><div class="grid-t">${c.tools.map((id) => LIVE.includes(id)
+    ? `<a class="card tcard" href="${url(lang, id)}">${esc(t.tools[id])}${I.arrow}</a>`
+    : `<div class="card tcard soon">${esc(t.tools[id])}<em>${esc(t.ui.soon)}</em></div>`).join('')}</div></section>`).join('');
+  const main = `<section class="hero"><div class="badges">${h.badges.map((b) => `<span class="badge">${esc(b)}</span>`).join('')}</div>
+<h1>${esc(h.h1)}</h1><p class="lead">${esc(h.lead)}</p></section>
+<div class="why">${h.why.map((w) => `<div class="card"><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></div>`).join('')}</div>
+<h2>${esc(h.featured)}</h2>${feat}
+<h2 class="sr">${esc(t.ui.allTools)}</h2>${cats}`;
+  const jsonld = [orgLd, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'CalcuDay', url: abs(base(lang)), inLanguage: lang, description: h.description }];
+  write(base(lang), page(lang, { title: h.title, description: h.description, path: base(lang), alternates, jsonld }, main));
+  pages.push({ alternates, pri: '1.0' });
+}
+
+// ---------- tools ----------
+const report = [];
+for (const id of LIVE) {
+  const T = TOOLS[id];
+  const alternates = altFor(id);
+  for (const lang of site.langs) {
+    const t = L[lang], s = t.t[id], u = t.ui, doc = loadDoc(lang, id), cat = catOf(id);
+    const pick = (def) => (def[lang] !== undefined ? def[lang] : def._);
+    const inputs = T.inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: pick(i.def) }));
+    const vals = Object.fromEntries(inputs.map((i) => [i.id, i.def]));
+    const cur = vals.cur;
+    const S = { ...s.k, ...s.c, total: u.total };
+    const ctx = { locale: t.locale, lang, cur, dur: t.dur };
+    const pre = Core.render(T.compute(vals), S, ctx);
+    const field = (i) => {
+      const lab = esc(s.l[i.id]);
+      if (i.type === 'select') {
+        const opts = T.inputs.find((x) => x.id === i.id).options.map((o) => `<option value="${o}"${o === String(i.def) ? ' selected' : ''}>${esc(s.o[o] || o)}</option>`).join('');
+        return `<div class="field"><label for="f-${i.id}">${lab}</label><div class="ctl"><select id="f-${i.id}" name="${i.id}">${opts}</select></div></div>`;
+      }
+      const src = T.inputs.find((x) => x.id === i.id);
+      const unit = src.unit === 'cur' ? `<span class="u" data-cur>${cur}</span>` : src.unit ? `<span class="u">${esc(t.units[src.unit] || src.unit)}</span>` : '';
+      return `<div class="field"><label for="f-${i.id}">${lab}</label><div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" inputmode="decimal" autocomplete="off" value="${i.def}">${unit}</div></div>`;
+    };
+    const main = T.inputs.filter((i) => !i.group);
+    const early = T.inputs.filter((i) => i.group === 'early');
+    const byId = Object.fromEntries(inputs.map((i) => [i.id, i]));
+    const fRow = (a, b) => `<div class="row2">${field(byId[a])}${field(byId[b])}</div>`;
+    const formHtml = `<form class="card inputs" id="cd-form" novalidate><h2>${esc(u.inputs)}</h2>
+${field(byId.amount)}${fRow('rate', 'ratePeriod')}${fRow('years', 'method')}
+<details class="grp" open><summary>${esc(s.group)}</summary>${field(byId.extra)}${fRow('lump', 'lumpMonth')}${field(byId.mode)}</details>
+${field(byId.cur)}
+<button class="btn" type="button" id="b-reset">${I.reset}${esc(u.reset)}</button>
+</form>`;
+    void main; void early;
+    const toolbar = `<div class="bar">
+<button class="btn" type="button" id="b-compare" aria-pressed="false">${I.ab}${esc(u.compare)}</button>
+<button class="btn" type="button" id="b-voice" hidden>${I.mic}${esc(u.voiceFill)}</button>
+<details class="pop" id="share"><summary class="btn">${I.share}${esc(u.share)}</summary><div class="menu">
+<button type="button" id="b-native" hidden>${I.share}${esc(u.share)}…</button>
+<a data-net="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-net="x" href="#" target="_blank" rel="noopener">X</a><a data-net="fb" href="#" target="_blank" rel="noopener">Facebook</a>
+<button type="button" id="b-copy">${esc(u.copyLink)}</button></div></details>
+<button class="btn" type="button" id="b-print">${I.print}${esc(u.print)}</button>
+<details class="pop" id="recent" hidden><summary class="btn">${I.clock}${esc(u.recent)}</summary><div class="menu"><ul class="recent" id="recent-list"></ul><button type="button" id="recent-clear">${esc(u.clearRecent)}</button></div></details>
+</div>`;
+    const outHtml = `<div class="out"><h2 class="sr">${esc(u.results)}</h2>${toolbar}
+<div class="kpis" id="kpis" aria-live="polite">${pre.kpis}</div>
+<section class="card cmp" id="cmp" hidden aria-live="polite"><p class="note">${esc(u.compareHint)}</p><div class="tbl-wrap" id="cmp-body"></div></section>
+<div class="charts-h"><h2>${esc(u.results)}</h2><button class="btn" type="button" id="b-charts" aria-expanded="true" aria-controls="charts">${I.chart}<span>${esc(u.hideChart)}</span></button></div>
+<div class="charts" id="charts">${pre.charts}</div>
+<details class="tbl" id="tbl"><summary>${esc(pre.tableTitle)}</summary><div class="scroll" id="tbl-body">${pre.table}</div></details>
+</div>`;
+    const sec = doc.sections;
+    const faqItems = sec.faq.body.split(/^### /m).slice(1).map((b) => { const nl = b.indexOf('\n'); return { q: b.slice(0, nl).trim(), a: b.slice(nl + 1).trim() }; });
+    const content = `<div class="content prose">
+<section class="card"><h2>${esc(sec.how.title)}</h2>${md(sec.how.body)}</section>
+<section class="card"><h2>${esc(sec.formula.title)}</h2>${md(sec.formula.body)}</section>
+<section class="card"><h2>${esc(sec.example.title)}</h2>${md(sec.example.body)}</section>
+<section class="card"><h2>${esc(sec.tips.title)}</h2>${md(sec.tips.body)}</section>
+<section class="card faq"><h2>${esc(sec.faq.title)}</h2>${faqItems.map((f) => `<details><summary>${inline(f.q)}</summary>${md(f.a)}</details>`).join('')}</section>
+</div>`;
+    const related = cat.tools.filter((x) => x !== id);
+    const relHtml = `<section class="cat related" style="margin-top:40px"><h2>${I[cat.icon]}${esc(t.cats[cat.id])}</h2><div class="grid-t">${related.map((x) => LIVE.includes(x) ? `<a class="card tcard" href="${url(lang, x)}">${esc(t.tools[x])}${I.arrow}</a>` : `<div class="card tcard soon">${esc(t.tools[x])}<em>${esc(u.soon)}</em></div>`).join('')}</div></section>`;
+    const crumbs = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li><a href="${base(lang)}#cat-${cat.id}">${esc(t.cats[cat.id])}</a></li><li aria-current="page">${esc(t.tools[id])}</li></ol>`;
+    const html = `${crumbs}<h1>${esc(doc.meta.h1)}</h1><p class="lead">${esc(doc.meta.lead)}</p>
+<div class="tool">${formHtml}${outHtml}</div>${content}${relHtml}<p class="disclaimer">${esc(u.disclaimer)}</p>`;
+    const p = url(lang, id);
+    const jsonld = [
+      { '@context': 'https://schema.org', '@type': 'WebApplication', name: t.tools[id], url: abs(p), applicationCategory: 'FinanceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: doc.meta.description },
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[cat.id], item: abs(base(lang)) + `#cat-${cat.id}` }, { '@type': 'ListItem', position: 3, name: t.tools[id], item: abs(p) }] },
+      { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }
+    ];
+    const toolBoot = { id, name: t.tools[id], cur, inputs: inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: i.def })), S };
+    const scripts = `<script>window.CD.tool=${JSON.stringify(toolBoot).replace(/</g, '\\u003c')}</script>
+<script src="/assets/tools/${id}.js?v=${V}" defer></script>
+<script src="/assets/ux.js?v=${V}" defer></script>`;
+    write(p, page(lang, { title: doc.meta.title, description: doc.meta.description, path: p, alternates, jsonld, cat: cat.id }, html, scripts));
+    pages.push({ alternates, pri: '0.9' });
+    report.push({ lang, id, words: words(content) });
+  }
+}
+
+// ---------- legal ----------
+for (const key of ['about', 'privacy']) {
+  const alternates = altFor(key);
+  for (const lang of site.langs) {
+    const doc = loadDoc(lang, key);
+    const html = `<article class="card prose" style="padding:24px"><h1>${esc(doc.meta.h1)}</h1>${md(doc.body.replace(/\{email\}/g, site.email))}</article>`;
+    write(url(lang, key), page(lang, { title: doc.meta.title, description: doc.meta.description, path: url(lang, key), alternates, jsonld: [orgLd] }, html));
+    pages.push({ alternates, pri: '0.3' });
+  }
+}
+
+// ---------- 404 (one per language folder; Cloudflare Pages serves the nearest) ----------
+for (const lang of site.langs) {
+  const u = L[lang].ui;
+  const html = `<section class="hero" style="text-align:center;padding:64px 0"><p class="badge">404</p><h1>${esc(u.notFoundTitle)}</h1><p class="lead" style="margin-inline:auto">${esc(u.notFoundText)}</p><a class="btn primary" href="${base(lang)}">${esc(u.backHome)}</a></section>`;
+  write(`${base(lang)}404.html`, page(lang, { title: `${u.notFoundTitle} · CalcuDay`, description: u.notFoundText, path: base(lang) }, html).replace('<head>', '<head>\n<meta name="robots" content="noindex">'));
+}
+
+// ---------- sitemap, robots, manifest, sw, headers ----------
+const today = new Date().toISOString().slice(0, 10);
+const sm = [...pageMap.values()].flatMap((pg) => site.langs.map((l) => `<url><loc>${abs(pg.alternates[l])}</loc><lastmod>${today}</lastmod><priority>${pg.pri}</priority>${site.langs.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${abs(pg.alternates[x])}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${abs(pg.alternates[site.defaultLang])}"/></url>`));
+fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sm.join('\n')}\n</urlset>\n`);
+fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${site.origin}/sitemap.xml\n`);
+fs.writeFileSync(path.join(DIST, 'favicon.svg'), I.logo.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '));
+fs.writeFileSync(path.join(DIST, 'manifest.webmanifest'), JSON.stringify({
+  name: 'CalcuDay', short_name: 'CalcuDay', description: L.en.home.description, start_url: '/', scope: '/', display: 'standalone',
+  background_color: '#F8FAFC', theme_color: '#10B981',
+  icons: [{ src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: '/icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }, { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' }]
+}, null, 2));
+const precache = ['/', ...assetFiles.map((f) => `/assets/${f}?v=${V}`), ...LIVE.map((id) => `/assets/tools/${id}.js?v=${V}`), '/favicon.svg', '/manifest.webmanifest'];
+fs.writeFileSync(path.join(DIST, 'sw.js'), `/* CalcuDay service worker – build ${V} */
+const C='cd-${V}',PRE=${JSON.stringify(precache)};
+self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(PRE)).then(()=>self.skipWaiting()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
+if(r.mode==='navigate'){e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(r,cp));return res}).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match('/'))));return}
+e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp))}return res})))});
+`);
+fs.writeFileSync(path.join(DIST, '_headers'), `/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/sw.js\n  Cache-Control: no-cache\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: microphone=(self), camera=(), geolocation=()\n`);
+
+fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, 'reports', 'build.json'), JSON.stringify({ version: V, pages: pageMap.size * site.langs.length, tools: report }, null, 2));
+console.log(`Built ${pageMap.size * site.langs.length} pages (+404s) · assets v${V}`);
+report.forEach((r) => console.log(`  ${r.lang}/${r.id}: ${r.words} words`));

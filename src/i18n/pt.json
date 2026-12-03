@@ -1,0 +1,59 @@
+{
+  "lang": "pt", "locale": "pt-BR", "name": "Português",
+  "ui": {
+    "total": "Total",
+    "search": "Buscar calculadora…", "searchLabel": "Buscar calculadora", "voiceSearch": "Buscar por voz", "listening": "Ouvindo…",
+    "noResults": "Nenhuma calculadora encontrada. Tente outra palavra.", "theme": "Alternar modo escuro", "language": "Idioma",
+    "allTools": "Todas as calculadoras", "soon": "Em breve", "home": "Início", "categories": "Categorias",
+    "inputs": "Seus dados", "results": "Resultados", "reset": "Limpar",
+    "showChart": "Mostrar gráficos", "hideChart": "Ocultar gráficos", "showTable": "Mostrar tabela anual", "hideTable": "Ocultar tabela anual",
+    "share": "Compartilhar", "copyLink": "Copiar link", "copied": "Link copiado", "print": "Imprimir / PDF",
+    "voiceFill": "Preencher por voz", "voiceFillHint": "Fale os números em ordem, ex.: “quinhentos mil, onze, trinta”.",
+    "compare": "Comparar A e B", "compareHint": "Seu resultado atual foi guardado como cenário A. Mude qualquer valor para ver o cenário B ao lado.",
+    "compareClear": "Fechar comparação", "scenarioA": "Cenário A", "scenarioB": "Cenário B", "diff": "Diferença",
+    "recent": "Cálculos recentes", "clearRecent": "Limpar",
+    "howTo": "Como usar", "formula": "Fórmula", "example": "Exemplo prático", "tips": "Dicas", "faq": "Perguntas frequentes",
+    "invalid": "Confira os valores destacados.",
+    "disclaimer": "Os resultados são estimativas para planejamento e não substituem orientação financeira, jurídica ou de engenharia.",
+    "ad": "Publicidade", "footerTag": "Calculadoras gratuitas que rodam 100% no seu navegador. Nada do que você digita sai do seu aparelho.",
+    "about": "Sobre e contato", "privacy": "Privacidade e termos", "contact": "Contato",
+    "notFoundTitle": "Página não encontrada", "notFoundText": "Esta página não existe ou mudou de endereço. Use a busca acima ou volte ao início.", "backHome": "Voltar ao início",
+    "offline": "Você está offline. As calculadoras abertas antes continuam funcionando.", "skip": "Pular para o conteúdo"
+  },
+  "dur": { "y": "{n} anos", "m": "{n} meses" },
+  "units": { "yr": "anos", "mo": "nº", "%": "%" },
+  "cats": {
+    "ai": "IA e Tecnologia", "energy": "Energia e Carro elétrico", "build": "Construção e Engenharia", "finance": "Finanças pessoais", "edu": "Matemática, Estudo e Cozinha"
+  },
+  "tools": {
+    "llm-token-cost": "Custo de tokens LLM e API de IA", "gpu-vram": "VRAM de GPU e servidor para IA", "video-bitrate": "Bitrate de vídeo e podcast: armazenamento", "saas-metrics": "SaaS: churn, LTV e valuation",
+    "ev-vs-gas": "Carro elétrico vs gasolina em 5 anos", "solar-roi": "Retorno de energia solar no telhado", "ac-btu": "BTUs de ar-condicionado", "appliance-energy": "Consumo de energia de eletrodomésticos",
+    "concrete": "Volume de concreto e sacos", "paint-floor-tile": "Tinta, piso e revestimento: quantidade", "cable-size": "Bitola de cabo e queda de tensão", "ohms-law": "Lei de Ohm e potência", "stairs": "Cálculo de escada (degraus)", "roof-pitch": "Inclinação e área de telhado",
+    "mortgage": "Simulador de financiamento imobiliário e amortização", "rent-vs-buy": "Alugar ou comprar? Em 30 anos", "compound-interest": "Juros compostos e aposentadoria", "debt-payoff": "Quitar dívidas: avalanche vs bola de neve", "salary-net": "Salário bruto para líquido e aumento", "inflation": "Inflação e poder de compra",
+    "statistics": "Desvio padrão e intervalo de confiança", "gpa": "Média de notas e nota necessária na prova final", "workdays": "Dias úteis entre duas datas", "dough-hydration": "Hidratação de massa de pão e pizza", "recipe-scaler": "Ajustar receita e porções"
+  },
+  "slugs": { "mortgage": "simulador-financiamento-imobiliario", "about": "sobre", "privacy": "privacidade" },
+  "home": {
+    "badges": ["100% no navegador", "Funciona offline", "6 idiomas"],
+    "title": "CalcuDay – Calculadoras grátis de engenharia, finanças e IA",
+    "description": "Calculadoras rápidas e privadas para financiamento, energia, obra, custos de IA e mais. Números claros, gráficos opcionais e funcionam offline.",
+    "h1": "Calculadoras que mostram o quadro completo",
+    "lead": "Primeiro os números claros, depois os gráficos se você quiser. Tudo roda no seu navegador: na hora, sem cadastro e até sem internet.",
+    "featured": "Comece por aqui",
+    "why": [
+      { "t": "Números primeiro", "d": "Quatro resultados principais no topo, gráficos que você pode ocultar e uma tabela completa para detalhes." },
+      { "t": "Compare cenários", "d": "Guarde um resultado como cenário A, mude um valor e veja a diferença lado a lado." },
+      { "t": "Privacidade de fábrica", "d": "Sem cadastro e sem servidor. Seus dados ficam só no link que você compartilha e no seu navegador." }
+    ]
+  },
+  "t": {
+    "mortgage": {
+      "short": "Parcela, juros totais e quanto a amortização extra economiza.",
+      "group": "Amortização extraordinária",
+      "l": { "amount": "Valor financiado", "rate": "Taxa de juros", "ratePeriod": "Taxa informada", "years": "Prazo", "method": "Sistema de amortização", "extra": "Amortização extra todo mês", "lump": "Amortização extra única", "lumpMonth": "No mês nº", "mode": "Ao amortizar", "cur": "Moeda" },
+      "o": { "year": "ao ano", "month": "ao mês", "annuity": "Tabela Price (parcela fixa)", "linear": "SAC (parcela decrescente)", "term": "Reduzir prazo", "payment": "Reduzir parcela" },
+      "k": { "kPayment": "Parcela mensal", "subMonthly": "amortização + juros", "subFirst": "primeira parcela, depois cai", "kInterest": "Juros totais", "subTotalPaid": "total pago {v}", "kSaved": "Juros economizados", "subPct": "{v} a menos de juros", "kPayoff": "Quitado em", "subEarlier": "{v} antes", "kLastPayment": "Nova parcela", "subWas": "antes {v}" },
+      "c": { "cSplit": "Amortização e juros", "cCompare": "Juros totais", "cBalance": "Saldo devedor", "lPrincipal": "Amortização", "lInterest": "Juros", "lWithout": "Sem extra", "lWith": "Com extra", "lYear": "Ano", "lBalance": "Saldo", "tSchedule": "Tabela anual de amortização" }
+    }
+  }
+}
