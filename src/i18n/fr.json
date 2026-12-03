@@ -28,7 +28,7 @@
   "tools": {
     "llm-token-cost": "Coût des tokens LLM & API IA", "gpu-vram": "VRAM GPU & serveur IA", "video-bitrate": "Débit vidéo & podcast : stockage", "saas-metrics": "SaaS : churn, LTV & valorisation",
     "ev-vs-gas": "Voiture électrique vs essence sur 5 ans", "solar-roi": "Rentabilité de panneaux solaires", "ac-btu": "Climatiseur BTU & puissance de chauffage", "appliance-energy": "Consommation des appareils & facture mensuelle",
-    "concrete": "Volume de béton & nombre de sacs", "paint-floor-tile": "Métré peinture, parquet & carrelage", "cable-size": "Section de câble & chute de tension", "ohms-law": "Loi d’Ohm & puissance", "stairs": "Calcul d’escalier (marches)", "roof-pitch": "Pente & surface de toiture",
+    "concrete": "Volume de béton & nombre de sacs", "paint-floor-tile": "Peinture, papier peint, parquet & carrelage", "cable-size": "Section de câble & chute de tension", "ohms-law": "Loi d’Ohm, puissance & résistance", "stairs": "Calcul d’escalier : marches, giron & angle", "roof-pitch": "Pente, surface & matériaux de toiture",
     "mortgage": "Simulateur de prêt immobilier & remboursement anticipé", "rent-vs-buy": "Louer ou acheter ? Sur 30 ans", "compound-interest": "Intérêts composés & retraite", "debt-payoff": "Rembourser ses dettes : avalanche vs boule de neige", "salary-net": "Salaire brut en net & augmentation", "inflation": "Inflation & pouvoir d’achat",
     "statistics": "Écart type & intervalle de confiance", "gpa": "Moyenne & note visée à l’examen", "workdays": "Jours ouvrés entre deux dates", "dough-hydration": "Hydratation de pâte à pain & pizza", "recipe-scaler": "Adapter une recette aux portions"
   },

@@ -28,7 +28,7 @@
   "tools": {
     "llm-token-cost": "KI-LLM Token- & API-Kostenrechner", "gpu-vram": "KI-GPU-VRAM & Server-Rechner", "video-bitrate": "Video- & Podcast-Bitrate-Speicherrechner", "saas-metrics": "SaaS Churn-, LTV- & Bewertungsrechner",
     "ev-vs-gas": "E-Auto vs. Benziner: 5-Jahres-Kostenvergleich", "solar-roi": "Photovoltaik-Rendite (Dachanlage)", "ac-btu": "Klimaanlage BTU & Heizlast-Rechner", "appliance-energy": "Stromverbrauch & Stromkosten von Geräten",
-    "concrete": "Beton-Volumen & Sackrechner", "paint-floor-tile": "Farbe, Parkett & Fliesen Bedarfsrechner", "cable-size": "Kabelquerschnitt & Spannungsfall", "ohms-law": "Ohmsches Gesetz & Leistung", "stairs": "Treppenrechner (Stufen & Steigung)", "roof-pitch": "Dachneigung & Dachfläche",
+    "concrete": "Betonrechner: Volumen & Säcke", "paint-floor-tile": "Farbe, Tapete, Parkett & Fliesen Bedarfsrechner", "cable-size": "Kabelquerschnitt & Spannungsfall", "ohms-law": "Ohmsches Gesetz, Leistung & Widerstand", "stairs": "Treppenrechner: Stufen, Auftritt & Winkel", "roof-pitch": "Dachneigung, Dachfläche & Material",
     "mortgage": "Tilgungsrechner mit Sondertilgung", "rent-vs-buy": "Mieten oder Kaufen? 30-Jahres-Vergleich", "compound-interest": "Zinseszins & Altersvorsorge", "debt-payoff": "Schulden tilgen: Lawine vs. Schneeball", "salary-net": "Brutto-Netto & Gehaltserhöhung", "inflation": "Inflation & Kaufkraft",
     "statistics": "Standardabweichung & Konfidenzintervall", "gpa": "Notendurchschnitt & Zielnote", "workdays": "Arbeitstage zwischen zwei Daten", "dough-hydration": "Brot- & Pizzateig Hydration", "recipe-scaler": "Rezept & Portionen umrechnen"
   },

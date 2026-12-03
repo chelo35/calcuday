@@ -28,7 +28,7 @@
   "tools": {
     "llm-token-cost": "Custo de tokens LLM e API de IA", "gpu-vram": "VRAM de GPU e servidor para IA", "video-bitrate": "Bitrate de vídeo e podcast: armazenamento", "saas-metrics": "SaaS: churn, LTV e valuation",
     "ev-vs-gas": "Carro elétrico vs gasolina em 5 anos", "solar-roi": "Retorno de energia solar no telhado", "ac-btu": "BTUs de ar-condicionado e aquecimento", "appliance-energy": "Consumo de eletrodomésticos e conta de luz",
-    "concrete": "Volume de concreto e sacos", "paint-floor-tile": "Tinta, piso e revestimento: quantidade", "cable-size": "Bitola de cabo e queda de tensão", "ohms-law": "Lei de Ohm e potência", "stairs": "Cálculo de escada (degraus)", "roof-pitch": "Inclinação e área de telhado",
+    "concrete": "Volume de concreto e sacos", "paint-floor-tile": "Tinta, papel de parede, piso e revestimento", "cable-size": "Bitola de cabo e queda de tensão", "ohms-law": "Lei de Ohm, potência e resistência", "stairs": "Cálculo de escada: degraus, piso e ângulo", "roof-pitch": "Inclinação, área e materiais do telhado",
     "mortgage": "Simulador de financiamento imobiliário e amortização", "rent-vs-buy": "Alugar ou comprar? Em 30 anos", "compound-interest": "Juros compostos e aposentadoria", "debt-payoff": "Quitar dívidas: avalanche vs bola de neve", "salary-net": "Salário bruto para líquido e aumento", "inflation": "Inflação e poder de compra",
     "statistics": "Desvio padrão e intervalo de confiança", "gpa": "Média de notas e nota necessária na prova final", "workdays": "Dias úteis entre duas datas", "dough-hydration": "Hidratação de massa de pão e pizza", "recipe-scaler": "Ajustar receita e porções"
   },

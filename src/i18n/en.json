@@ -28,7 +28,7 @@
   "tools": {
     "llm-token-cost": "AI LLM Token & API Cost Calculator", "gpu-vram": "AI GPU VRAM & Server Calculator", "video-bitrate": "Video & Podcast Bitrate Storage Calculator", "saas-metrics": "SaaS Churn, LTV & Valuation Calculator",
     "ev-vs-gas": "EV vs Gas Car 5-Year Cost Comparison", "solar-roi": "Rooftop Solar Panel ROI Calculator", "ac-btu": "Room AC BTU & Heating Load Calculator", "appliance-energy": "Appliance Electricity Use & Monthly Bill",
-    "concrete": "Concrete Volume & Bag Calculator", "paint-floor-tile": "Paint, Flooring & Tile Estimator", "cable-size": "Cable Size & Voltage Drop Calculator", "ohms-law": "Ohm’s Law & Power Calculator", "stairs": "Stair Step & Stringer Calculator", "roof-pitch": "Roof Pitch & Area Calculator",
+    "concrete": "Concrete Volume & Bag Calculator", "paint-floor-tile": "Paint, Wallpaper, Flooring & Tile Estimator", "cable-size": "Wire Size & Voltage Drop Calculator", "ohms-law": "Ohm’s Law, Power & Resistance Calculator", "stairs": "Stair Calculator: Risers, Treads & Angle", "roof-pitch": "Roof Pitch, Area & Materials Calculator",
     "mortgage": "Mortgage & Early Payoff Calculator", "rent-vs-buy": "Rent vs Buy 30-Year Calculator", "compound-interest": "Compound Interest & Retirement Calculator", "debt-payoff": "Debt Payoff: Avalanche vs Snowball", "salary-net": "Gross to Net Salary & Raise Calculator", "inflation": "Inflation & Purchasing Power Calculator",
     "statistics": "Standard Deviation & Confidence Interval", "gpa": "GPA & Final Grade Target Calculator", "workdays": "Business Days Between Two Dates", "dough-hydration": "Bread & Pizza Dough Hydration Calculator", "recipe-scaler": "Recipe & Serving Scaler"
   },
