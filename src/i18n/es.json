@@ -27,7 +27,7 @@
   },
   "tools": {
     "llm-token-cost": "Coste de tokens LLM y API de IA", "gpu-vram": "VRAM de GPU y servidor para IA", "video-bitrate": "Bitrate de vídeo y pódcast: almacenamiento", "saas-metrics": "SaaS: churn, LTV y valoración",
-    "ev-vs-gas": "Coche eléctrico vs gasolina a 5 años", "solar-roi": "Rentabilidad de placas solares", "ac-btu": "Frigorías / BTU de aire acondicionado", "appliance-energy": "Consumo eléctrico de electrodomésticos",
+    "ev-vs-gas": "Coche eléctrico vs gasolina a 5 años", "solar-roi": "Rentabilidad de placas solares", "ac-btu": "Frigorías / BTU y calefacción por habitación", "appliance-energy": "Consumo de electrodomésticos y factura mensual",
     "concrete": "Volumen de hormigón y sacos", "paint-floor-tile": "Pintura, tarima y azulejos: cantidades", "cable-size": "Sección de cable y caída de tensión", "ohms-law": "Ley de Ohm y potencia", "stairs": "Cálculo de escaleras (peldaños)", "roof-pitch": "Pendiente y superficie de tejado",
     "mortgage": "Calculadora de hipoteca y amortización anticipada", "rent-vs-buy": "¿Alquilar o comprar? A 30 años", "compound-interest": "Interés compuesto y jubilación", "debt-payoff": "Pagar deudas: avalancha vs bola de nieve", "salary-net": "Sueldo bruto a neto y subida", "inflation": "Inflación y poder adquisitivo",
     "statistics": "Desviación estándar e intervalo de confianza", "gpa": "Nota media y nota necesaria en el final", "workdays": "Días laborables entre dos fechas", "dough-hydration": "Hidratación de masa de pan y pizza", "recipe-scaler": "Escalar recetas y raciones"

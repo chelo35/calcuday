@@ -27,7 +27,7 @@
   },
   "tools": {
     "llm-token-cost": "Yapay Zekâ LLM Token & API Maliyeti", "gpu-vram": "Yapay Zekâ GPU VRAM & Sunucu Hesabı", "video-bitrate": "Video & Podcast Bitrate Depolama Hesabı", "saas-metrics": "SaaS Churn, LTV & Değerleme",
-    "ev-vs-gas": "Elektrikli vs Benzinli Araç 5 Yıllık Maliyet", "solar-roi": "Çatı Güneş Paneli Geri Dönüş (ROI)", "ac-btu": "Oda Klima BTU Hesabı", "appliance-energy": "Ev Aletleri Elektrik Faturası",
+    "ev-vs-gas": "Elektrikli vs Benzinli Araç 5 Yıllık Maliyet", "solar-roi": "Çatı Güneş Paneli Geri Dönüş (ROI)", "ac-btu": "Oda Klima BTU & Isıtma Kapasitesi", "appliance-energy": "Ev Aletleri Elektrik Tüketimi & Aylık Fatura",
     "concrete": "Beton Hacmi & Torba Hesabı", "paint-floor-tile": "Boya, Parke & Fayans Metrajı", "cable-size": "Kablo Kesiti & Gerilim Düşümü", "ohms-law": "Ohm Kanunu & Güç Hesabı", "stairs": "Merdiven Basamak Hesabı", "roof-pitch": "Çatı Eğimi & Alan Hesabı",
     "mortgage": "Konut Kredisi & Erken Ödeme Hesaplama", "rent-vs-buy": "Ev Almak mı Kiralamak mı? (30 Yıl)", "compound-interest": "Bileşik Faiz & Emeklilik Birikimi", "debt-payoff": "Borç Kapatma: Çığ vs Kartopu", "salary-net": "Brütten Nete Maaş & Zam Hesabı", "inflation": "Enflasyon & Alım Gücü Hesabı",
     "statistics": "Standart Sapma & Güven Aralığı", "gpa": "Not Ortalaması & Final Hedefi", "workdays": "İki Tarih Arası İş Günü", "dough-hydration": "Ekmek & Pizza Hamuru Hidrasyon", "recipe-scaler": "Tarif & Porsiyon Ölçekleyici"

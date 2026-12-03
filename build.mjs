@@ -216,6 +216,7 @@ for (const id of LIVE) {
     const S = { ...(s.o || {}), ...s.k, ...s.c, ...(s.x || {}), total: u.total };
     const ctx = { locale: t.locale, lang, cur, dur: t.dur };
     const pre = Core.render(T.compute(vals), S, ctx);
+    const unitOv = {}; if (T.presets) T.inputs.forEach((x) => { const p = (x.id === 'preset' || x.preset) && T.presets[vals[x.id]]; if (p && p._u) Object.assign(unitOv, p._u); });
     const lab = (id) => s.l[id] || s.l[id.replace(/\d+$/, '')] || id;
     const field = (i) => {
       const src = T.inputs.find((x) => x.id === i.id);
@@ -225,7 +226,7 @@ for (const id of LIVE) {
         return `<div class="field">${L1}<div class="ctl"><select id="f-${i.id}" name="${i.id}"${T.presets && (src.id === 'preset' || src.preset) ? ' data-preset' : ''}>${opts}</select></div></div>`;
       }
       if (i.type === 'text') return `<div class="field">${L1}<div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" autocomplete="off" maxlength="40" value="${esc(i.def)}"></div></div>`;
-      const unit = src.unit === 'cur' ? `<span class="u" data-cur>${cur}</span>` : src.unit ? `<span class="u">${esc(t.units[src.unit] || src.unit)}</span>` : '';
+      const uo = unitOv[i.id], unit = src.unit === 'cur' ? `<span class="u" data-cur>${cur}</span>` : uo || src.unit ? `<span class="u" data-u="${i.id}">${esc(uo || t.units[src.unit] || src.unit)}</span>` : '';
       return `<div class="field">${L1}<div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" inputmode="decimal" autocomplete="off" value="${i.def}">${unit}</div></div>`;
     };
     const byId = Object.fromEntries(inputs.map((i) => [i.id, i]));
