@@ -1,0 +1,140 @@
+{
+  "en": {
+    "slug": "gpa-final-grade-calculator",
+    "short": "Credit-weighted GPA and the final exam score you need to reach a target grade.",
+    "g": { "more": "Courses 4–6", "final": "Final exam: what do I need?" },
+    "l": { "scale": "Grading scale", "g": "Grade", "w": "Credits", "c1": "Course 1", "c2": "Course 2", "c3": "Course 3", "c4": "Course 4", "c5": "Course 5", "c6": "Course 6",
+      "fscale": "Scale of the course grade", "cur": "Current grade before the final", "fw": "Weight of the final", "target": "Grade you want", "pass": "Passing grade" },
+    "o": { "gpa4": "4.0 GPA (A = 4)", "p100": "0–100 points / %", "n20": "0–20 (France)", "n10": "0–10", "de": "1–5 (Germany, 1 = best)" },
+    "k": {
+      "kGpa": "Your GPA", "subCredits": "{v} credits counted",
+      "kNeed": "Final score needed for your target", "kNeedPass": "Final score needed to pass",
+      "subFeasible": "reachable", "subImpossible": "not reachable, even with a perfect final", "subSecured": "already safe, any final score works",
+      "kBest": "Best possible course grade", "subWorst": "with a zero on the final: {v}",
+      "eScale": "A course grade is outside the chosen scale.", "eFinal": "Current, target and passing grade must fit the course-grade scale.",
+      "invalid": "Please check the highlighted values.", "nNoCourses": "Add a credit value to at least one course to see your GPA."
+    },
+    "c": {
+      "c1": "Course 1", "c2": "Course 2", "c3": "Course 3", "c4": "Course 4", "c5": "Course 5", "c6": "Course 6",
+      "cFinal": "Course grade for every possible final score", "lFinalX": "final score", "lTargetL": "your target", "lPassL": "passing grade", "lCourse": "course grade",
+      "cCourses": "Grade per course",
+      "tSteps": "What each final score gives you", "lFinalCol": "Final exam", "lCourseCol": "Course grade", "lResult": "Result",
+      "sTarget": "target reached", "sPass": "passed", "sFail": "below passing"
+    }
+  },
+  "de": {
+    "slug": "notendurchschnitt-klausur-rechner",
+    "short": "Gewichteter Notendurchschnitt nach ECTS und die Klausurnote, die Sie für Ihre Zielnote brauchen.",
+    "g": { "more": "Module 4–6", "final": "Abschlussklausur: welche Note brauche ich?" },
+    "l": { "scale": "Notensystem", "g": "Note", "w": "ECTS", "c1": "Modul 1", "c2": "Modul 2", "c3": "Modul 3", "c4": "Modul 4", "c5": "Modul 5", "c6": "Modul 6",
+      "fscale": "Notensystem des Fachs", "cur": "Bisherige Note (z. B. Hausarbeit)", "fw": "Gewicht der Klausur", "target": "Gewünschte Endnote", "pass": "Bestehensgrenze" },
+    "o": { "gpa4": "4,0-GPA (USA, A = 4)", "p100": "0–100 Punkte / %", "n20": "0–20 (Frankreich)", "n10": "0–10", "de": "1–5 (1 = sehr gut)" },
+    "k": {
+      "kGpa": "Ihr Notendurchschnitt", "subCredits": "{v} ECTS berücksichtigt",
+      "kNeed": "Nötige Klausurnote für Ihr Ziel", "kNeedPass": "Nötige Klausurnote zum Bestehen",
+      "subFeasible": "erreichbar", "subImpossible": "selbst mit 1,0 nicht erreichbar", "subSecured": "schon sicher, jede Klausurnote reicht",
+      "kBest": "Bestmögliche Endnote", "subWorst": "bei 5,0 in der Klausur: {v}",
+      "eScale": "Eine Note liegt außerhalb des gewählten Notensystems.", "eFinal": "Bisherige Note, Ziel und Bestehensgrenze müssen zum Notensystem des Fachs passen.",
+      "invalid": "Bitte prüfen Sie die markierten Werte.", "nNoCourses": "Tragen Sie bei mindestens einem Modul ECTS ein, um den Durchschnitt zu sehen."
+    },
+    "c": {
+      "c1": "Modul 1", "c2": "Modul 2", "c3": "Modul 3", "c4": "Modul 4", "c5": "Modul 5", "c6": "Modul 6",
+      "cFinal": "Endnote für jede mögliche Klausurnote", "lFinalX": "Klausurnote", "lTargetL": "Ihr Ziel", "lPassL": "Bestehensgrenze", "lCourse": "Endnote",
+      "cCourses": "Note je Modul",
+      "tSteps": "Was jede Klausurnote ergibt", "lFinalCol": "Klausur", "lCourseCol": "Endnote", "lResult": "Ergebnis",
+      "sTarget": "Ziel erreicht", "sPass": "bestanden", "sFail": "nicht bestanden"
+    }
+  },
+  "fr": {
+    "slug": "calcul-moyenne-ponderee-note-examen",
+    "short": "Moyenne pondérée par coefficients et note à obtenir à l'examen final pour atteindre votre objectif.",
+    "g": { "more": "Matières 4 à 6", "final": "Examen final : quelle note me faut-il ?" },
+    "l": { "scale": "Barème", "g": "Note", "w": "Coefficient", "c1": "Matière 1", "c2": "Matière 2", "c3": "Matière 3", "c4": "Matière 4", "c5": "Matière 5", "c6": "Matière 6",
+      "fscale": "Barème de la matière", "cur": "Moyenne actuelle (contrôle continu)", "fw": "Poids de l'examen", "target": "Note visée", "pass": "Note de validation" },
+    "o": { "gpa4": "GPA sur 4 (A = 4)", "p100": "sur 100 / %", "n20": "sur 20", "n10": "sur 10", "de": "1 à 5 (Allemagne, 1 = meilleur)" },
+    "k": {
+      "kGpa": "Votre moyenne", "subCredits": "somme des coefficients : {v}",
+      "kNeed": "Note nécessaire pour l'objectif", "kNeedPass": "Note nécessaire pour valider",
+      "subFeasible": "atteignable", "subImpossible": "impossible, même avec la note maximale", "subSecured": "déjà acquis, n'importe quelle note suffit",
+      "kBest": "Meilleure note finale possible", "subWorst": "avec 0 à l'examen : {v}",
+      "eScale": "Une note dépasse le barème choisi.", "eFinal": "Moyenne actuelle, objectif et seuil doivent respecter le barème de la matière.",
+      "invalid": "Vérifiez les valeurs en rouge.", "nNoCourses": "Indiquez un coefficient pour au moins une matière afin de voir la moyenne."
+    },
+    "c": {
+      "c1": "Matière 1", "c2": "Matière 2", "c3": "Matière 3", "c4": "Matière 4", "c5": "Matière 5", "c6": "Matière 6",
+      "cFinal": "Note finale selon la note d'examen", "lFinalX": "note d'examen", "lTargetL": "objectif", "lPassL": "seuil de validation", "lCourse": "note finale",
+      "cCourses": "Note par matière",
+      "tSteps": "Ce que donne chaque note d'examen", "lFinalCol": "Examen", "lCourseCol": "Note finale", "lResult": "Résultat",
+      "sTarget": "objectif atteint", "sPass": "validé", "sFail": "non validé"
+    }
+  },
+  "es": {
+    "slug": "calculadora-nota-media-examen-final",
+    "short": "Nota media ponderada por créditos y la nota que necesitas en el examen final para llegar a tu objetivo.",
+    "g": { "more": "Asignaturas 4 a 6", "final": "Examen final: ¿qué nota necesito?" },
+    "l": { "scale": "Escala de notas", "g": "Nota", "w": "Créditos", "c1": "Asignatura 1", "c2": "Asignatura 2", "c3": "Asignatura 3", "c4": "Asignatura 4", "c5": "Asignatura 5", "c6": "Asignatura 6",
+      "fscale": "Escala de la asignatura", "cur": "Nota actual (evaluación continua)", "fw": "Peso del examen final", "target": "Nota que quieres", "pass": "Nota para aprobar" },
+    "o": { "gpa4": "GPA sobre 4 (A = 4)", "p100": "sobre 100 / %", "n20": "sobre 20 (Francia)", "n10": "sobre 10", "de": "1–5 (Alemania, 1 = mejor)" },
+    "k": {
+      "kGpa": "Tu nota media", "subCredits": "{v} créditos sumados",
+      "kNeed": "Nota necesaria para tu objetivo", "kNeedPass": "Nota necesaria para aprobar",
+      "subFeasible": "alcanzable", "subImpossible": "imposible, ni con un 10", "subSecured": "ya asegurado, vale cualquier nota",
+      "kBest": "Mejor nota final posible", "subWorst": "con un 0 en el final: {v}",
+      "eScale": "Hay una nota fuera de la escala elegida.", "eFinal": "La nota actual, el objetivo y el aprobado deben estar dentro de la escala de la asignatura.",
+      "invalid": "Revisa los valores marcados.", "nNoCourses": "Añade los créditos de al menos una asignatura para ver la media."
+    },
+    "c": {
+      "c1": "Asignatura 1", "c2": "Asignatura 2", "c3": "Asignatura 3", "c4": "Asignatura 4", "c5": "Asignatura 5", "c6": "Asignatura 6",
+      "cFinal": "Nota final según lo que saques en el examen", "lFinalX": "nota del examen", "lTargetL": "tu objetivo", "lPassL": "aprobado", "lCourse": "nota final",
+      "cCourses": "Nota por asignatura",
+      "tSteps": "Qué nota final obtienes con cada examen", "lFinalCol": "Examen", "lCourseCol": "Nota final", "lResult": "Resultado",
+      "sTarget": "objetivo cumplido", "sPass": "aprobado", "sFail": "suspenso"
+    }
+  },
+  "pt": {
+    "slug": "calculadora-media-ponderada-nota-prova-final",
+    "short": "Média ponderada por créditos (CR) e a nota que você precisa tirar na prova final para chegar à meta.",
+    "g": { "more": "Disciplinas 4 a 6", "final": "Prova final: quanto preciso tirar?" },
+    "l": { "scale": "Escala de notas", "g": "Nota", "w": "Créditos", "c1": "Disciplina 1", "c2": "Disciplina 2", "c3": "Disciplina 3", "c4": "Disciplina 4", "c5": "Disciplina 5", "c6": "Disciplina 6",
+      "fscale": "Escala da disciplina", "cur": "Média parcial antes da prova", "fw": "Peso da prova final", "target": "Média que você quer", "pass": "Média para aprovação" },
+    "o": { "gpa4": "GPA de 0 a 4 (A = 4)", "p100": "0 a 100 pontos / %", "n20": "0 a 20 (França)", "n10": "0 a 10", "de": "1 a 5 (Alemanha, 1 = melhor)" },
+    "k": {
+      "kGpa": "Sua média (CR)", "subCredits": "{v} créditos somados",
+      "kNeed": "Nota necessária para a meta", "kNeedPass": "Nota necessária para passar",
+      "subFeasible": "possível", "subImpossible": "impossível, nem com nota máxima", "subSecured": "já garantido, qualquer nota serve",
+      "kBest": "Melhor média final possível", "subWorst": "zerando a prova: {v}",
+      "eScale": "Uma nota está fora da escala escolhida.", "eFinal": "Média parcial, meta e média de aprovação precisam caber na escala da disciplina.",
+      "invalid": "Confira os valores destacados.", "nNoCourses": "Informe os créditos de pelo menos uma disciplina para ver a média."
+    },
+    "c": {
+      "c1": "Disciplina 1", "c2": "Disciplina 2", "c3": "Disciplina 3", "c4": "Disciplina 4", "c5": "Disciplina 5", "c6": "Disciplina 6",
+      "cFinal": "Média final para cada nota da prova", "lFinalX": "nota da prova", "lTargetL": "sua meta", "lPassL": "média de aprovação", "lCourse": "média final",
+      "cCourses": "Nota por disciplina",
+      "tSteps": "O que cada nota da prova final garante", "lFinalCol": "Prova final", "lCourseCol": "Média final", "lResult": "Resultado",
+      "sTarget": "meta atingida", "sPass": "aprovado", "sFail": "reprovado"
+    }
+  },
+  "tr": {
+    "slug": "not-ortalamasi-final-notu-hesaplama",
+    "short": "AKTS ağırlıklı not ortalaması (AGNO) ve hedef harf notu için finalden kaç almanız gerektiği.",
+    "g": { "more": "4.–6. dersler", "final": "Final: kaç almam lazım?" },
+    "l": { "scale": "Not sistemi", "g": "Not", "w": "AKTS / kredi", "c1": "1. ders", "c2": "2. ders", "c3": "3. ders", "c4": "4. ders", "c5": "5. ders", "c6": "6. ders",
+      "fscale": "Dersin not sistemi", "cur": "Vize (yıl içi) notu", "fw": "Finalin ağırlığı", "target": "Hedef ortalama", "pass": "Geçme notu" },
+    "o": { "gpa4": "4'lük sistem (AA = 4)", "p100": "100'lük sistem", "n20": "20'lik sistem (Fransa)", "n10": "10'luk sistem", "de": "1–5 (Almanya, 1 en iyi)" },
+    "k": {
+      "kGpa": "Not ortalamanız", "subCredits": "{v} AKTS hesaba katıldı",
+      "kNeed": "Hedef için gereken final notu", "kNeedPass": "Geçmek için gereken final notu",
+      "subFeasible": "ulaşılabilir", "subImpossible": "finalden tam not alsanız bile yetmez", "subSecured": "zaten garanti, finalden kaç alırsanız alın",
+      "kBest": "Alabileceğiniz en yüksek ortalama", "subWorst": "finalden 0 alırsanız: {v}",
+      "eScale": "Bir not seçilen not sisteminin dışında.", "eFinal": "Vize, hedef ve geçme notu dersin not sistemine uymalı.",
+      "invalid": "Lütfen işaretli değerleri kontrol edin.", "nNoCourses": "Ortalamayı görmek için en az bir derse AKTS girin."
+    },
+    "c": {
+      "c1": "1. ders", "c2": "2. ders", "c3": "3. ders", "c4": "4. ders", "c5": "5. ders", "c6": "6. ders",
+      "cFinal": "Final notuna göre dönem sonu ortalaması", "lFinalX": "final notu", "lTargetL": "hedefiniz", "lPassL": "geçme notu", "lCourse": "ders ortalaması",
+      "cCourses": "Ders başına not",
+      "tSteps": "Her final notu size ne kazandırır", "lFinalCol": "Final", "lCourseCol": "Ders ortalaması", "lResult": "Sonuç",
+      "sTarget": "hedefe ulaşıldı", "sPass": "geçti", "sFail": "kaldı"
+    }
+  }
+}

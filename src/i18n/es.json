@@ -21,7 +21,7 @@
     "offline": "Estás sin conexión. Las calculadoras que ya abriste siguen funcionando.", "skip": "Saltar al contenido"
   },
   "dur": { "y1": "1 año", "m1": "1 mes", "y": "{n} años", "m": "{n} meses", "h": "{n} h", "min": "{n} min" },
-  "units": { "hw": "h/sem.", "yr": "años", "mo": "n.º", "%": "%", "min": "min", "mons": "meses", "hmo": "h/mes", "day": "al día", "dmo": "días", "tok": "tokens" },
+  "units": { "hd": "h/día", "hw": "h/sem.", "yr": "años", "mo": "n.º", "%": "%", "min": "min", "mons": "meses", "hmo": "h/mes", "day": "al día", "dmo": "días", "tok": "tokens" },
   "cats": {
     "ai": "IA y Tecnología", "energy": "Energía y Coche eléctrico", "build": "Construcción e Ingeniería", "finance": "Finanzas personales", "edu": "Matemáticas, Estudio y Cocina"
   },

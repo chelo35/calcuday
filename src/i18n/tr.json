@@ -21,7 +21,7 @@
     "offline": "Çevrimdışısınız. Daha önce açtığınız araçlar çalışmaya devam eder.", "skip": "İçeriğe geç"
   },
   "dur": { "y": "{n} yıl", "m": "{n} ay", "h": "{n} sa", "min": "{n} dk" },
-  "units": { "hw": "saat/hafta", "yr": "yıl", "mo": ". ay", "%": "%", "min": "dk", "mons": "ay", "hmo": "saat/ay", "day": "günde", "dmo": "gün", "tok": "token" },
+  "units": { "hd": "sa/gün", "hw": "saat/hafta", "yr": "yıl", "mo": ". ay", "%": "%", "min": "dk", "mons": "ay", "hmo": "saat/ay", "day": "günde", "dmo": "gün", "tok": "token" },
   "cats": {
     "ai": "Yapay Zekâ & Teknoloji", "energy": "Enerji & Elektrikli Araç", "build": "İnşaat & Mühendislik", "finance": "Bireysel Finans", "edu": "Matematik, Eğitim & Mutfak"
   },

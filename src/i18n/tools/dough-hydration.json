@@ -1,0 +1,128 @@
+{
+  "en": {
+    "slug": "dough-hydration-calculator",
+    "short": "Baker's-percentage dough calculator: flour, water, salt and yeast for pizza or bread at any hydration.",
+    "g": { "extra": "Oil, sugar and sourdough starter" },
+    "l": { "style": "Dough style (fills typical values)", "mode": "Start from", "count": "Number of dough balls / loaves", "ballW": "Weight per ball", "flour": "Total flour", "hyd": "Hydration", "salt": "Salt", "ytype": "Yeast type", "yeast": "Yeast (as instant dry)", "oil": "Oil or butter", "sugar": "Sugar", "ino": "Sourdough starter", "shyd": "Starter hydration" },
+    "o": { "neapolitan": "Neapolitan pizza", "ny": "New York pizza", "teglia": "Roman pan pizza (teglia)", "baguette": "Baguette", "ciabatta": "Ciabatta", "focaccia": "Focaccia", "sandwich": "Sandwich loaf", "balls": "Number × weight of balls", "flour": "Amount of flour", "instant": "Instant dry yeast", "dry": "Active dry yeast", "fresh": "Fresh yeast" },
+    "k": {
+      "kFlour": "Flour", "subDough": "{v} of dough in total",
+      "kWater": "Water", "subMl": "= {v} ml", "subFromStarter": "+ {v} g of water inside the starter",
+      "kHyd": "Hydration", "subStiff": "stiff, easy to shape", "subMid": "medium, classic pizza and bread", "subHigh": "wet, open crumb, needs folds", "subVery": "very wet, pan or tray dough",
+      "kSalt": "Salt", "subYeast_instant": "instant yeast {v} g", "subYeast_dry": "active dry yeast {v} g", "subYeast_fresh": "fresh yeast {v} g",
+      "eStarter": "The starter holds more water than the whole dough. Lower the starter amount or raise the hydration.",
+      "invalid": "Please check the highlighted values.", "nBoth": "You use both starter and commercial yeast. That works, but the dough will rise much faster than either alone."
+    },
+    "c": {
+      "cMix": "What goes into the bowl", "iFlour": "Flour", "iWater": "Water", "iStarter": "Starter", "iSalt": "Salt", "iOil": "Oil / butter", "iSugar": "Sugar", "iTotal": "Total dough",
+      "y_instant": "Instant yeast", "y_dry": "Active dry yeast", "y_fresh": "Fresh yeast",
+      "cStyles": "Your hydration vs. classic doughs", "lYours": "Your dough",
+      "tRecipe": "Recipe in baker's percent", "lIngr": "Ingredient", "lBaker": "Baker's %", "lGrams": "Grams", "lPerBall": "Per ball", "lPerBatch": "Per batch"
+    }
+  },
+  "de": {
+    "slug": "teig-hydration-rechner",
+    "short": "Bäckerprozente: Mehl, Wasser, Salz und Hefe für Pizza oder Brot bei jeder Teigausbeute.",
+    "g": { "extra": "Öl, Zucker und Sauerteig" },
+    "l": { "style": "Teigart (füllt typische Werte)", "mode": "Ausgangspunkt", "count": "Anzahl Teiglinge / Brote", "ballW": "Gewicht je Teigling", "flour": "Mehl gesamt", "hyd": "Hydration", "salt": "Salz", "ytype": "Hefeart", "yeast": "Hefe (als Trockenhefe)", "oil": "Öl oder Butter", "sugar": "Zucker", "ino": "Sauerteig-Anstellgut", "shyd": "Hydration des Sauerteigs" },
+    "o": { "neapolitan": "Neapolitanische Pizza", "ny": "New-York-Pizza", "teglia": "Römische Blechpizza (Teglia)", "baguette": "Baguette", "ciabatta": "Ciabatta", "focaccia": "Focaccia", "sandwich": "Kastenweißbrot", "balls": "Anzahl × Gewicht der Teiglinge", "flour": "Mehlmenge", "instant": "Trockenhefe (instant)", "dry": "Aktive Trockenhefe", "fresh": "Frischhefe" },
+    "k": {
+      "kFlour": "Mehl", "subDough": "{v} Teig insgesamt",
+      "kWater": "Wasser", "subMl": "= {v} ml", "subFromStarter": "+ {v} g Wasser im Sauerteig",
+      "kHyd": "Hydration", "subStiff": "fest, leicht zu formen", "subMid": "mittel, klassisch für Pizza und Brot", "subHigh": "weich, offene Krume, Dehnen und Falten nötig", "subVery": "sehr weich, für Blech oder Form",
+      "kSalt": "Salz", "subYeast_instant": "Trockenhefe {v} g", "subYeast_dry": "aktive Trockenhefe {v} g", "subYeast_fresh": "Frischhefe {v} g",
+      "eStarter": "Der Sauerteig enthält mehr Wasser als der ganze Teig. Weniger Anstellgut oder höhere Hydration wählen.",
+      "invalid": "Bitte prüfen Sie die markierten Werte.", "nBoth": "Sie verwenden Sauerteig und Hefe zusammen. Das geht, der Teig geht dann aber deutlich schneller."
+    },
+    "c": {
+      "cMix": "Was in die Schüssel kommt", "iFlour": "Mehl", "iWater": "Wasser", "iStarter": "Sauerteig", "iSalt": "Salz", "iOil": "Öl / Butter", "iSugar": "Zucker", "iTotal": "Teig gesamt",
+      "y_instant": "Trockenhefe", "y_dry": "Aktive Trockenhefe", "y_fresh": "Frischhefe",
+      "cStyles": "Ihre Hydration im Vergleich", "lYours": "Ihr Teig",
+      "tRecipe": "Rezept in Bäckerprozent", "lIngr": "Zutat", "lBaker": "Bäckerprozent", "lGrams": "Gramm", "lPerBall": "Je Teigling", "lPerBatch": "Je Ansatz"
+    }
+  },
+  "fr": {
+    "slug": "calcul-hydratation-pate-pain-pizza",
+    "short": "Pourcentages du boulanger : farine, eau, sel et levure pour pizza ou pain à n'importe quelle hydratation.",
+    "g": { "extra": "Huile, sucre et levain" },
+    "l": { "style": "Type de pâte (valeurs typiques)", "mode": "Partir de", "count": "Nombre de pâtons / pains", "ballW": "Poids par pâton", "flour": "Farine totale", "hyd": "Hydratation", "salt": "Sel", "ytype": "Type de levure", "yeast": "Levure (en levure sèche instantanée)", "oil": "Huile ou beurre", "sugar": "Sucre", "ino": "Levain", "shyd": "Hydratation du levain" },
+    "o": { "neapolitan": "Pizza napolitaine", "ny": "Pizza New York", "teglia": "Pizza romaine en plaque", "baguette": "Baguette", "ciabatta": "Ciabatta", "focaccia": "Focaccia", "sandwich": "Pain de mie", "balls": "Nombre × poids des pâtons", "flour": "Quantité de farine", "instant": "Levure sèche instantanée", "dry": "Levure sèche active", "fresh": "Levure fraîche" },
+    "k": {
+      "kFlour": "Farine", "subDough": "{v} de pâte au total",
+      "kWater": "Eau", "subMl": "= {v} ml", "subFromStarter": "+ {v} g d'eau dans le levain",
+      "kHyd": "Hydratation", "subStiff": "ferme, facile à façonner", "subMid": "moyenne, classique pour pizza et pain", "subHigh": "souple, mie alvéolée, rabats nécessaires", "subVery": "très hydratée, pour plaque ou moule",
+      "kSalt": "Sel", "subYeast_instant": "levure instantanée {v} g", "subYeast_dry": "levure sèche active {v} g", "subYeast_fresh": "levure fraîche {v} g",
+      "eStarter": "Le levain contient plus d'eau que toute la pâte. Baissez le levain ou augmentez l'hydratation.",
+      "invalid": "Vérifiez les valeurs en rouge.", "nBoth": "Vous combinez levain et levure. C'est possible, mais la pâte lèvera bien plus vite."
+    },
+    "c": {
+      "cMix": "Ce qui va dans le pétrin", "iFlour": "Farine", "iWater": "Eau", "iStarter": "Levain", "iSalt": "Sel", "iOil": "Huile / beurre", "iSugar": "Sucre", "iTotal": "Pâte totale",
+      "y_instant": "Levure instantanée", "y_dry": "Levure sèche active", "y_fresh": "Levure fraîche",
+      "cStyles": "Votre hydratation face aux pâtes classiques", "lYours": "Votre pâte",
+      "tRecipe": "Recette en pourcentages du boulanger", "lIngr": "Ingrédient", "lBaker": "% boulanger", "lGrams": "Grammes", "lPerBall": "Par pâton", "lPerBatch": "Par fournée"
+    }
+  },
+  "es": {
+    "slug": "calculadora-hidratacion-masa-pan-pizza",
+    "short": "Porcentaje panadero: harina, agua, sal y levadura para pizza o pan con cualquier hidratación.",
+    "g": { "extra": "Aceite, azúcar y masa madre" },
+    "l": { "style": "Tipo de masa (rellena valores típicos)", "mode": "Partir de", "count": "Número de bolas / panes", "ballW": "Peso por bola", "flour": "Harina total", "hyd": "Hidratación", "salt": "Sal", "ytype": "Tipo de levadura", "yeast": "Levadura (como seca instantánea)", "oil": "Aceite o mantequilla", "sugar": "Azúcar", "ino": "Masa madre", "shyd": "Hidratación de la masa madre" },
+    "o": { "neapolitan": "Pizza napolitana", "ny": "Pizza neoyorquina", "teglia": "Pizza romana en bandeja", "baguette": "Baguette", "ciabatta": "Chapata", "focaccia": "Focaccia", "sandwich": "Pan de molde", "balls": "Número × peso de bolas", "flour": "Cantidad de harina", "instant": "Levadura seca instantánea", "dry": "Levadura seca activa", "fresh": "Levadura fresca" },
+    "k": {
+      "kFlour": "Harina", "subDough": "{v} de masa en total",
+      "kWater": "Agua", "subMl": "= {v} ml", "subFromStarter": "+ {v} g de agua dentro de la masa madre",
+      "kHyd": "Hidratación", "subStiff": "firme, fácil de formar", "subMid": "media, clásica para pizza y pan", "subHigh": "húmeda, miga abierta, necesita pliegues", "subVery": "muy húmeda, para bandeja o molde",
+      "kSalt": "Sal", "subYeast_instant": "levadura instantánea {v} g", "subYeast_dry": "levadura seca activa {v} g", "subYeast_fresh": "levadura fresca {v} g",
+      "eStarter": "La masa madre lleva más agua que toda la masa. Reduce la masa madre o sube la hidratación.",
+      "invalid": "Revisa los valores marcados.", "nBoth": "Usas masa madre y levadura a la vez. Funciona, pero la masa subirá mucho más rápido."
+    },
+    "c": {
+      "cMix": "Lo que va al bol", "iFlour": "Harina", "iWater": "Agua", "iStarter": "Masa madre", "iSalt": "Sal", "iOil": "Aceite / mantequilla", "iSugar": "Azúcar", "iTotal": "Masa total",
+      "y_instant": "Levadura instantánea", "y_dry": "Levadura seca activa", "y_fresh": "Levadura fresca",
+      "cStyles": "Tu hidratación frente a masas clásicas", "lYours": "Tu masa",
+      "tRecipe": "Receta en porcentaje panadero", "lIngr": "Ingrediente", "lBaker": "% panadero", "lGrams": "Gramos", "lPerBall": "Por bola", "lPerBatch": "Por tanda"
+    }
+  },
+  "pt": {
+    "slug": "calculadora-hidratacao-massa-pao-pizza",
+    "short": "Porcentagem de padeiro: farinha, água, sal e fermento para pizza ou pão em qualquer hidratação.",
+    "g": { "extra": "Azeite, açúcar e levain" },
+    "l": { "style": "Tipo de massa (preenche valores típicos)", "mode": "Começar por", "count": "Número de bolinhas / pães", "ballW": "Peso de cada bolinha", "flour": "Farinha total", "hyd": "Hidratação", "salt": "Sal", "ytype": "Tipo de fermento", "yeast": "Fermento (como seco instantâneo)", "oil": "Azeite ou manteiga", "sugar": "Açúcar", "ino": "Fermento natural (levain)", "shyd": "Hidratação do levain" },
+    "o": { "neapolitan": "Pizza napolitana", "ny": "Pizza nova-iorquina", "teglia": "Pizza romana de assadeira", "baguette": "Baguete", "ciabatta": "Ciabatta", "focaccia": "Focaccia", "sandwich": "Pão de forma", "balls": "Quantidade × peso das bolinhas", "flour": "Quantidade de farinha", "instant": "Fermento seco instantâneo", "dry": "Fermento seco ativo", "fresh": "Fermento fresco" },
+    "k": {
+      "kFlour": "Farinha", "subDough": "{v} de massa no total",
+      "kWater": "Água", "subMl": "= {v} ml", "subFromStarter": "+ {v} g de água dentro do levain",
+      "kHyd": "Hidratação", "subStiff": "firme, fácil de modelar", "subMid": "média, clássica para pizza e pão", "subHigh": "úmida, miolo aberto, pede dobras", "subVery": "muito úmida, para assadeira ou forma",
+      "kSalt": "Sal", "subYeast_instant": "fermento instantâneo {v} g", "subYeast_dry": "fermento seco ativo {v} g", "subYeast_fresh": "fermento fresco {v} g",
+      "eStarter": "O levain tem mais água que a massa inteira. Diminua o levain ou aumente a hidratação.",
+      "invalid": "Confira os valores destacados.", "nBoth": "Você usa levain e fermento juntos. Funciona, mas a massa vai crescer bem mais rápido."
+    },
+    "c": {
+      "cMix": "O que vai para a tigela", "iFlour": "Farinha", "iWater": "Água", "iStarter": "Levain", "iSalt": "Sal", "iOil": "Azeite / manteiga", "iSugar": "Açúcar", "iTotal": "Massa total",
+      "y_instant": "Fermento instantâneo", "y_dry": "Fermento seco ativo", "y_fresh": "Fermento fresco",
+      "cStyles": "Sua hidratação e as massas clássicas", "lYours": "Sua massa",
+      "tRecipe": "Receita em porcentagem de padeiro", "lIngr": "Ingrediente", "lBaker": "% de padeiro", "lGrams": "Gramas", "lPerBall": "Por bolinha", "lPerBatch": "Por fornada"
+    }
+  },
+  "tr": {
+    "slug": "hamur-hidrasyon-hesaplama",
+    "short": "Fırıncı yüzdesiyle pizza ve ekmek hamuru: istediğiniz hidrasyonda un, su, tuz ve maya miktarı.",
+    "g": { "extra": "Yağ, şeker ve ekşi maya" },
+    "l": { "style": "Hamur türü (tipik değerleri doldurur)", "mode": "Hesap şekli", "count": "Beze / somun sayısı", "ballW": "Beze başına ağırlık", "flour": "Toplam un", "hyd": "Hidrasyon", "salt": "Tuz", "ytype": "Maya türü", "yeast": "Maya (instant kuru maya cinsinden)", "oil": "Yağ veya tereyağı", "sugar": "Şeker", "ino": "Ekşi maya (levain)", "shyd": "Ekşi mayanın hidrasyonu" },
+    "o": { "neapolitan": "Napoli pizzası", "ny": "New York pizzası", "teglia": "Roma tepsi pizzası", "baguette": "Baget", "ciabatta": "Ciabatta", "focaccia": "Focaccia", "sandwich": "Tost ekmeği", "balls": "Beze sayısı × ağırlığı", "flour": "Un miktarı", "instant": "İnstant kuru maya", "dry": "Aktif kuru maya", "fresh": "Yaş maya" },
+    "k": {
+      "kFlour": "Un", "subDough": "toplam {v} hamur",
+      "kWater": "Su", "subMl": "= {v} ml", "subFromStarter": "+ ekşi mayanın içinde {v} g su",
+      "kHyd": "Hidrasyon", "subStiff": "sıkı, kolay şekil alır", "subMid": "orta, klasik pizza ve ekmek", "subHigh": "yumuşak, iri gözenek, katlama ister", "subVery": "çok sulu, tepsi veya kalıp hamuru",
+      "kSalt": "Tuz", "subYeast_instant": "instant maya {v} g", "subYeast_dry": "aktif kuru maya {v} g", "subYeast_fresh": "yaş maya {v} g",
+      "eStarter": "Ekşi mayadaki su tüm hamurun suyundan fazla. Ekşi mayayı azaltın ya da hidrasyonu artırın.",
+      "invalid": "Lütfen işaretli değerleri kontrol edin.", "nBoth": "Ekşi maya ile hazır mayayı birlikte kullanıyorsunuz. Olur, ama hamur çok daha hızlı kabarır."
+    },
+    "c": {
+      "cMix": "Kaba neler giriyor", "iFlour": "Un", "iWater": "Su", "iStarter": "Ekşi maya", "iSalt": "Tuz", "iOil": "Yağ / tereyağı", "iSugar": "Şeker", "iTotal": "Toplam hamur",
+      "y_instant": "İnstant maya", "y_dry": "Aktif kuru maya", "y_fresh": "Yaş maya",
+      "cStyles": "Hidrasyonunuz ve klasik hamurlar", "lYours": "Sizin hamurunuz",
+      "tRecipe": "Fırıncı yüzdesiyle tarif", "lIngr": "Malzeme", "lBaker": "Fırıncı %", "lGrams": "Gram", "lPerBall": "Beze başına", "lPerBatch": "Parti başına"
+    }
+  }
+}
