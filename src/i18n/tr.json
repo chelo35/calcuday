@@ -1,0 +1,59 @@
+{
+  "lang": "tr", "locale": "tr-TR", "name": "Türkçe",
+  "ui": {
+    "total": "Toplam",
+    "search": "Hesaplayıcı ara…", "searchLabel": "Hesaplayıcı ara", "voiceSearch": "Sesle ara", "listening": "Dinleniyor…",
+    "noResults": "Araç bulunamadı. Başka bir kelime deneyin.", "theme": "Koyu modu aç/kapat", "language": "Dil",
+    "allTools": "Tüm araçlar", "soon": "Yakında", "home": "Ana sayfa", "categories": "Kategoriler",
+    "inputs": "Değerleriniz", "results": "Sonuçlar", "reset": "Sıfırla",
+    "showChart": "Grafikleri göster", "hideChart": "Grafikleri gizle", "showTable": "Yıllık tabloyu göster", "hideTable": "Yıllık tabloyu gizle",
+    "share": "Paylaş", "copyLink": "Bağlantıyı kopyala", "copied": "Bağlantı kopyalandı", "print": "Yazdır / PDF kaydet",
+    "voiceFill": "Sesle doldur", "voiceFillHint": "Sayıları sırayla söyleyin, ör. “üç milyon, iki virgül altı, on”.",
+    "compare": "A ile B'yi karşılaştır", "compareHint": "Mevcut sonucunuz A senaryosu olarak saklandı. Herhangi bir değeri değiştirin, B senaryosu yanında görünsün.",
+    "compareClear": "Karşılaştırmayı kapat", "scenarioA": "Senaryo A", "scenarioB": "Senaryo B", "diff": "Fark",
+    "recent": "Son hesaplamalar", "clearRecent": "Temizle",
+    "howTo": "Nasıl kullanılır?", "formula": "Formül", "example": "Örnek senaryo", "tips": "İpuçları", "faq": "Sık sorulan sorular",
+    "invalid": "Lütfen işaretli değerleri kontrol edin.",
+    "disclaimer": "Sonuçlar planlama amaçlı tahminlerdir; finansal, hukuki veya mühendislik tavsiyesi değildir.",
+    "ad": "Reklam", "footerTag": "Tamamen tarayıcınızda çalışan ücretsiz hesaplayıcılar. Girdiğiniz hiçbir veri cihazınızdan çıkmaz.",
+    "about": "Hakkımızda ve iletişim", "privacy": "Gizlilik ve koşullar", "contact": "İletişim",
+    "notFoundTitle": "Sayfa bulunamadı", "notFoundText": "Bu sayfa yok ya da taşındı. Yukarıdaki aramayı kullanın veya ana sayfaya dönün.", "backHome": "Ana sayfaya dön",
+    "offline": "Çevrimdışısınız. Daha önce açtığınız araçlar çalışmaya devam eder.", "skip": "İçeriğe geç"
+  },
+  "dur": { "y": "{n} yıl", "m": "{n} ay" },
+  "units": { "yr": "yıl", "mo": ". ay", "%": "%" },
+  "cats": {
+    "ai": "Yapay Zekâ & Teknoloji", "energy": "Enerji & Elektrikli Araç", "build": "İnşaat & Mühendislik", "finance": "Bireysel Finans", "edu": "Matematik, Eğitim & Mutfak"
+  },
+  "tools": {
+    "llm-token-cost": "Yapay Zekâ LLM Token & API Maliyeti", "gpu-vram": "Yapay Zekâ GPU VRAM & Sunucu Hesabı", "video-bitrate": "Video & Podcast Bitrate Depolama Hesabı", "saas-metrics": "SaaS Churn, LTV & Değerleme",
+    "ev-vs-gas": "Elektrikli vs Benzinli Araç 5 Yıllık Maliyet", "solar-roi": "Çatı Güneş Paneli Geri Dönüş (ROI)", "ac-btu": "Oda Klima BTU Hesabı", "appliance-energy": "Ev Aletleri Elektrik Faturası",
+    "concrete": "Beton Hacmi & Torba Hesabı", "paint-floor-tile": "Boya, Parke & Fayans Metrajı", "cable-size": "Kablo Kesiti & Gerilim Düşümü", "ohms-law": "Ohm Kanunu & Güç Hesabı", "stairs": "Merdiven Basamak Hesabı", "roof-pitch": "Çatı Eğimi & Alan Hesabı",
+    "mortgage": "Konut Kredisi & Erken Ödeme Hesaplama", "rent-vs-buy": "Ev Almak mı Kiralamak mı? (30 Yıl)", "compound-interest": "Bileşik Faiz & Emeklilik Birikimi", "debt-payoff": "Borç Kapatma: Çığ vs Kartopu", "salary-net": "Brütten Nete Maaş & Zam Hesabı", "inflation": "Enflasyon & Alım Gücü Hesabı",
+    "statistics": "Standart Sapma & Güven Aralığı", "gpa": "Not Ortalaması & Final Hedefi", "workdays": "İki Tarih Arası İş Günü", "dough-hydration": "Ekmek & Pizza Hamuru Hidrasyon", "recipe-scaler": "Tarif & Porsiyon Ölçekleyici"
+  },
+  "slugs": { "mortgage": "konut-kredisi-hesaplama", "about": "hakkimizda", "privacy": "gizlilik" },
+  "home": {
+    "badges": ["%100 tarayıcıda", "Çevrimdışı çalışır", "6 dil"],
+    "title": "CalcuDay – Ücretsiz Mühendislik, Finans ve Yapay Zekâ Hesaplayıcıları",
+    "description": "Konut kredisi, enerji, inşaat, yapay zekâ maliyeti ve daha fazlası için hızlı ve gizli hesaplayıcılar. Net rakamlar, isteğe bağlı grafikler, çevrimdışı çalışır.",
+    "h1": "Resmin tamamını gösteren hesaplayıcılar",
+    "lead": "Önce net rakamlar, istediğinizde grafikler. Her araç tarayıcınızda çalışır; anında sonuç verir, verinizi saklamaz ve internet olmadan da açılır.",
+    "featured": "Buradan başlayın",
+    "why": [
+      { "t": "Önce rakamlar", "d": "En üstte dört özet sonuç, gizlenebilir grafikler ve ayrıntı isteyenler için tam tablo." },
+      { "t": "Senaryo karşılaştır", "d": "Bir sonucu A olarak kaydedin, tek bir değeri değiştirin ve farkı yan yana görün." },
+      { "t": "Gizlilik esaslı", "d": "Üyelik yok, sunucu yok. Değerleriniz yalnızca paylaştığınız bağlantıda ve kendi tarayıcınızda durur." }
+    ]
+  },
+  "t": {
+    "mortgage": {
+      "short": "Aylık taksit, toplam faiz ve ara ödemelerin ne kadar kazandırdığı.",
+      "group": "Erken / ara ödeme planı",
+      "l": { "amount": "Kredi tutarı", "rate": "Faiz oranı", "ratePeriod": "Faiz oranı türü", "years": "Vade", "method": "Geri ödeme türü", "extra": "Her ay ek ödeme", "lump": "Tek seferlik ara ödeme", "lumpMonth": "Ödeme yapılacak ay", "mode": "Ara ödemeden sonra", "cur": "Para birimi" },
+      "o": { "year": "yıllık", "month": "aylık", "annuity": "Eşit taksitli", "linear": "Eşit anaparalı (azalan taksit)", "term": "Vadeyi kısalt", "payment": "Taksiti düşür" },
+      "k": { "kPayment": "Aylık taksit", "subMonthly": "anapara + faiz", "subFirst": "ilk taksit, sonra azalır", "kInterest": "Toplam faiz", "subTotalPaid": "toplam ödeme {v}", "kSaved": "Faiz tasarrufu", "subPct": "{v} daha az faiz", "kPayoff": "Kredi biter", "subEarlier": "{v} erken", "kLastPayment": "Yeni aylık taksit", "subWas": "önceki {v}" },
+      "c": { "cSplit": "Anapara ve faiz", "cCompare": "Toplam faiz", "cBalance": "Kalan borç", "lPrincipal": "Anapara", "lInterest": "Faiz", "lWithout": "Ek ödemesiz", "lWith": "Ek ödemeli", "lYear": "Yıl", "lBalance": "Kalan", "tSchedule": "Yıllık ödeme planı" }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "lang": "de", "locale": "de-DE", "name": "Deutsch",
+  "ui": {
+    "total": "Gesamt",
+    "search": "Rechner suchen…", "searchLabel": "Rechner suchen", "voiceSearch": "Per Sprache suchen", "listening": "Ich höre zu…",
+    "noResults": "Kein Rechner gefunden. Versuchen Sie ein anderes Wort.", "theme": "Dunkelmodus umschalten", "language": "Sprache",
+    "allTools": "Alle Rechner", "soon": "Bald", "home": "Startseite", "categories": "Kategorien",
+    "inputs": "Ihre Angaben", "results": "Ergebnis", "reset": "Zurücksetzen",
+    "showChart": "Diagramme zeigen", "hideChart": "Diagramme ausblenden", "showTable": "Jahrestabelle zeigen", "hideTable": "Jahrestabelle ausblenden",
+    "share": "Teilen", "copyLink": "Link kopieren", "copied": "Link kopiert", "print": "Drucken / als PDF",
+    "voiceFill": "Per Sprache ausfüllen", "voiceFillHint": "Nennen Sie die Zahlen der Reihe nach, z. B. „vierhunderttausend, drei Komma sechs, fünfundzwanzig“.",
+    "compare": "A mit B vergleichen", "compareHint": "Ihr aktuelles Ergebnis ist als Szenario A gespeichert. Ändern Sie einen Wert, dann erscheint Szenario B daneben.",
+    "compareClear": "Vergleich beenden", "scenarioA": "Szenario A", "scenarioB": "Szenario B", "diff": "Differenz",
+    "recent": "Letzte Berechnungen", "clearRecent": "Löschen",
+    "howTo": "So funktioniert’s", "formula": "Formel", "example": "Rechenbeispiel", "tips": "Tipps", "faq": "Häufige Fragen",
+    "invalid": "Bitte prüfen Sie die markierten Werte.",
+    "disclaimer": "Alle Ergebnisse sind Schätzungen zur Planung und keine Finanz-, Rechts- oder Ingenieurberatung.",
+    "ad": "Anzeige", "footerTag": "Kostenlose Rechner, die zu 100 % im Browser laufen. Ihre Eingaben verlassen nie Ihr Gerät.",
+    "about": "Über uns & Kontakt", "privacy": "Datenschutz & Nutzung", "contact": "Kontakt",
+    "notFoundTitle": "Seite nicht gefunden", "notFoundText": "Diese Seite gibt es nicht oder sie wurde verschoben. Nutzen Sie die Suche oben oder gehen Sie zur Startseite.", "backHome": "Zur Startseite",
+    "offline": "Sie sind offline. Bereits geöffnete Rechner funktionieren weiter.", "skip": "Zum Inhalt springen"
+  },
+  "dur": { "y": "{n} J.", "m": "{n} Mon." },
+  "units": { "yr": "Jahre", "mo": "Nr.", "%": "%" },
+  "cats": {
+    "ai": "KI & Technik", "energy": "Energie & E-Auto", "build": "Bau & Technik", "finance": "Private Finanzen", "edu": "Mathe, Lernen & Küche"
+  },
+  "tools": {
+    "llm-token-cost": "KI-LLM Token- & API-Kostenrechner", "gpu-vram": "KI-GPU-VRAM & Server-Rechner", "video-bitrate": "Video- & Podcast-Bitrate-Speicherrechner", "saas-metrics": "SaaS Churn-, LTV- & Bewertungsrechner",
+    "ev-vs-gas": "E-Auto vs. Benziner: 5-Jahres-Kostenvergleich", "solar-roi": "Photovoltaik-Rendite (Dachanlage)", "ac-btu": "Klimaanlage BTU-/kW-Rechner", "appliance-energy": "Stromkosten von Haushaltsgeräten",
+    "concrete": "Beton-Volumen & Sackrechner", "paint-floor-tile": "Farbe, Parkett & Fliesen Bedarfsrechner", "cable-size": "Kabelquerschnitt & Spannungsfall", "ohms-law": "Ohmsches Gesetz & Leistung", "stairs": "Treppenrechner (Stufen & Steigung)", "roof-pitch": "Dachneigung & Dachfläche",
+    "mortgage": "Tilgungsrechner mit Sondertilgung", "rent-vs-buy": "Mieten oder Kaufen? 30-Jahres-Vergleich", "compound-interest": "Zinseszins & Altersvorsorge", "debt-payoff": "Schulden tilgen: Lawine vs. Schneeball", "salary-net": "Brutto-Netto & Gehaltserhöhung", "inflation": "Inflation & Kaufkraft",
+    "statistics": "Standardabweichung & Konfidenzintervall", "gpa": "Notendurchschnitt & Zielnote", "workdays": "Arbeitstage zwischen zwei Daten", "dough-hydration": "Brot- & Pizzateig Hydration", "recipe-scaler": "Rezept & Portionen umrechnen"
+  },
+  "slugs": { "mortgage": "tilgungsrechner-sondertilgung", "about": "ueber-uns", "privacy": "datenschutz" },
+  "home": {
+    "badges": ["100 % im Browser", "Funktioniert offline", "6 Sprachen"],
+    "title": "CalcuDay – Kostenlose Rechner für Technik, Finanzen & KI",
+    "description": "Schnelle, private Rechner für Baufinanzierung, Energie, Bau, KI-Kosten und mehr. Klare Zahlen, ausblendbare Diagramme, funktioniert offline.",
+    "h1": "Rechner, die das ganze Bild zeigen",
+    "lead": "Erst die klaren Zahlen, Diagramme nur wenn Sie wollen. Alles läuft direkt im Browser: sofort, datensparsam und auch ohne Internet.",
+    "featured": "Hier starten",
+    "why": [
+      { "t": "Zahlen zuerst", "d": "Vier Kernwerte ganz oben, Diagramme zum Ausblenden und eine vollständige Tabelle für Details." },
+      { "t": "Szenarien vergleichen", "d": "Ergebnis als Szenario A merken, einen Wert ändern und den Unterschied direkt daneben sehen." },
+      { "t": "Datenschutz eingebaut", "d": "Keine Anmeldung, kein Server. Ihre Werte stehen nur im geteilten Link und in Ihrem Browser." }
+    ]
+  },
+  "t": {
+    "mortgage": {
+      "short": "Monatsrate, Gesamtzinsen und was Sondertilgungen wirklich sparen.",
+      "group": "Sondertilgung",
+      "l": { "amount": "Darlehensbetrag", "rate": "Sollzins", "ratePeriod": "Zinsangabe", "years": "Laufzeit", "method": "Darlehensart", "extra": "Zusätzliche Zahlung pro Monat", "lump": "Einmalige Sondertilgung", "lumpMonth": "Im Monat", "mode": "Nach Sondertilgung", "cur": "Währung" },
+      "o": { "year": "pro Jahr (p. a.)", "month": "pro Monat", "annuity": "Annuitätendarlehen (gleiche Rate)", "linear": "Tilgungsdarlehen (fallende Rate)", "term": "Laufzeit verkürzen", "payment": "Rate senken" },
+      "k": { "kPayment": "Monatsrate", "subMonthly": "Zins + Tilgung", "subFirst": "erste Rate, danach sinkend", "kInterest": "Zinsen gesamt", "subTotalPaid": "gesamt gezahlt {v}", "kSaved": "Zinsersparnis", "subPct": "{v} weniger Zinsen", "kPayoff": "Schuldenfrei nach", "subEarlier": "{v} früher", "kLastPayment": "Neue Monatsrate", "subWas": "vorher {v}" },
+      "c": { "cSplit": "Tilgung und Zinsen", "cCompare": "Zinsen gesamt", "cBalance": "Restschuld", "lPrincipal": "Tilgung", "lInterest": "Zinsen", "lWithout": "Ohne Sondertilgung", "lWith": "Mit Sondertilgung", "lYear": "Jahr", "lBalance": "Restschuld", "tSchedule": "Tilgungsplan nach Jahren" }
+    }
+  }
+}

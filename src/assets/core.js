@@ -1,0 +1,98 @@
+/* CalcuDay core: formatting + result rendering + SVG charts.
+ * Pure string output, shared by the Node build (prerender) and the browser (live updates). */
+(function (root) {
+  'use strict';
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var tpl = function (s, v) { return String(s || '').replace('{v}', v); };
+
+  function fmt(v, f, ctx) {
+    if (v == null || isNaN(v)) return '–';
+    var loc = ctx.locale;
+    if (f === 'cur') {
+      var big = Math.abs(v) >= 1000;
+      try { return new Intl.NumberFormat(loc, { style: 'currency', currency: ctx.cur, maximumFractionDigits: big ? 0 : 2, minimumFractionDigits: big ? 0 : 2 }).format(v); }
+      catch (e) { return v.toFixed(2) + ' ' + ctx.cur; }
+    }
+    if (f === 'curShort') {
+      try { return new Intl.NumberFormat(loc, { style: 'currency', currency: ctx.cur, notation: 'compact', maximumFractionDigits: 1 }).format(v); }
+      catch (e) { return String(Math.round(v)); }
+    }
+    if (f === 'pct') return new Intl.NumberFormat(loc, { style: 'percent', maximumFractionDigits: 1 }).format(v / 100);
+    if (f === 'dur') {
+      var m = Math.round(v), y = Math.floor(m / 12), r = m % 12, out = [];
+      if (y) out.push(ctx.dur.y.replace('{n}', y));
+      if (r || !y) out.push(ctx.dur.m.replace('{n}', r));
+      return out.join(' ');
+    }
+    if (f === 'int') return String(Math.round(v));
+    return new Intl.NumberFormat(loc, { maximumFractionDigits: 2 }).format(v);
+  }
+
+  /* ---------- charts (SVG / HTML strings) ---------- */
+  function donut(ch, S, ctx) {
+    var total = ch.data.reduce(function (a, d) { return a + Math.max(0, d.v); }, 0) || 1;
+    var R = 46, C = 2 * Math.PI * R, off = 0, segs = '';
+    ch.data.forEach(function (d) {
+      var len = Math.max(0, d.v) / total * C;
+      segs += '<circle class="s c' + d.c + '" r="' + R + '" cx="60" cy="60" stroke-dasharray="' + len.toFixed(2) + ' ' + (C - len).toFixed(2) + '" stroke-dashoffset="' + (-off).toFixed(2) + '"/>';
+      off += len;
+    });
+    var legend = ch.data.map(function (d) {
+      return '<li><i class="dot c' + d.c + '"></i>' + esc(S[d.k] || d.k) + '<b>' + fmt(d.v, 'cur', ctx) + '</b><span>' + fmt(d.v / total * 100, 'pct', ctx) + '</span></li>';
+    }).join('');
+    return '<div class="donut"><svg viewBox="0 0 120 120" role="img" aria-label="' + esc(S[ch.t]) + '"><g transform="rotate(-90 60 60)"><circle class="track" r="' + R + '" cx="60" cy="60"/>' + segs + '</g>' +
+      '<text x="60" y="57" class="dl">' + esc(S.total || '') + '</text><text x="60" y="70" class="dv">' + esc(fmt(ch.center, 'curShort', ctx)) + '</text></svg><ul class="legend">' + legend + '</ul></div>';
+  }
+
+  function hbars(ch, S, ctx) {
+    var max = Math.max.apply(null, ch.data.map(function (d) { return d.v; })) || 1;
+    return '<div class="hbars" role="img" aria-label="' + esc(S[ch.t]) + '">' + ch.data.map(function (d) {
+      return '<div class="hb"><div class="hl"><span>' + esc(S[d.k] || d.k) + '</span><b>' + fmt(d.v, ch.f, ctx) + '</b></div><div class="ht"><i class="c' + d.c + '" style="width:' + Math.max(1, d.v / max * 100).toFixed(1) + '%"></i></div></div>';
+    }).join('') + '</div>';
+  }
+
+  function line(ch, S, ctx) {
+    var W = 600, H = 230, pl = 58, pr = 12, pt = 12, pb = 28;
+    var all = []; ch.series.forEach(function (s) { all = all.concat(s.v); });
+    var max = Math.max.apply(null, all) || 1, n = ch.x.length;
+    var step = Math.pow(10, Math.floor(Math.log10(max))); var top = Math.ceil(max / step) * step; if (top / step > 6) step *= 2; top = Math.ceil(max / step) * step;
+    var X = function (i) { return pl + (n > 1 ? i / (n - 1) : 0.5) * (W - pl - pr); };
+    var Y = function (v) { return pt + (1 - v / top) * (H - pt - pb); };
+    var g = '';
+    for (var t = 0; t <= top + 1e-9; t += step) g += '<line class="grid" x1="' + pl + '" x2="' + (W - pr) + '" y1="' + Y(t).toFixed(1) + '" y2="' + Y(t).toFixed(1) + '"/><text class="ax" x="' + (pl - 6) + '" y="' + (Y(t) + 4).toFixed(1) + '" text-anchor="end">' + esc(fmt(t, 'curShort', ctx)) + '</text>';
+    var every = Math.max(1, Math.ceil(n / 8));
+    ch.x.forEach(function (x, i) { if ((i % every === 0 && n - 1 - i >= every / 2 + 0.5) || i === n - 1) g += '<text class="ax" x="' + X(i).toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle">' + x + '</text>'; });
+    var paths = ch.series.map(function (s, si) {
+      var d = s.v.map(function (v, i) { return (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1); }).join('');
+      var area = si === ch.series.length - 1 ? '<path class="area c' + s.c + '" d="' + d + 'L' + X(n - 1).toFixed(1) + ' ' + Y(0) + 'L' + X(0) + ' ' + Y(0) + 'Z"/>' : '';
+      return area + '<path class="ln c' + s.c + '" d="' + d + '"/>';
+    }).join('');
+    var legend = ch.series.map(function (s) { return '<li><i class="dot c' + s.c + '"></i>' + esc(S[s.k] || s.k) + '</li>'; }).join('');
+    var data = esc(JSON.stringify({ x: ch.x, s: ch.series.map(function (s) { return { k: S[s.k] || s.k, c: s.c, v: s.v.map(function (v) { return Math.round(v); }) }; }), xl: S[ch.xLabel] || '', f: ch.f }));
+    return '<div class="linec" data-chart="' + data + '"><svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(S[ch.t]) + '">' + g + paths + '<line class="cursor" y1="' + pt + '" y2="' + (H - pb) + '" x1="-9" x2="-9"/></svg><div class="tip" hidden></div><ul class="legend inline">' + legend + '</ul></div>';
+  }
+
+  var CH = { donut: donut, hbars: hbars, line: line };
+
+  function render(res, S, ctx) {
+    if (res.error) return { error: true };
+    var kpis = res.kpis.map(function (k) {
+      var sub = k.sub ? tpl(S[k.sub], k.subV != null ? fmt(k.subV, k.subF, ctx) : '') : '';
+      return '<div class="kpi' + (k.tone ? ' ' + k.tone : '') + '"><span class="kl">' + esc(S[k.k]) + '</span><b class="kv">' + esc(fmt(k.v, k.f, ctx)) + '</b><span class="ks">' + esc(sub) + '</span></div>';
+    }).join('');
+    var charts = res.charts.map(function (c) {
+      return '<figure class="chart' + (c.wide ? ' wide' : '') + '"><figcaption>' + esc(S[c.t]) + '</figcaption>' + CH[c.type](c, S, ctx) + '</figure>';
+    }).join('');
+    var table = '';
+    if (res.table) {
+      var t = res.table;
+      table = '<table><thead><tr>' + t.cols.map(function (c) { return '<th scope="col">' + esc(S[c]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+        t.rows.map(function (r) { return '<tr>' + r.map(function (v, i) { return (i ? '<td>' : '<th scope="row">') + esc(fmt(v, t.f[i], ctx)) + (i ? '</td>' : '</th>'); }).join('') + '</tr>'; }).join('') + '</tbody></table>';
+    }
+    return { kpis: kpis, charts: charts, table: table, tableTitle: res.table ? S[res.table.t] : '' };
+  }
+
+  var Core = { fmt: fmt, render: render, esc: esc, tpl: tpl };
+  if (typeof module !== 'undefined' && module.exports) module.exports = Core;
+  else root.CDCore = Core;
+})(this);

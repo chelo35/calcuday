@@ -1,0 +1,15 @@
+{
+  "name": "calcuday",
+  "private": true,
+  "description": "CalcuDay – static, client-side calculator hub (calcuday.com)",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node scripts/serve.mjs 4173",
+    "test:similarity": "node scripts/similarity.mjs",
+    "test:e2e": "node scripts/check.mjs",
+    "test": "node build.mjs && node scripts/similarity.mjs && node scripts/check.mjs",
+    "screens": "node scripts/screens.mjs",
+    "images": "node build.mjs && node scripts/gen-images.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
