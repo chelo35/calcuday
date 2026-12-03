@@ -1,0 +1,44 @@
+---
+title: Calculadora de dias úteis entre datas | CalcuDay
+description: Conte os dias úteis entre duas datas ou descubra o prazo final depois de N dias úteis, descontando fins de semana, feriados nacionais do Brasil, folgas e horas de trabalho.
+h1: Dias úteis entre duas datas
+lead: Prazo de entrega, de boleto ou de projeto: um feriado no meio do caminho muda a conta. Informe duas datas e veja quantos dias e horas de trabalho existem entre elas.
+---
+## how | Como usar
+1. Escolha entre contar os dias úteis de um período ou calcular o prazo final depois de um número de dias úteis.
+2. Digite as datas, o calendário de feriados e quais dias são fim de semana.
+3. Nas opções, defina se a data final conta, desconte folgas e informe as horas por dia.
+
+## formula | Como a conta é feita
+O calendário é percorrido dia a dia:
+
+```
+dias corridos = fim − início + 1
+dias úteis    = corridos − fins de semana − feriados em dia útil − folgas
+horas         = dias úteis × horas por dia
+prazo final   = N-ésimo dia útil, contando o início como dia 1
+```
+
+A Sexta-feira Santa é calculada a cada ano a partir da data da Páscoa.
+
+## example | Exemplo: primeiro trimestre de 2027
+Um projeto começa na segunda, **4 de janeiro de 2027**, e termina na quarta, **31 de março**: 87 dias corridos, 24 deles no fim de semana.
+
+Só um feriado nacional cai no período, a **Sexta-feira Santa (26 de março)**. Sobram **62 dias úteis**, ou **496 horas** com jornada de oito horas.
+
+Carnaval (8 e 9 de fevereiro) é ponto facultativo e não entra automaticamente. Se a empresa folga nesses dias, informe **2 folgas** e o total cai para 60. No modo prazo, **30 dias úteis** a partir de 4 de janeiro terminam na **sexta, 12 de fevereiro**.
+
+## tips | Dicas
+- Feriados estaduais e municipais (como 9 de julho em SP ou o aniversário da cidade) não estão incluídos: some como folgas.
+- Prazos processuais no CPC contam só dias úteis; confira também a suspensão de 20 de dezembro a 20 de janeiro.
+- Para jornada de segunda a sábado, mude o fim de semana para "só domingo".
+
+## faq | Perguntas frequentes
+### Quais feriados nacionais estão incluídos?
+1º de janeiro, Sexta-feira Santa, 21 de abril, 1º de maio, 7 de setembro, 12 de outubro, 2 e 15 de novembro, 20 de novembro (Consciência Negra) e 25 de dezembro.
+
+### Carnaval e Corpus Christi são feriados?
+Nacionalmente são pontos facultativos. Muitos estados e cidades os tornam feriado; adicione como folga se for o seu caso.
+
+### Sábado é dia útil?
+Para bancos e boletos, não. Para algumas relações de trabalho, sim; ajuste o fim de semana conforme o caso.

@@ -225,7 +225,9 @@ for (const id of LIVE) {
         const opts = src.options.map((o) => `<option value="${o}"${o === String(i.def) ? ' selected' : ''}>${esc(s.o[o] || (src.labels && src.labels[o]) || o)}</option>`).join('');
         return `<div class="field">${L1}<div class="ctl"><select id="f-${i.id}" name="${i.id}"${T.presets && (src.id === 'preset' || src.preset) ? ' data-preset' : ''}>${opts}</select></div></div>`;
       }
-      if (i.type === 'text') return `<div class="field">${L1}<div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" autocomplete="off" maxlength="40" value="${esc(i.def)}"></div></div>`;
+      if (i.type === 'text') return `<div class="field">${L1}<div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" autocomplete="off" maxlength="${src.maxlength || 40}" value="${esc(i.def)}"></div></div>`;
+      if (i.type === 'area') return `<div class="field">${L1}<div class="ctl"><textarea id="f-${i.id}" name="${i.id}" rows="${src.rows || 4}" maxlength="${src.maxlength || 4000}" spellcheck="false">${esc(i.def)}</textarea></div></div>`;
+      if (i.type === 'date') return `<div class="field">${L1}<div class="ctl"><input id="f-${i.id}" name="${i.id}" type="date" value="${esc(i.def)}"></div></div>`;
       const uo = unitOv[i.id], unit = src.unit === 'cur' ? `<span class="u" data-cur>${cur}</span>` : uo || src.unit ? `<span class="u" data-u="${i.id}">${esc(uo || t.units[src.unit] || src.unit)}</span>` : '';
       return `<div class="field">${L1}<div class="ctl"><input id="f-${i.id}" name="${i.id}" type="text" inputmode="decimal" autocomplete="off" value="${i.def}">${unit}</div></div>`;
     };

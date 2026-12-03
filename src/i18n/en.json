@@ -21,7 +21,7 @@
     "offline": "You are offline. Calculators you opened before still work.", "skip": "Skip to content"
   },
   "dur": { "y": "{n} yr", "m": "{n} mo", "h": "{n} h", "min": "{n} min" },
-  "units": { "hw": "hrs/week", "yr": "years", "mo": "#", "%": "%", "min": "min", "mons": "months", "hmo": "hrs/mo", "day": "per day", "dmo": "days", "tok": "tokens" },
+  "units": { "hd": "h/day", "hw": "hrs/week", "yr": "years", "mo": "#", "%": "%", "min": "min", "mons": "months", "hmo": "hrs/mo", "day": "per day", "dmo": "days", "tok": "tokens" },
   "cats": {
     "ai": "AI & Tech", "energy": "Energy & EV", "build": "Construction & Engineering", "finance": "Personal Finance", "edu": "Math, Study & Kitchen"
   },

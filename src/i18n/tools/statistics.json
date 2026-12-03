@@ -1,0 +1,140 @@
+{
+  "en": {
+    "slug": "standard-deviation-confidence-interval-calculator",
+    "short": "Paste a list of numbers to get the mean, median, standard deviation and a confidence interval for the mean.",
+    "l": { "data": "Your numbers (spaces, line breaks or semicolons)", "kind": "Standard deviation of", "conf": "Confidence level" },
+    "o": { "sample": "a sample (n − 1)", "pop": "the whole population (n)", "90": "90 %", "95": "95 %", "99": "99 %" },
+    "k": {
+      "kMean": "Mean (average)", "subN": "n = {v} values",
+      "kSdS": "Sample standard deviation s", "kSdP": "Population standard deviation σ", "subVar": "variance {v}",
+      "kCI": "Confidence interval for the mean", "subCI": "{v} to {w}",
+      "kMedian": "Median", "subRange": "range {v} – {w}",
+      "eData": "Some entries are not numbers. Separate values with spaces, line breaks or semicolons.",
+      "eFew": "Enter at least two numbers.",
+      "invalid": "Please check the highlighted values.",
+      "nPop": "You chose population mode, so the standard deviation divides by n. The confidence interval still uses the sample formula, because it estimates a mean you have not fully measured."
+    },
+    "c": {
+      "cDots": "Every value, with the mean and confidence band", "lMeanD": "mean {v}", "lBand": "shaded: {v} % interval · dashed: ±1 SD",
+      "cHist": "Histogram (count per bin)",
+      "tStats": "All statistics", "lStat": "Statistic", "lValue": "Value",
+      "rN": "Count n", "rSum": "Sum", "rMean": "Mean", "rMedian": "Median", "rMin": "Minimum", "rMax": "Maximum", "rRange": "Range", "rQ1": "1st quartile Q1", "rQ3": "3rd quartile Q3", "rIQR": "Interquartile range",
+      "rVarS": "Sample variance s²", "rSdS": "Sample standard deviation s", "rVarP": "Population variance σ²", "rSdP": "Population standard deviation σ", "rSE": "Standard error of the mean", "rT": "t critical value", "rLo": "Interval lower bound", "rHi": "Interval upper bound", "rCV": "Coefficient of variation (%)"
+    }
+  },
+  "de": {
+    "slug": "standardabweichung-konfidenzintervall-rechner",
+    "short": "Zahlenreihe einfügen und Mittelwert, Median, Standardabweichung und Konfidenzintervall erhalten.",
+    "l": { "data": "Ihre Werte (Leerzeichen, Zeilenumbruch oder Semikolon)", "kind": "Standardabweichung der", "conf": "Konfidenzniveau" },
+    "o": { "sample": "Stichprobe (n − 1)", "pop": "Grundgesamtheit (n)", "90": "90 %", "95": "95 %", "99": "99 %" },
+    "k": {
+      "kMean": "Mittelwert", "subN": "n = {v} Werte",
+      "kSdS": "Stichproben-Standardabweichung s", "kSdP": "Standardabweichung σ der Grundgesamtheit", "subVar": "Varianz {v}",
+      "kCI": "Konfidenzintervall des Mittelwerts", "subCI": "{v} bis {w}",
+      "kMedian": "Median", "subRange": "Spannweite {v} – {w}",
+      "eData": "Einige Einträge sind keine Zahlen. Trennen Sie die Werte mit Leerzeichen, Zeilenumbrüchen oder Semikolons.",
+      "eFew": "Geben Sie mindestens zwei Zahlen ein.",
+      "invalid": "Bitte prüfen Sie die markierten Werte.",
+      "nPop": "Bei der Grundgesamtheit wird durch n geteilt. Das Konfidenzintervall nutzt trotzdem die Stichprobenformel, denn es schätzt einen Mittelwert, den Sie nicht vollständig gemessen haben."
+    },
+    "c": {
+      "cDots": "Alle Werte mit Mittelwert und Konfidenzband", "lMeanD": "Mittelwert {v}", "lBand": "Fläche: {v}-%-Intervall · gestrichelt: ±1 SD",
+      "cHist": "Histogramm (Anzahl je Klasse)",
+      "tStats": "Alle Kennzahlen", "lStat": "Kennzahl", "lValue": "Wert",
+      "rN": "Anzahl n", "rSum": "Summe", "rMean": "Mittelwert", "rMedian": "Median", "rMin": "Minimum", "rMax": "Maximum", "rRange": "Spannweite", "rQ1": "1. Quartil Q1", "rQ3": "3. Quartil Q3", "rIQR": "Interquartilsabstand",
+      "rVarS": "Stichprobenvarianz s²", "rSdS": "Stichproben-Standardabweichung s", "rVarP": "Varianz σ²", "rSdP": "Standardabweichung σ", "rSE": "Standardfehler des Mittelwerts", "rT": "kritischer t-Wert", "rLo": "Untere Intervallgrenze", "rHi": "Obere Intervallgrenze", "rCV": "Variationskoeffizient (%)"
+    }
+  },
+  "fr": {
+    "slug": "calcul-ecart-type-intervalle-confiance",
+    "short": "Collez une série de nombres : moyenne, médiane, écart type et intervalle de confiance de la moyenne.",
+    "l": { "data": "Vos valeurs (espaces, retours à la ligne ou points-virgules)", "kind": "Écart type de", "conf": "Niveau de confiance" },
+    "o": { "sample": "un échantillon (n − 1)", "pop": "toute la population (n)", "90": "90 %", "95": "95 %", "99": "99 %" },
+    "k": {
+      "kMean": "Moyenne", "subN": "n = {v} valeurs",
+      "kSdS": "Écart type d'échantillon s", "kSdP": "Écart type de population σ", "subVar": "variance {v}",
+      "kCI": "Intervalle de confiance de la moyenne", "subCI": "de {v} à {w}",
+      "kMedian": "Médiane", "subRange": "étendue {v} – {w}",
+      "eData": "Certaines entrées ne sont pas des nombres. Séparez les valeurs par des espaces, des retours à la ligne ou des points-virgules.",
+      "eFew": "Saisissez au moins deux nombres.",
+      "invalid": "Vérifiez les valeurs en rouge.",
+      "nPop": "En mode population, l'écart type divise par n. L'intervalle de confiance garde la formule d'échantillon, car il estime une moyenne que vous n'avez pas entièrement mesurée."
+    },
+    "c": {
+      "cDots": "Toutes les valeurs, avec la moyenne et la bande de confiance", "lMeanD": "moyenne {v}", "lBand": "zone : intervalle à {v} % · tirets : ±1 écart type",
+      "cHist": "Histogramme (effectif par classe)",
+      "tStats": "Toutes les statistiques", "lStat": "Indicateur", "lValue": "Valeur",
+      "rN": "Effectif n", "rSum": "Somme", "rMean": "Moyenne", "rMedian": "Médiane", "rMin": "Minimum", "rMax": "Maximum", "rRange": "Étendue", "rQ1": "1er quartile Q1", "rQ3": "3e quartile Q3", "rIQR": "Écart interquartile",
+      "rVarS": "Variance d'échantillon s²", "rSdS": "Écart type d'échantillon s", "rVarP": "Variance de population σ²", "rSdP": "Écart type de population σ", "rSE": "Erreur type de la moyenne", "rT": "Valeur critique t", "rLo": "Borne inférieure", "rHi": "Borne supérieure", "rCV": "Coefficient de variation (%)"
+    }
+  },
+  "es": {
+    "slug": "calculadora-desviacion-estandar-intervalo-confianza",
+    "short": "Pega una lista de números y obtén media, mediana, desviación estándar e intervalo de confianza de la media.",
+    "l": { "data": "Tus datos (espacios, saltos de línea o punto y coma)", "kind": "Desviación estándar de", "conf": "Nivel de confianza" },
+    "o": { "sample": "una muestra (n − 1)", "pop": "toda la población (n)", "90": "90 %", "95": "95 %", "99": "99 %" },
+    "k": {
+      "kMean": "Media", "subN": "n = {v} datos",
+      "kSdS": "Desviación estándar muestral s", "kSdP": "Desviación estándar poblacional σ", "subVar": "varianza {v}",
+      "kCI": "Intervalo de confianza de la media", "subCI": "de {v} a {w}",
+      "kMedian": "Mediana", "subRange": "rango {v} – {w}",
+      "eData": "Algunos datos no son números. Sepáralos con espacios, saltos de línea o punto y coma.",
+      "eFew": "Introduce al menos dos números.",
+      "invalid": "Revisa los valores marcados.",
+      "nPop": "En modo población la desviación divide entre n. El intervalo de confianza sigue usando la fórmula muestral, porque estima una media que no has medido por completo."
+    },
+    "c": {
+      "cDots": "Todos los datos, con la media y la banda de confianza", "lMeanD": "media {v}", "lBand": "zona: intervalo del {v} % · trazos: ±1 desviación",
+      "cHist": "Histograma (frecuencia por intervalo)",
+      "tStats": "Todas las medidas", "lStat": "Medida", "lValue": "Valor",
+      "rN": "Número de datos n", "rSum": "Suma", "rMean": "Media", "rMedian": "Mediana", "rMin": "Mínimo", "rMax": "Máximo", "rRange": "Rango", "rQ1": "Primer cuartil Q1", "rQ3": "Tercer cuartil Q3", "rIQR": "Rango intercuartílico",
+      "rVarS": "Varianza muestral s²", "rSdS": "Desviación estándar muestral s", "rVarP": "Varianza poblacional σ²", "rSdP": "Desviación estándar poblacional σ", "rSE": "Error estándar de la media", "rT": "Valor crítico t", "rLo": "Límite inferior", "rHi": "Límite superior", "rCV": "Coeficiente de variación (%)"
+    }
+  },
+  "pt": {
+    "slug": "calculadora-desvio-padrao-intervalo-confianca",
+    "short": "Cole uma lista de números e veja média, mediana, desvio padrão e intervalo de confiança da média.",
+    "l": { "data": "Seus dados (espaços, quebras de linha ou ponto e vírgula)", "kind": "Desvio padrão de", "conf": "Nível de confiança" },
+    "o": { "sample": "uma amostra (n − 1)", "pop": "toda a população (n)", "90": "90 %", "95": "95 %", "99": "99 %" },
+    "k": {
+      "kMean": "Média", "subN": "n = {v} valores",
+      "kSdS": "Desvio padrão amostral s", "kSdP": "Desvio padrão populacional σ", "subVar": "variância {v}",
+      "kCI": "Intervalo de confiança da média", "subCI": "de {v} a {w}",
+      "kMedian": "Mediana", "subRange": "amplitude {v} – {w}",
+      "eData": "Alguns itens não são números. Separe os valores com espaços, quebras de linha ou ponto e vírgula.",
+      "eFew": "Digite pelo menos dois números.",
+      "invalid": "Confira os valores destacados.",
+      "nPop": "No modo população o desvio divide por n. O intervalo de confiança continua usando a fórmula amostral, porque estima uma média que você não mediu por inteiro."
+    },
+    "c": {
+      "cDots": "Todos os valores, com a média e a faixa de confiança", "lMeanD": "média {v}", "lBand": "faixa: intervalo de {v} % · tracejado: ±1 desvio",
+      "cHist": "Histograma (contagem por classe)",
+      "tStats": "Todas as medidas", "lStat": "Medida", "lValue": "Valor",
+      "rN": "Quantidade n", "rSum": "Soma", "rMean": "Média", "rMedian": "Mediana", "rMin": "Mínimo", "rMax": "Máximo", "rRange": "Amplitude", "rQ1": "1º quartil Q1", "rQ3": "3º quartil Q3", "rIQR": "Amplitude interquartil",
+      "rVarS": "Variância amostral s²", "rSdS": "Desvio padrão amostral s", "rVarP": "Variância populacional σ²", "rSdP": "Desvio padrão populacional σ", "rSE": "Erro padrão da média", "rT": "Valor crítico t", "rLo": "Limite inferior", "rHi": "Limite superior", "rCV": "Coeficiente de variação (%)"
+    }
+  },
+  "tr": {
+    "slug": "standart-sapma-guven-araligi-hesaplama",
+    "short": "Bir sayı listesi yapıştırın; ortalama, medyan, standart sapma ve ortalamanın güven aralığını görün.",
+    "l": { "data": "Verileriniz (boşluk, satır sonu veya noktalı virgül)", "kind": "Standart sapma türü", "conf": "Güven düzeyi" },
+    "o": { "sample": "örneklem (n − 1)", "pop": "ana kütle (n)", "90": "%90", "95": "%95", "99": "%99" },
+    "k": {
+      "kMean": "Aritmetik ortalama", "subN": "n = {v} değer",
+      "kSdS": "Örneklem standart sapması s", "kSdP": "Ana kütle standart sapması σ", "subVar": "varyans {v}",
+      "kCI": "Ortalamanın güven aralığı", "subCI": "{v} ile {w} arası",
+      "kMedian": "Medyan (ortanca)", "subRange": "açıklık {v} – {w}",
+      "eData": "Bazı girişler sayı değil. Değerleri boşluk, satır sonu ya da noktalı virgülle ayırın.",
+      "eFew": "En az iki sayı girin.",
+      "invalid": "Lütfen işaretli değerleri kontrol edin.",
+      "nPop": "Ana kütle seçildiği için standart sapma n'ye bölünür. Güven aralığı yine örneklem formülüyle hesaplanır, çünkü tamamını ölçmediğiniz bir ortalamayı tahmin eder."
+    },
+    "c": {
+      "cDots": "Tüm değerler, ortalama ve güven bandı", "lMeanD": "ortalama {v}", "lBand": "gölgeli: %{v} aralık · kesikli: ±1 SS",
+      "cHist": "Histogram (sınıf başına adet)",
+      "tStats": "Tüm istatistikler", "lStat": "Ölçü", "lValue": "Değer",
+      "rN": "Veri sayısı n", "rSum": "Toplam", "rMean": "Ortalama", "rMedian": "Medyan", "rMin": "En küçük", "rMax": "En büyük", "rRange": "Açıklık", "rQ1": "1. çeyrek Q1", "rQ3": "3. çeyrek Q3", "rIQR": "Çeyrekler açıklığı",
+      "rVarS": "Örneklem varyansı s²", "rSdS": "Örneklem standart sapması s", "rVarP": "Ana kütle varyansı σ²", "rSdP": "Ana kütle standart sapması σ", "rSE": "Ortalamanın standart hatası", "rT": "t kritik değeri", "rLo": "Aralık alt sınırı", "rHi": "Aralık üst sınırı", "rCV": "Değişim katsayısı (%)"
+    }
+  }
+}

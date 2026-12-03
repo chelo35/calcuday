@@ -25,6 +25,7 @@
       try { return new Intl.NumberFormat(loc, { style: 'currency', currency: ctx.cur, notation: 'compact', maximumFractionDigits: 1 }).format(v); }
       catch (e) { return String(Math.round(v)); }
     }
+    if (f === 'pm') return '\u00b1\u00a0' + fmt(v, 'num', ctx);
     if (f === 'pct2') return new Intl.NumberFormat(loc, { style: 'percent', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(v / 100);
     if (f === 'pct') return new Intl.NumberFormat(loc, { style: 'percent', maximumFractionDigits: 1 }).format(v / 100);
     if (f === 'dur') {
@@ -43,6 +44,11 @@
       if (h) o2.push(ctx.dur.h.replace('{n}', new Intl.NumberFormat(loc).format(h)));
       if (r2 || !h) o2.push(ctx.dur.min.replace('{n}', r2));
       return o2.join(' ');
+    }
+    if (f === 'date' || f === 'dateW' || f === 'mon') { /* v = UTC epoch ms */
+      var o = f === 'mon' ? { month: 'short', year: 'numeric' } : { day: 'numeric', month: 'short', year: 'numeric' };
+      if (f === 'dateW') o.weekday = 'short'; o.timeZone = 'UTC';
+      return new Intl.DateTimeFormat(loc, o).format(new Date(v));
     }
     if (f === 'n0') return new Intl.NumberFormat(loc, { maximumFractionDigits: 0 }).format(v);
     if (f === 'cmp') return new Intl.NumberFormat(loc, { notation: 'compact', maximumFractionDigits: 1 }).format(v);
@@ -72,7 +78,7 @@
   function hbars(ch, S, ctx) {
     var max = Math.max.apply(null, ch.data.map(function (d) { return d.v; })) || 1;
     return '<div class="hbars" role="img" aria-label="' + esc(S[ch.t]) + '">' + ch.data.map(function (d) {
-      return '<div class="hb"><div class="hl"><span>' + esc(d.kf ? fmt(d.kv, d.kf, ctx) : S[d.k] || d.k) + '</span><b>' + fmt(d.v, ch.f, ctx) + '</b></div><div class="ht"><i class="c' + d.c + '" style="width:' + Math.max(1, d.v / max * 100).toFixed(1) + '%"></i></div></div>';
+      return '<div class="hb"><div class="hl"><span>' + esc(d.kf ? fmt(d.kv, d.kf, ctx) + (d.kv2 != null ? '\u2013' + fmt(d.kv2, d.kf, ctx) : '') : S[d.k] || d.k) + '</span><b>' + fmt(d.v, ch.f, ctx) + '</b></div><div class="ht"><i class="c' + d.c + '" style="width:' + Math.max(1, d.v / max * 100).toFixed(1) + '%"></i></div></div>';
     }).join('') + '</div>';
   }
 
@@ -124,6 +130,7 @@
     if (res.error) return { error: true, key: res.error };
     var kpis = res.kpis.map(function (k) {
       var sub = k.sub ? tpl(S[k.sub], k.subV != null ? (k.subF === 'key' ? S[k.subV] : fmt(k.subV, k.subF, ctx)) : '') : '';
+      if (k.subV2 != null) sub = sub.replace('{w}', fmt(k.subV2, k.subF, ctx));
       return '<div class="kpi' + (k.tone ? ' ' + k.tone : '') + '"><span class="kl">' + esc(S[k.k]) + '</span><b class="kv">' + esc(k.f === 'key' ? (S[k.v] || k.v) : fmt(k.v, k.f, ctx)) + '</b><span class="ks">' + esc(sub) + '</span></div>';
     }).join('');
     var charts = res.charts.map(function (c) {
@@ -133,7 +140,7 @@
     if (res.table) {
       var t = res.table;
       table = '<table><thead><tr>' + t.cols.map(function (c) { return '<th scope="col">' + esc(S[c]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
-        t.rows.map(function (r) { return '<tr>' + r.map(function (v, i) { return (i ? '<td>' : '<th scope="row">') + esc(t.f[i] === 'key' ? (S[v] || v) : t.f[i] === 'txt' ? v : fmt(v, t.f[i], ctx)) + (i ? '</td>' : '</th>'); }).join('') + '</tr>'; }).join('') + '</tbody></table>';
+        t.rows.map(function (r) { return '<tr>' + r.map(function (v, i) { return (i ? '<td>' : '<th scope="row">') + esc(v && typeof v === 'object' ? fmt(v.v, v.f || t.f[i], ctx) + (v.u ? '\u00a0' + (S[v.u] || v.u) : '') + (v.v2 ? ' + ' + fmt(v.v2, v.f || t.f[i], ctx) + '\u00a0' + (S[v.u2] || v.u2) : '') : t.f[i] === 'key' ? (S[v] || v) : t.f[i] === 'txt' ? v : fmt(v, t.f[i], ctx)) + (i ? '</td>' : '</th>'); }).join('') + '</tr>'; }).join('') + '</tbody></table>';
     }
     var note = res.note ? esc(tpl(S[res.note.k], res.note.v != null ? res.note.v : '')) : '';
     return { kpis: kpis, charts: charts, table: table, tableTitle: res.table ? S[res.table.t] : '', note: note };

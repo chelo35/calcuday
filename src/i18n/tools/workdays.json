@@ -1,0 +1,128 @@
+{
+  "en": {
+    "slug": "business-days-calculator",
+    "short": "Working days between two dates or the date after N business days, with public holidays and weekends.",
+    "g": { "opts": "Options: end date, days off, hours" },
+    "l": { "mode": "Calculate", "start": "Start date", "end": "End date", "add": "Business days to add", "country": "Public holidays", "weekend": "Weekend", "incl": "Count the end date", "vac": "Extra days off (vacation)", "hpd": "Working hours per day" },
+    "o": { "between": "Business days between two dates", "add": "Deadline after N business days", "none": "None", "us": "United States (federal)", "de": "Germany (nationwide)", "fr": "France", "es": "Spain (national)", "br": "Brazil (national)", "tr": "Türkiye", "satsun": "Saturday + Sunday", "frisat": "Friday + Saturday", "sun": "Sunday only", "yes": "Yes", "no": "No" },
+    "k": {
+      "kWork": "Business days", "subCal": "{v} calendar days", "kDue": "Deadline (last working day)",
+      "kHours": "Working hours", "subWeeks": "≈ {v} working weeks",
+      "kOff": "Weekend days", "subHol": "+ {v} public holidays on weekdays",
+      "kLast": "Last working day", "subFirst": "first: {v}", "kWorkAdd": "Working days used", "subVac": "plus {v} days off",
+      "eDate": "Please enter valid dates.", "eOrder": "The end date is before the start date.", "eLong": "Please use a range shorter than 30 years.",
+      "invalid": "Please check the highlighted values.",
+      "nTR": "Turkish religious holidays are included up to 2027. Later dates are announced by Diyanet; add them as extra days off.", "nNone": "No public holidays are deducted; only weekends."
+    },
+    "c": {
+      "cSplit": "How the days split", "lWorkC": "working", "lWork": "Working days", "lWeekend": "Weekend", "lHol": "Public holidays", "lVac": "Days off",
+      "cMonths": "Business days per month", "cYears": "Business days per year",
+      "tHol": "Public holidays in this period", "lDate": "Date", "lName": "Holiday", "lEffect": "Effect", "sOff": "day off", "sWeekend": "falls on a weekend"
+    }
+  },
+  "de": {
+    "slug": "arbeitstage-rechner",
+    "short": "Arbeitstage zwischen zwei Daten oder Fristende nach N Werktagen, mit Feiertagen und Wochenenden.",
+    "g": { "opts": "Optionen: Enddatum, Urlaub, Stunden" },
+    "l": { "mode": "Berechnen", "start": "Startdatum", "end": "Enddatum", "add": "Arbeitstage hinzufügen", "country": "Feiertage", "weekend": "Wochenende", "incl": "Enddatum mitzählen", "vac": "Zusätzliche freie Tage (Urlaub)", "hpd": "Arbeitsstunden pro Tag" },
+    "o": { "between": "Arbeitstage zwischen zwei Daten", "add": "Fristende nach N Arbeitstagen", "none": "Keine", "us": "USA (Bund)", "de": "Deutschland (bundesweit)", "fr": "Frankreich", "es": "Spanien (landesweit)", "br": "Brasilien (national)", "tr": "Türkei", "satsun": "Samstag + Sonntag", "frisat": "Freitag + Samstag", "sun": "nur Sonntag", "yes": "Ja", "no": "Nein" },
+    "k": {
+      "kWork": "Arbeitstage", "subCal": "{v} Kalendertage", "kDue": "Fristende (letzter Arbeitstag)",
+      "kHours": "Arbeitsstunden", "subWeeks": "≈ {v} Arbeitswochen",
+      "kOff": "Wochenendtage", "subHol": "+ {v} Feiertage an Werktagen",
+      "kLast": "Letzter Arbeitstag", "subFirst": "erster: {v}", "kWorkAdd": "Genutzte Arbeitstage", "subVac": "plus {v} freie Tage",
+      "eDate": "Bitte gültige Daten eingeben.", "eOrder": "Das Enddatum liegt vor dem Startdatum.", "eLong": "Bitte einen Zeitraum unter 30 Jahren wählen.",
+      "invalid": "Bitte prüfen Sie die markierten Werte.",
+      "nTR": "Türkische religiöse Feiertage sind bis 2027 hinterlegt. Spätere Termine gibt die Diyanet bekannt; tragen Sie sie als freie Tage ein.", "nNone": "Es werden keine Feiertage abgezogen, nur Wochenenden."
+    },
+    "c": {
+      "cSplit": "Aufteilung der Tage", "lWorkC": "Arbeitstage", "lWork": "Arbeitstage", "lWeekend": "Wochenende", "lHol": "Feiertage", "lVac": "Freie Tage",
+      "cMonths": "Arbeitstage pro Monat", "cYears": "Arbeitstage pro Jahr",
+      "tHol": "Feiertage im Zeitraum", "lDate": "Datum", "lName": "Feiertag", "lEffect": "Wirkung", "sOff": "arbeitsfrei", "sWeekend": "fällt aufs Wochenende"
+    }
+  },
+  "fr": {
+    "slug": "calcul-jours-ouvres",
+    "short": "Jours ouvrés entre deux dates ou date d'échéance après N jours ouvrés, jours fériés et week-ends compris.",
+    "g": { "opts": "Options : date de fin, congés, heures" },
+    "l": { "mode": "Calculer", "start": "Date de début", "end": "Date de fin", "add": "Jours ouvrés à ajouter", "country": "Jours fériés", "weekend": "Week-end", "incl": "Compter la date de fin", "vac": "Jours de congé en plus", "hpd": "Heures travaillées par jour" },
+    "o": { "between": "Jours ouvrés entre deux dates", "add": "Échéance après N jours ouvrés", "none": "Aucun", "us": "États-Unis (fédéral)", "de": "Allemagne (national)", "fr": "France", "es": "Espagne (national)", "br": "Brésil (national)", "tr": "Turquie", "satsun": "samedi + dimanche", "frisat": "vendredi + samedi", "sun": "dimanche seulement", "yes": "Oui", "no": "Non" },
+    "k": {
+      "kWork": "Jours ouvrés", "subCal": "{v} jours calendaires", "kDue": "Échéance (dernier jour ouvré)",
+      "kHours": "Heures de travail", "subWeeks": "≈ {v} semaines de travail",
+      "kOff": "Jours de week-end", "subHol": "+ {v} jours fériés en semaine",
+      "kLast": "Dernier jour ouvré", "subFirst": "premier : {v}", "kWorkAdd": "Jours ouvrés utilisés", "subVac": "plus {v} jours de congé",
+      "eDate": "Saisissez des dates valides.", "eOrder": "La date de fin précède la date de début.", "eLong": "Choisissez une période de moins de 30 ans.",
+      "invalid": "Vérifiez les valeurs en rouge.",
+      "nTR": "Les fêtes religieuses turques sont incluses jusqu'en 2027. Ajoutez les suivantes comme jours de congé.", "nNone": "Aucun jour férié n'est déduit, seulement les week-ends."
+    },
+    "c": {
+      "cSplit": "Répartition des jours", "lWorkC": "ouvrés", "lWork": "Jours ouvrés", "lWeekend": "Week-end", "lHol": "Jours fériés", "lVac": "Congés",
+      "cMonths": "Jours ouvrés par mois", "cYears": "Jours ouvrés par an",
+      "tHol": "Jours fériés de la période", "lDate": "Date", "lName": "Jour férié", "lEffect": "Effet", "sOff": "chômé", "sWeekend": "tombe un week-end"
+    }
+  },
+  "es": {
+    "slug": "calculadora-dias-habiles",
+    "short": "Días hábiles entre dos fechas o fecha de vencimiento tras N días hábiles, con festivos y fines de semana.",
+    "g": { "opts": "Opciones: fecha final, vacaciones, horas" },
+    "l": { "mode": "Calcular", "start": "Fecha de inicio", "end": "Fecha final", "add": "Días hábiles a sumar", "country": "Festivos", "weekend": "Fin de semana", "incl": "Contar la fecha final", "vac": "Días libres extra (vacaciones)", "hpd": "Horas de trabajo al día" },
+    "o": { "between": "Días hábiles entre dos fechas", "add": "Plazo tras N días hábiles", "none": "Ninguno", "us": "Estados Unidos (federal)", "de": "Alemania (nacional)", "fr": "Francia", "es": "España (nacionales)", "br": "Brasil (nacionales)", "tr": "Turquía", "satsun": "sábado + domingo", "frisat": "viernes + sábado", "sun": "solo domingo", "yes": "Sí", "no": "No" },
+    "k": {
+      "kWork": "Días hábiles", "subCal": "{v} días naturales", "kDue": "Vencimiento (último día hábil)",
+      "kHours": "Horas de trabajo", "subWeeks": "≈ {v} semanas laborables",
+      "kOff": "Días de fin de semana", "subHol": "+ {v} festivos entre semana",
+      "kLast": "Último día hábil", "subFirst": "primero: {v}", "kWorkAdd": "Días hábiles usados", "subVac": "más {v} días libres",
+      "eDate": "Introduce fechas válidas.", "eOrder": "La fecha final es anterior a la de inicio.", "eLong": "Usa un periodo de menos de 30 años.",
+      "invalid": "Revisa los valores marcados.",
+      "nTR": "Las fiestas religiosas turcas están incluidas hasta 2027. Añade las siguientes como días libres.", "nNone": "No se descuenta ningún festivo, solo los fines de semana."
+    },
+    "c": {
+      "cSplit": "Reparto de los días", "lWorkC": "hábiles", "lWork": "Días hábiles", "lWeekend": "Fin de semana", "lHol": "Festivos", "lVac": "Días libres",
+      "cMonths": "Días hábiles por mes", "cYears": "Días hábiles por año",
+      "tHol": "Festivos del periodo", "lDate": "Fecha", "lName": "Festivo", "lEffect": "Efecto", "sOff": "no laborable", "sWeekend": "cae en fin de semana"
+    }
+  },
+  "pt": {
+    "slug": "calculadora-dias-uteis",
+    "short": "Dias úteis entre duas datas ou prazo final após N dias úteis, descontando feriados nacionais e fins de semana.",
+    "g": { "opts": "Opções: data final, folgas, horas" },
+    "l": { "mode": "Calcular", "start": "Data inicial", "end": "Data final", "add": "Dias úteis a somar", "country": "Feriados", "weekend": "Fim de semana", "incl": "Contar a data final", "vac": "Folgas extras (férias)", "hpd": "Horas de trabalho por dia" },
+    "o": { "between": "Dias úteis entre duas datas", "add": "Prazo após N dias úteis", "none": "Nenhum", "us": "Estados Unidos (federais)", "de": "Alemanha (nacionais)", "fr": "França", "es": "Espanha (nacionais)", "br": "Brasil (nacionais)", "tr": "Turquia", "satsun": "sábado + domingo", "frisat": "sexta + sábado", "sun": "só domingo", "yes": "Sim", "no": "Não" },
+    "k": {
+      "kWork": "Dias úteis", "subCal": "{v} dias corridos", "kDue": "Prazo final (último dia útil)",
+      "kHours": "Horas de trabalho", "subWeeks": "≈ {v} semanas úteis",
+      "kOff": "Dias de fim de semana", "subHol": "+ {v} feriados em dia útil",
+      "kLast": "Último dia útil", "subFirst": "primeiro: {v}", "kWorkAdd": "Dias úteis usados", "subVac": "mais {v} folgas",
+      "eDate": "Digite datas válidas.", "eOrder": "A data final é anterior à inicial.", "eLong": "Use um período menor que 30 anos.",
+      "invalid": "Confira os valores destacados.",
+      "nTR": "Os feriados religiosos turcos estão incluídos até 2027. Some os seguintes como folgas.", "nNone": "Nenhum feriado é descontado, só os fins de semana."
+    },
+    "c": {
+      "cSplit": "Divisão dos dias", "lWorkC": "úteis", "lWork": "Dias úteis", "lWeekend": "Fim de semana", "lHol": "Feriados", "lVac": "Folgas",
+      "cMonths": "Dias úteis por mês", "cYears": "Dias úteis por ano",
+      "tHol": "Feriados no período", "lDate": "Data", "lName": "Feriado", "lEffect": "Efeito", "sOff": "folga", "sWeekend": "cai no fim de semana"
+    }
+  },
+  "tr": {
+    "slug": "is-gunu-hesaplama",
+    "short": "İki tarih arasındaki iş günü sayısı ya da N iş günü sonraki teslim tarihi; resmi tatiller ve hafta sonları düşülür.",
+    "g": { "opts": "Seçenekler: bitiş günü, izin, mesai saati" },
+    "l": { "mode": "Hesaplama", "start": "Başlangıç tarihi", "end": "Bitiş tarihi", "add": "Eklenecek iş günü", "country": "Resmi tatiller", "weekend": "Hafta sonu", "incl": "Bitiş günü dahil", "vac": "Ek izin günü (yıllık izin)", "hpd": "Günlük çalışma saati" },
+    "o": { "between": "İki tarih arası iş günü", "add": "N iş günü sonraki teslim tarihi", "none": "Yok", "us": "ABD (federal)", "de": "Almanya (ulusal)", "fr": "Fransa", "es": "İspanya (ulusal)", "br": "Brezilya (ulusal)", "tr": "Türkiye", "satsun": "Cumartesi + Pazar", "frisat": "Cuma + Cumartesi", "sun": "yalnızca Pazar", "yes": "Evet", "no": "Hayır" },
+    "k": {
+      "kWork": "İş günü", "subCal": "{v} takvim günü", "kDue": "Teslim tarihi (son iş günü)",
+      "kHours": "Çalışma saati", "subWeeks": "≈ {v} çalışma haftası",
+      "kOff": "Hafta sonu günü", "subHol": "+ hafta içine denk gelen {v} resmi tatil",
+      "kLast": "Son iş günü", "subFirst": "ilk: {v}", "kWorkAdd": "Kullanılan iş günü", "subVac": "artı {v} izin günü",
+      "eDate": "Lütfen geçerli tarihler girin.", "eOrder": "Bitiş tarihi başlangıçtan önce.", "eLong": "Lütfen 30 yıldan kısa bir aralık seçin.",
+      "invalid": "Lütfen işaretli değerleri kontrol edin.",
+      "nTR": "Dini bayramlar 2027 sonuna kadar Diyanet takvimine göre ekli. Sonraki yıllar için bayram günlerini ek izin olarak girin.", "nNone": "Resmi tatil düşülmüyor, yalnızca hafta sonları."
+    },
+    "c": {
+      "cSplit": "Günlerin dağılımı", "lWorkC": "iş günü", "lWork": "İş günleri", "lWeekend": "Hafta sonu", "lHol": "Resmi tatiller", "lVac": "İzin",
+      "cMonths": "Aylara göre iş günü", "cYears": "Yıllara göre iş günü",
+      "tHol": "Bu dönemdeki resmi tatiller", "lDate": "Tarih", "lName": "Tatil", "lEffect": "Etkisi", "sOff": "tatil", "sWeekend": "hafta sonuna denk geliyor"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 /* CalcuDay design tokens + layout. Emerald accent, light/dark. */
 :root{
   --accent:#10B981;--accent-2:#059669;--accent-ink:#047857;--accent-soft:#D1FAE5;
-  --c1:#10B981;--c2:#0284C7;--c3:#D97706;--c4:#64748B;
+  --c1:#10B981;--c2:#0284C7;--c3:#D97706;--c4:#64748B;--c5:#7C3AED;--c6:#DB2777;
   --bg:#F8FAFC;--card:#FFFFFF;--ink:#0F172A;--muted:#475569;--faint:#94A3B8;--line:#E2E8F0;--chip:#F1F5F9;--input:#FFFFFF;
   --good:#047857;--bad:#B91C1C;
   --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -12px rgba(15,23,42,.12);
@@ -11,7 +11,7 @@
 }
 :root[data-theme="dark"]{
   --accent:#10B981;--accent-2:#34D399;--accent-ink:#6EE7B7;--accent-soft:rgba(16,185,129,.14);
-  --c2:#38BDF8;--c3:#F59E0B;--c4:#94A3B8;
+  --c2:#38BDF8;--c3:#F59E0B;--c4:#94A3B8;--c5:#A78BFA;--c6:#F472B6;
   --bg:#090E17;--card:#111827;--ink:#F8FAFC;--muted:#A7B1C2;--faint:#64748B;--line:#1F2937;--chip:#172033;--input:#0B1220;
   --good:#34D399;--bad:#F87171;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.5);
@@ -22,7 +22,7 @@ html{-webkit-text-size-adjust:100%;scroll-padding-top:120px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--font);overflow-x:hidden}
 a{color:var(--accent-ink)}
 img,svg{max-width:100%}
-button,input,select{font:inherit;color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:2px;border-radius:6px}
 .skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;border-radius:8px;z-index:99}
 .skip:focus{left:8px}
@@ -101,6 +101,8 @@ h3{font-size:1.05rem;margin:0 0 6px}
 .ctl:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
 .ctl input,.ctl select{flex:1;min-width:0;width:100%;border:0;background:none;outline:none;height:44px;padding:0 12px;font-variant-numeric:tabular-nums}
 .ctl select{cursor:pointer;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--faint) 50%),linear-gradient(135deg,var(--faint) 50%,transparent 50%);background-position:calc(100% - 18px) 19px,calc(100% - 13px) 19px;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+.ctl textarea{flex:1;min-width:0;width:100%;border:0;background:none;outline:none;padding:10px 12px;font:inherit;color:inherit;resize:vertical;min-height:88px;font-variant-numeric:tabular-nums;line-height:1.5}
+.ctl input[type=date]{color-scheme:light dark}
 .ctl select option{background:var(--card);color:var(--ink)}
 .ctl .u{padding:0 12px;color:var(--faint);font-size:.88rem;white-space:nowrap}
 .field.bad .ctl{border-color:var(--bad)}
@@ -146,7 +148,7 @@ h3{font-size:1.05rem;margin:0 0 6px}
 .charts[hidden]{display:none}
 .chart{margin:0;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);min-width:0}
 figcaption{font-weight:650;font-size:.95rem;margin-bottom:12px}
-.c1{--c:var(--c1)}.c2{--c:var(--c2)}.c3{--c:var(--c3)}.c4{--c:var(--c4)}
+.c1{--c:var(--c1)}.c2{--c:var(--c2)}.c3{--c:var(--c3)}.c4{--c:var(--c4)}.c5{--c:var(--c5)}.c6{--c:var(--c6)}
 .donut{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .donut svg{width:150px;height:150px;flex:none}
 .donut circle{fill:none;stroke-width:16}

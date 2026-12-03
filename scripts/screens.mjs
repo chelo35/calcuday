@@ -55,6 +55,18 @@ const SETS = {
     ['stairs-mobile-light', '/tr/merdiven-basamak-hesaplama/', 390, 844, 'light', true],
     ['roof-pitch-desktop-light', '/tr/cati-egimi-alan-hesaplama/', 1440, 900, 'light', true],
     ['roof-pitch-mobile-dark', '/fr/calcul-pente-surface-toiture/', 390, 844, 'dark', true]
+  ],
+  edu: [
+    ['statistics-desktop-light', '/standard-deviation-confidence-interval-calculator/', 1440, 900, 'light', true],
+    ['statistics-mobile-dark', '/tr/standart-sapma-guven-araligi-hesaplama/', 390, 844, 'dark', true],
+    ['gpa-desktop-dark', '/de/notendurchschnitt-klausur-rechner/', 1440, 900, 'dark', true],
+    ['gpa-mobile-light', '/tr/not-ortalamasi-final-notu-hesaplama/', 390, 844, 'light', true],
+    ['workdays-desktop-light', '/tr/is-gunu-hesaplama/', 1440, 900, 'light', true],
+    ['workdays-mobile-dark', '/fr/calcul-jours-ouvres/', 390, 844, 'dark', true],
+    ['dough-desktop-light', '/es/calculadora-hidratacion-masa-pan-pizza/', 1440, 900, 'light', true],
+    ['dough-mobile-light', '/dough-hydration-calculator/', 390, 844, 'light', true],
+    ['recipe-desktop-dark', '/pt/calculadora-porcoes-receita/', 1440, 900, 'dark', true],
+    ['recipe-mobile-light', '/tr/tarif-porsiyon-hesaplama/', 390, 844, 'light', true]
   ]
 };
 const shots = SETS[process.env.SET || 'step1'];
