@@ -161,7 +161,7 @@ h3{font-size:1.05rem;margin:0 0 6px}
 .hero h1{font-size:clamp(2.4rem,1.4rem + 3.8vw,4.3rem);letter-spacing:-.05em;line-height:1.02;font-weight:900;margin:0 0 14px}
 .hero h1 .accent{display:block}
 .hero .lead{font-size:clamp(1rem,.9rem + .4vw,1.25rem);color:var(--ink);opacity:.85;max-width:500px}
-.hero-s{margin:20px 0 12px;max-width:460px}
+.hero-s{margin:20px 0 12px;max-width:460px;width:100%}
 .hero-s .search-box{height:54px;padding:0 6px 0 18px;box-shadow:var(--shadow)}
 .hero-s input{height:50px;font-size:1rem}
 .hero-s .icon-btn{margin-right:4px}
