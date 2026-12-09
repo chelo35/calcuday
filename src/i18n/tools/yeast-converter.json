@@ -1,0 +1,56 @@
+{
+  "en": {
+    "slug": "yeast-converter",
+    "short": "Convert fresh, active dry and instant yeast or sourdough starter in grams, teaspoons and packets.",
+    "g": { "sizes": "Packet and cube sizes" },
+    "l": { "from": "Yeast in your recipe", "amt": "Amount", "unit": "Unit", "flour": "Flour in the recipe (optional)", "pack": "Dry yeast packet", "cube": "Fresh yeast cube" },
+    "o": { "fresh": "Fresh (cake / compressed)", "dry": "Active dry", "instant": "Instant / rapid-rise", "starter": "Sourdough starter (100 %)", "g": "grams", "tsp": "teaspoons", "tbsp": "tablespoons", "pack": "packets", "cube": "fresh cubes" },
+    "k": { "kFresh": "Fresh yeast", "subCube": "{v} cubes", "kDry": "Active dry yeast", "subTsp": "≈ {v} teaspoons", "kInstant": "Instant yeast", "subPack": "{v} packets", "kStarter": "Sourdough starter", "subNoFlour": "add the flour to see the dose", "subSlow": "{v} of flour (as instant): slow, cold rise", "subNormal": "{v} of flour (as instant): normal rise", "subRich": "{v} of flour (as instant): fast or rich dough", "subHighY": "{v} of flour (as instant): very high, check the recipe", "invalid": "Please check the highlighted values.", "nStarter": "Swapping in starter: take half its weight off the recipe's flour and half off its water, and expect a much longer rise." },
+    "c": { "cEq": "The same leavening power", "o_fresh": "Fresh yeast", "o_dry": "Active dry", "o_instant": "Instant", "o_starter": "Sourdough starter", "cPct": "Your dose vs. typical doughs (as instant, % of flour)", "bCold": "Overnight / cold", "bLean": "Bread, pizza", "bSweet": "Sweet dough, brioche", "lYours": "Your recipe", "tEq": "Equivalents", "lType": "Type", "lGrams": "Grams", "lTsp": "Teaspoons", "lPacks": "Packets / cubes", "uCube": "cubes", "uPack": "packets" }
+  },
+  "de": {
+    "slug": "hefe-umrechner",
+    "short": "Frischhefe, Trockenhefe und Sauerteig ineinander umrechnen, in Gramm, Teelöffeln, Würfeln und Päckchen.",
+    "g": { "sizes": "Größe von Päckchen und Würfel" },
+    "l": { "from": "Hefe im Rezept", "amt": "Menge", "unit": "Einheit", "flour": "Mehl im Rezept (optional)", "pack": "Päckchen Trockenhefe", "cube": "Würfel Frischhefe" },
+    "o": { "fresh": "Frischhefe", "dry": "Aktive Trockenhefe", "instant": "Trockenhefe (instant)", "starter": "Sauerteig (100 % TA 200)", "g": "Gramm", "tsp": "Teelöffel", "tbsp": "Esslöffel", "pack": "Päckchen", "cube": "Würfel" },
+    "k": { "kFresh": "Frischhefe", "subCube": "{v} Würfel", "kDry": "Aktive Trockenhefe", "subTsp": "≈ {v} Teelöffel", "kInstant": "Trockenhefe", "subPack": "{v} Päckchen", "kStarter": "Sauerteig", "subNoFlour": "Mehl eingeben für die Dosierung", "subSlow": "{v} vom Mehl (als Trockenhefe): lange, kalte Gare", "subNormal": "{v} vom Mehl (als Trockenhefe): normale Gare", "subRich": "{v} vom Mehl (als Trockenhefe): schnell oder süß", "subHighY": "{v} vom Mehl (als Trockenhefe): sehr viel, Rezept prüfen", "invalid": "Bitte prüfen Sie die markierten Werte.", "nStarter": "Mit Sauerteig statt Hefe: die Hälfte seines Gewichts beim Mehl und die Hälfte beim Wasser abziehen und mit deutlich längerer Gare rechnen." },
+    "c": { "cEq": "Gleiche Triebkraft", "o_fresh": "Frischhefe", "o_dry": "Aktive Trockenhefe", "o_instant": "Trockenhefe", "o_starter": "Sauerteig", "cPct": "Ihre Dosierung im Vergleich (als Trockenhefe, % vom Mehl)", "bCold": "Über Nacht / kalt", "bLean": "Brot, Pizza", "bSweet": "Hefezopf, Brioche", "lYours": "Ihr Rezept", "tEq": "Umrechnungstabelle", "lType": "Sorte", "lGrams": "Gramm", "lTsp": "Teelöffel", "lPacks": "Päckchen / Würfel", "uCube": "Würfel", "uPack": "Päckchen" }
+  },
+  "fr": {
+    "slug": "convertisseur-levure-fraiche-seche",
+    "short": "Convertir levure fraîche, levure sèche active, levure instantanée et levain, en grammes, cuillères et sachets.",
+    "g": { "sizes": "Taille des sachets et cubes" },
+    "l": { "from": "Levure de la recette", "amt": "Quantité", "unit": "Unité", "flour": "Farine de la recette (facultatif)", "pack": "Sachet de levure sèche", "cube": "Cube de levure fraîche" },
+    "o": { "fresh": "Levure fraîche de boulanger", "dry": "Levure sèche active", "instant": "Levure sèche instantanée", "starter": "Levain liquide (100 %)", "g": "grammes", "tsp": "cuillères à café", "tbsp": "cuillères à soupe", "pack": "sachets", "cube": "cubes" },
+    "k": { "kFresh": "Levure fraîche", "subCube": "{v} cubes", "kDry": "Levure sèche active", "subTsp": "≈ {v} cuillères à café", "kInstant": "Levure instantanée", "subPack": "{v} sachets", "kStarter": "Levain liquide", "subNoFlour": "indiquez la farine pour voir le dosage", "subSlow": "{v} de la farine (en instantanée) : pousse lente et froide", "subNormal": "{v} de la farine (en instantanée) : pousse normale", "subRich": "{v} de la farine (en instantanée) : pâte rapide ou riche", "subHighY": "{v} de la farine (en instantanée) : très élevé, vérifiez", "invalid": "Vérifiez les valeurs en rouge.", "nStarter": "Pour remplacer par du levain : retirez la moitié de son poids de la farine et l'autre moitié de l'eau, et prévoyez une pousse bien plus longue." },
+    "c": { "cEq": "Même pouvoir levant", "o_fresh": "Levure fraîche", "o_dry": "Sèche active", "o_instant": "Instantanée", "o_starter": "Levain", "cPct": "Votre dosage face aux pâtes courantes (en instantanée, % de farine)", "bCold": "Pousse lente au froid", "bLean": "Pain, pizza", "bSweet": "Brioche, viennoiserie", "lYours": "Votre recette", "tEq": "Équivalences", "lType": "Type", "lGrams": "Grammes", "lTsp": "Cuillères à café", "lPacks": "Sachets / cubes", "uCube": "cubes", "uPack": "sachets" }
+  },
+  "es": {
+    "slug": "conversor-levadura-fresca-seca",
+    "short": "Convierte levadura fresca, seca activa, instantánea y masa madre en gramos, cucharaditas y sobres.",
+    "g": { "sizes": "Tamaño de sobres y pastillas" },
+    "l": { "from": "Levadura de la receta", "amt": "Cantidad", "unit": "Unidad", "flour": "Harina de la receta (opcional)", "pack": "Sobre de levadura seca", "cube": "Pastilla de levadura fresca" },
+    "o": { "fresh": "Levadura fresca (prensada)", "dry": "Levadura seca activa", "instant": "Levadura seca instantánea", "starter": "Masa madre líquida (100 %)", "g": "gramos", "tsp": "cucharaditas", "tbsp": "cucharadas", "pack": "sobres", "cube": "pastillas" },
+    "k": { "kFresh": "Levadura fresca", "subCube": "{v} pastillas", "kDry": "Levadura seca activa", "subTsp": "≈ {v} cucharaditas", "kInstant": "Levadura instantánea", "subPack": "{v} sobres", "kStarter": "Masa madre", "subNoFlour": "indica la harina para ver la dosis", "subSlow": "{v} de la harina (como instantánea): levado lento en frío", "subNormal": "{v} de la harina (como instantánea): levado normal", "subRich": "{v} de la harina (como instantánea): masa rápida o dulce", "subHighY": "{v} de la harina (como instantánea): muy alta, revisa la receta", "invalid": "Revisa los valores marcados.", "nStarter": "Si usas masa madre: resta la mitad de su peso a la harina y la otra mitad al agua, y cuenta con un levado mucho más largo." },
+    "c": { "cEq": "Mismo poder de levado", "o_fresh": "Levadura fresca", "o_dry": "Seca activa", "o_instant": "Instantánea", "o_starter": "Masa madre", "cPct": "Tu dosis frente a masas habituales (como instantánea, % de harina)", "bCold": "Levado en frío", "bLean": "Pan, pizza", "bSweet": "Masa dulce, brioche", "lYours": "Tu receta", "tEq": "Equivalencias", "lType": "Tipo", "lGrams": "Gramos", "lTsp": "Cucharaditas", "lPacks": "Sobres / pastillas", "uCube": "pastillas", "uPack": "sobres" }
+  },
+  "pt": {
+    "slug": "conversor-fermento-fresco-seco",
+    "short": "Converta fermento fresco, seco ativo, seco instantâneo e fermento natural em gramas, colheres e sachês.",
+    "g": { "sizes": "Tamanho do sachê e do tablete" },
+    "l": { "from": "Fermento da receita", "amt": "Quantidade", "unit": "Unidade", "flour": "Farinha da receita (opcional)", "pack": "Sachê de fermento seco", "cube": "Tablete de fermento fresco" },
+    "o": { "fresh": "Fermento fresco (tablete)", "dry": "Fermento seco ativo", "instant": "Fermento seco instantâneo", "starter": "Fermento natural (levain 100 %)", "g": "gramas", "tsp": "colheres de chá", "tbsp": "colheres de sopa", "pack": "sachês", "cube": "tabletes" },
+    "k": { "kFresh": "Fermento fresco", "subCube": "{v} tabletes", "kDry": "Fermento seco ativo", "subTsp": "≈ {v} colheres de chá", "kInstant": "Fermento instantâneo", "subPack": "{v} sachês", "kStarter": "Fermento natural", "subNoFlour": "informe a farinha para ver a dose", "subSlow": "{v} da farinha (como instantâneo): fermentação lenta e fria", "subNormal": "{v} da farinha (como instantâneo): fermentação normal", "subRich": "{v} da farinha (como instantâneo): massa rápida ou doce", "subHighY": "{v} da farinha (como instantâneo): muito alto, confira", "invalid": "Confira os valores destacados.", "nStarter": "Ao trocar por levain: tire metade do peso dele da farinha e metade da água, e conte com uma fermentação bem mais longa." },
+    "c": { "cEq": "Mesmo poder de crescimento", "o_fresh": "Fermento fresco", "o_dry": "Seco ativo", "o_instant": "Instantâneo", "o_starter": "Levain", "cPct": "Sua dose e massas comuns (como instantâneo, % da farinha)", "bCold": "Fermentação fria", "bLean": "Pão, pizza", "bSweet": "Massa doce, brioche", "lYours": "Sua receita", "tEq": "Equivalências", "lType": "Tipo", "lGrams": "Gramas", "lTsp": "Colheres de chá", "lPacks": "Sachês / tabletes", "uCube": "tabletes", "uPack": "sachês" }
+  },
+  "tr": {
+    "slug": "maya-donusturucu",
+    "short": "Yaş maya, aktif kuru maya, instant maya ve ekşi mayayı gram, çay kaşığı ve paket olarak birbirine çevirir.",
+    "g": { "sizes": "Paket ve kalıp ağırlığı" },
+    "l": { "from": "Tarifteki maya", "amt": "Miktar", "unit": "Birim", "flour": "Tarifteki un (isteğe bağlı)", "pack": "Kuru maya paketi", "cube": "Yaş maya kalıbı" },
+    "o": { "fresh": "Yaş maya", "dry": "Aktif kuru maya", "instant": "İnstant kuru maya", "starter": "Ekşi maya (%100 hidrasyon)", "g": "gram", "tsp": "çay kaşığı", "tbsp": "yemek kaşığı", "pack": "paket", "cube": "kalıp" },
+    "k": { "kFresh": "Yaş maya", "subCube": "{v} kalıp", "kDry": "Aktif kuru maya", "subTsp": "≈ {v} çay kaşığı", "kInstant": "İnstant maya", "subPack": "{v} paket", "kStarter": "Ekşi maya", "subNoFlour": "dozu görmek için unu girin", "subSlow": "unun {v} kadarı (instant): yavaş, soğuk mayalanma", "subNormal": "unun {v} kadarı (instant): normal mayalanma", "subRich": "unun {v} kadarı (instant): hızlı ya da tatlı hamur", "subHighY": "unun {v} kadarı (instant): çok yüksek, tarifi kontrol edin", "invalid": "Lütfen işaretli değerleri kontrol edin.", "nStarter": "Ekşi mayaya geçerken ağırlığının yarısını tarifteki undan, yarısını sudan düşün; mayalanma çok daha uzun sürer." },
+    "c": { "cEq": "Aynı kabartma gücü", "o_fresh": "Yaş maya", "o_dry": "Aktif kuru", "o_instant": "İnstant", "o_starter": "Ekşi maya", "cPct": "Dozunuz ve yaygın hamurlar (instant cinsinden, unun %'si)", "bCold": "Gece boyu soğukta", "bLean": "Ekmek, pizza", "bSweet": "Tatlı hamur, çörek", "lYours": "Sizin tarifiniz", "tEq": "Karşılıklar tablosu", "lType": "Tür", "lGrams": "Gram", "lTsp": "Çay kaşığı", "lPacks": "Paket / kalıp", "uCube": "kalıp", "uPack": "paket" }
+  }
+}

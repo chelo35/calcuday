@@ -21,7 +21,7 @@
     "offline": "Estás sin conexión. Las calculadoras que ya abriste siguen funcionando.", "skip": "Saltar al contenido"
   },
   "dur": { "y1": "1 año", "m1": "1 mes", "y": "{n} años", "m": "{n} meses", "h": "{n} h", "min": "{n} min" },
-  "units": { "hd": "h/día", "hw": "h/sem.", "yr": "años", "mo": "n.º", "%": "%", "min": "min", "mons": "meses", "hmo": "h/mes", "day": "al día", "dmo": "días", "tok": "tokens" },
+  "units": { "hrs": "h", "hd": "h/día", "hw": "h/sem.", "yr": "años", "mo": "n.º", "%": "%", "min": "min", "mons": "meses", "hmo": "h/mes", "day": "al día", "dmo": "días", "tok": "tokens" },
   "cats": {
     "ai": "IA y Tecnología", "energy": "Energía y Coche eléctrico", "build": "Construcción e Ingeniería", "finance": "Finanzas personales", "edu": "Matemáticas, Estudio y Cocina"
   },
@@ -30,7 +30,8 @@
     "ev-vs-gas": "Coche eléctrico vs gasolina a 5 años", "solar-roi": "Rentabilidad de placas solares", "ac-btu": "Frigorías / BTU y calefacción por habitación", "appliance-energy": "Consumo de electrodomésticos y factura mensual",
     "concrete": "Volumen de hormigón y sacos", "paint-floor-tile": "Pintura, papel pintado, tarima y azulejos", "cable-size": "Sección de cable y caída de tensión", "ohms-law": "Ley de Ohm, potencia y resistencia", "stairs": "Calculadora de escaleras: peldaños y ángulo", "roof-pitch": "Pendiente, superficie y materiales del tejado",
     "mortgage": "Calculadora de hipoteca y amortización anticipada", "rent-vs-buy": "¿Alquilar o comprar? A 30 años", "compound-interest": "Interés compuesto y jubilación", "debt-payoff": "Pagar deudas: avalancha vs bola de nieve", "salary-net": "Sueldo bruto a neto y subida", "inflation": "Inflación y poder adquisitivo",
-    "statistics": "Desviación estándar e intervalo de confianza", "gpa": "Nota media y nota necesaria en el final", "workdays": "Días laborables entre dos fechas", "dough-hydration": "Hidratación de masa de pan y pizza", "recipe-scaler": "Escalar recetas y raciones"
+    "statistics": "Desviación estándar e intervalo de confianza", "gpa": "Nota media y nota necesaria en el final", "workdays": "Días laborables entre dos fechas", "dough-hydration": "Hidratación de masa de pan y pizza", "recipe-scaler": "Escalar recetas y raciones",
+    "overtime-pay": "Calculadora de horas extra", "loan-prepayment": "Calculadora de amortización anticipada", "savings-goal": "Calculadora de meta de ahorro", "yeast-converter": "Conversor de levadura fresca y seca", "time-duration": "Calculadora de horas trabajadas", "brick-wall": "Calculadora de ladrillos y bloques con mortero", "plaster-screed": "Calculadora de enfoscado, mortero y solera", "slope-converter": "Calculadora de pendiente: grados y porcentaje"
   },
   "slugs": { "mortgage": "calculadora-hipoteca", "about": "quienes-somos", "privacy": "privacidad" },
   "home": {

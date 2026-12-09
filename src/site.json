@@ -5,10 +5,10 @@
   "defaultLang": "en",
   "ads": { "enabled": false, "client": "", "slotLeft": "", "slotRight": "" },
   "categories": [
-    { "id": "finance", "icon": "coins", "tools": ["mortgage", "rent-vs-buy", "compound-interest", "debt-payoff", "salary-net", "inflation"] },
+    { "id": "finance", "icon": "coins", "tools": ["mortgage", "rent-vs-buy", "compound-interest", "debt-payoff", "salary-net", "inflation", "overtime-pay", "loan-prepayment", "savings-goal"] },
     { "id": "ai", "icon": "chip", "tools": ["llm-token-cost", "gpu-vram", "video-bitrate", "saas-metrics"] },
     { "id": "energy", "icon": "bolt", "tools": ["ev-vs-gas", "solar-roi", "ac-btu", "appliance-energy"] },
-    { "id": "build", "icon": "ruler", "tools": ["concrete", "paint-floor-tile", "cable-size", "ohms-law", "stairs", "roof-pitch"] },
-    { "id": "edu", "icon": "flask", "tools": ["statistics", "gpa", "workdays", "dough-hydration", "recipe-scaler"] }
+    { "id": "build", "icon": "ruler", "tools": ["concrete", "paint-floor-tile", "cable-size", "ohms-law", "stairs", "roof-pitch", "brick-wall", "plaster-screed", "slope-converter"] },
+    { "id": "edu", "icon": "flask", "tools": ["statistics", "gpa", "workdays", "dough-hydration", "recipe-scaler", "yeast-converter", "time-duration"] }
   ]
 }

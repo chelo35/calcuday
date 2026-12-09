@@ -21,7 +21,7 @@
     "offline": "Sie sind offline. Bereits geöffnete Rechner funktionieren weiter.", "skip": "Zum Inhalt springen"
   },
   "dur": { "y": "{n} J.", "m": "{n} Mon.", "h": "{n} Std.", "min": "{n} Min." },
-  "units": { "hd": "Std./Tag", "hw": "Std./Woche", "yr": "Jahre", "mo": "Nr.", "%": "%", "min": "Min.", "mons": "Monate", "hmo": "Std./Monat", "day": "pro Tag", "dmo": "Tage", "tok": "Token" },
+  "units": { "hrs": "Std.", "hd": "Std./Tag", "hw": "Std./Woche", "yr": "Jahre", "mo": "Nr.", "%": "%", "min": "Min.", "mons": "Monate", "hmo": "Std./Monat", "day": "pro Tag", "dmo": "Tage", "tok": "Token" },
   "cats": {
     "ai": "KI & Technik", "energy": "Energie & E-Auto", "build": "Bau & Technik", "finance": "Private Finanzen", "edu": "Mathe, Lernen & Küche"
   },
@@ -30,7 +30,8 @@
     "ev-vs-gas": "E-Auto vs. Benziner: 5-Jahres-Kostenvergleich", "solar-roi": "Photovoltaik-Rendite (Dachanlage)", "ac-btu": "Klimaanlage BTU & Heizlast-Rechner", "appliance-energy": "Stromverbrauch & Stromkosten von Geräten",
     "concrete": "Betonrechner: Volumen & Säcke", "paint-floor-tile": "Farbe, Tapete, Parkett & Fliesen Bedarfsrechner", "cable-size": "Kabelquerschnitt & Spannungsfall", "ohms-law": "Ohmsches Gesetz, Leistung & Widerstand", "stairs": "Treppenrechner: Stufen, Auftritt & Winkel", "roof-pitch": "Dachneigung, Dachfläche & Material",
     "mortgage": "Tilgungsrechner mit Sondertilgung", "rent-vs-buy": "Mieten oder Kaufen? 30-Jahres-Vergleich", "compound-interest": "Zinseszins & Altersvorsorge", "debt-payoff": "Schulden tilgen: Lawine vs. Schneeball", "salary-net": "Brutto-Netto & Gehaltserhöhung", "inflation": "Inflation & Kaufkraft",
-    "statistics": "Standardabweichung & Konfidenzintervall", "gpa": "Notendurchschnitt & Zielnote", "workdays": "Arbeitstage zwischen zwei Daten", "dough-hydration": "Brot- & Pizzateig Hydration", "recipe-scaler": "Rezept & Portionen umrechnen"
+    "statistics": "Standardabweichung & Konfidenzintervall", "gpa": "Notendurchschnitt & Zielnote", "workdays": "Arbeitstage zwischen zwei Daten", "dough-hydration": "Brot- & Pizzateig Hydration", "recipe-scaler": "Rezept & Portionen umrechnen",
+    "overtime-pay": "Überstunden-Rechner mit Zuschlägen", "loan-prepayment": "Sondertilgung & Vorfälligkeitsentschädigung", "savings-goal": "Sparziel-Rechner", "yeast-converter": "Hefe-Umrechner: Frisch- & Trockenhefe", "time-duration": "Stundenrechner & Arbeitszeit", "brick-wall": "Mauerstein- & Ziegelrechner mit Mörtel", "plaster-screed": "Putz- & Estrich-Rechner", "slope-converter": "Gefälle-Rechner: Grad, Prozent & Verhältnis"
   },
   "slugs": { "mortgage": "tilgungsrechner-sondertilgung", "about": "ueber-uns", "privacy": "datenschutz" },
   "home": {

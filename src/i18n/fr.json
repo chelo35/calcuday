@@ -21,7 +21,7 @@
     "offline": "Vous êtes hors ligne. Les calculateurs déjà ouverts fonctionnent toujours.", "skip": "Aller au contenu"
   },
   "dur": { "y1": "1 an", "m1": "1 mois", "y": "{n} ans", "m": "{n} mois", "h": "{n} h", "min": "{n} min" },
-  "units": { "hd": "h/jour", "hw": "h/sem.", "yr": "ans", "mo": "n°", "%": "%", "min": "min", "mons": "mois", "hmo": "h/mois", "day": "par jour", "dmo": "jours", "tok": "tokens" },
+  "units": { "hrs": "h", "hd": "h/jour", "hw": "h/sem.", "yr": "ans", "mo": "n°", "%": "%", "min": "min", "mons": "mois", "hmo": "h/mois", "day": "par jour", "dmo": "jours", "tok": "tokens" },
   "cats": {
     "ai": "IA & Tech", "energy": "Énergie & VE", "build": "Construction & Ingénierie", "finance": "Finances perso", "edu": "Maths, Études & Cuisine"
   },
@@ -30,7 +30,8 @@
     "ev-vs-gas": "Voiture électrique vs essence sur 5 ans", "solar-roi": "Rentabilité de panneaux solaires", "ac-btu": "Climatiseur BTU & puissance de chauffage", "appliance-energy": "Consommation des appareils & facture mensuelle",
     "concrete": "Volume de béton & nombre de sacs", "paint-floor-tile": "Peinture, papier peint, parquet & carrelage", "cable-size": "Section de câble & chute de tension", "ohms-law": "Loi d’Ohm, puissance & résistance", "stairs": "Calcul d’escalier : marches, giron & angle", "roof-pitch": "Pente, surface & matériaux de toiture",
     "mortgage": "Simulateur de prêt immobilier & remboursement anticipé", "rent-vs-buy": "Louer ou acheter ? Sur 30 ans", "compound-interest": "Intérêts composés & retraite", "debt-payoff": "Rembourser ses dettes : avalanche vs boule de neige", "salary-net": "Salaire brut en net & augmentation", "inflation": "Inflation & pouvoir d’achat",
-    "statistics": "Écart type & intervalle de confiance", "gpa": "Moyenne & note visée à l’examen", "workdays": "Jours ouvrés entre deux dates", "dough-hydration": "Hydratation de pâte à pain & pizza", "recipe-scaler": "Adapter une recette aux portions"
+    "statistics": "Écart type & intervalle de confiance", "gpa": "Moyenne & note visée à l’examen", "workdays": "Jours ouvrés entre deux dates", "dough-hydration": "Hydratation de pâte à pain & pizza", "recipe-scaler": "Adapter une recette aux portions",
+    "overtime-pay": "Calcul des heures supplémentaires", "loan-prepayment": "Simulateur de remboursement anticipé", "savings-goal": "Calculateur d'objectif d'épargne", "yeast-converter": "Convertisseur de levure fraîche et sèche", "time-duration": "Calcul d'heures de travail", "brick-wall": "Calcul briques et parpaings avec mortier", "plaster-screed": "Calcul enduit, mortier et chape", "slope-converter": "Calcul de pente : degrés, % et ratio"
   },
   "slugs": { "mortgage": "simulateur-pret-immobilier", "about": "a-propos", "privacy": "confidentialite" },
   "home": {

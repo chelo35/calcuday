@@ -1,0 +1,56 @@
+{
+  "en": {
+    "slug": "savings-goal-calculator",
+    "short": "How much to save each month to reach a target by a date, with interest, inflation and rising deposits.",
+    "g": { "infl": "Inflation", "more": "Deposit options" },
+    "l": { "goal": "Savings goal", "now": "Already saved", "years": "Time to reach it", "ret": "Expected return (yearly)", "real": "Goal is", "infl": "Inflation (yearly)", "raise": "Raise deposits each year by", "when": "Deposits are made", "cur": "Currency" },
+    "o": { "nominal": "the amount I will need then", "today": "in today's money", "end": "at the end of each month", "start": "at the start of each month" },
+    "k": { "kMonthly": "Save each month", "subRising": "rising to {v} in the last year", "subWeekly": "about {v} a week", "kGoal": "Target at the deadline", "subInfl": "{v} in today's money", "subNominal": "as entered", "kInterest": "Earned from returns", "subShare": "{v} of the final balance", "kPlain": "Monthly with no return", "subPlain": "what a 0 % savings account would need", "subReached": "goal reached in {v} without new deposits", "invalid": "Please check the highlighted values.", "nDone": "Your current savings already grow to the goal by themselves at this return." },
+    "c": { "cGrowth": "Balance vs. money paid in", "lYear": "Year", "lDeposits": "Paid in", "lBalance": "Balance", "cMix": "Where the final amount comes from", "lStart": "Starting savings", "lInterest": "Returns", "tYear": "Savings plan by year", "lDeposit": "Monthly deposit", "lPaidIn": "Paid in so far" }
+  },
+  "de": {
+    "slug": "sparziel-rechner",
+    "short": "Welche Sparrate pro Monat nötig ist, um ein Sparziel bis zu einem Datum zu erreichen, mit Zinsen, Inflation und Dynamik.",
+    "g": { "infl": "Inflation", "more": "Sparrate" },
+    "l": { "goal": "Sparziel", "now": "Bereits gespart", "years": "Zeit bis zum Ziel", "ret": "Erwartete Rendite pro Jahr", "real": "Das Ziel ist", "infl": "Inflation pro Jahr", "raise": "Sparrate jährlich erhöhen um", "when": "Einzahlung erfolgt", "cur": "Währung" },
+    "o": { "nominal": "der Betrag, den ich dann brauche", "today": "in heutiger Kaufkraft", "end": "am Monatsende", "start": "am Monatsanfang" },
+    "k": { "kMonthly": "Monatliche Sparrate", "subRising": "steigt bis auf {v} im letzten Jahr", "subWeekly": "etwa {v} pro Woche", "kGoal": "Ziel zum Stichtag", "subInfl": "{v} in heutiger Kaufkraft", "subNominal": "wie eingegeben", "kInterest": "Durch Rendite verdient", "subShare": "{v} des Endbetrags", "kPlain": "Monatlich ohne Zinsen", "subPlain": "nötige Rate auf einem Konto mit 0 %", "subReached": "Ziel ohne weitere Einzahlung in {v} erreicht", "invalid": "Bitte prüfen Sie die markierten Werte.", "nDone": "Ihr vorhandenes Guthaben wächst bei dieser Rendite schon allein bis zum Ziel." },
+    "c": { "cGrowth": "Guthaben und eingezahltes Geld", "lYear": "Jahr", "lDeposits": "Eingezahlt", "lBalance": "Guthaben", "cMix": "Woraus der Endbetrag besteht", "lStart": "Startguthaben", "lInterest": "Rendite", "tYear": "Sparplan pro Jahr", "lDeposit": "Monatliche Rate", "lPaidIn": "Bisher eingezahlt" }
+  },
+  "fr": {
+    "slug": "calcul-objectif-epargne",
+    "short": "Combien épargner chaque mois pour atteindre un objectif à une date donnée, avec intérêts, inflation et versements croissants.",
+    "g": { "infl": "Inflation", "more": "Versements" },
+    "l": { "goal": "Objectif d'épargne", "now": "Déjà épargné", "years": "Délai", "ret": "Rendement annuel attendu", "real": "L'objectif est", "infl": "Inflation annuelle", "raise": "Augmenter les versements chaque année de", "when": "Versement", "cur": "Devise" },
+    "o": { "nominal": "le montant dont j'aurai besoin", "today": "en euros d'aujourd'hui", "end": "en fin de mois", "start": "en début de mois" },
+    "k": { "kMonthly": "À épargner par mois", "subRising": "jusqu'à {v} la dernière année", "subWeekly": "environ {v} par semaine", "kGoal": "Objectif à l'échéance", "subInfl": "{v} en pouvoir d'achat actuel", "subNominal": "tel que saisi", "kInterest": "Gagné grâce au rendement", "subShare": "{v} du capital final", "kPlain": "Par mois sans intérêts", "subPlain": "ce qu'il faudrait sur un compte à 0 %", "subReached": "objectif atteint en {v} sans nouveau versement", "invalid": "Vérifiez les valeurs en rouge.", "nDone": "Votre épargne actuelle atteint seule l'objectif avec ce rendement." },
+    "c": { "cGrowth": "Capital et sommes versées", "lYear": "Année", "lDeposits": "Versé", "lBalance": "Capital", "cMix": "D'où vient le montant final", "lStart": "Épargne de départ", "lInterest": "Intérêts", "tYear": "Plan d'épargne par année", "lDeposit": "Versement mensuel", "lPaidIn": "Total versé" }
+  },
+  "es": {
+    "slug": "calculadora-meta-ahorro",
+    "short": "Cuánto ahorrar al mes para llegar a una meta en una fecha, con rentabilidad, inflación y aportaciones crecientes.",
+    "g": { "infl": "Inflación", "more": "Aportaciones" },
+    "l": { "goal": "Meta de ahorro", "now": "Ya ahorrado", "years": "Plazo", "ret": "Rentabilidad anual esperada", "real": "La meta está", "infl": "Inflación anual", "raise": "Subir la aportación cada año un", "when": "La aportación se hace", "cur": "Moneda" },
+    "o": { "nominal": "en el importe que necesitaré", "today": "en dinero de hoy", "end": "a final de mes", "start": "a principio de mes" },
+    "k": { "kMonthly": "Ahorra al mes", "subRising": "sube hasta {v} el último año", "subWeekly": "unos {v} a la semana", "kGoal": "Meta al vencimiento", "subInfl": "{v} en dinero de hoy", "subNominal": "tal como la indicaste", "kInterest": "Ganado por rentabilidad", "subShare": "{v} del saldo final", "kPlain": "Al mes sin rentabilidad", "subPlain": "lo que harías en una cuenta al 0 %", "subReached": "meta alcanzada en {v} sin aportar más", "invalid": "Revisa los valores marcados.", "nDone": "Tus ahorros actuales llegan solos a la meta con esta rentabilidad." },
+    "c": { "cGrowth": "Saldo frente a lo aportado", "lYear": "Año", "lDeposits": "Aportado", "lBalance": "Saldo", "cMix": "De dónde sale el importe final", "lStart": "Ahorro inicial", "lInterest": "Rentabilidad", "tYear": "Plan de ahorro por año", "lDeposit": "Aportación mensual", "lPaidIn": "Aportado hasta ahora" }
+  },
+  "pt": {
+    "slug": "calculadora-meta-poupanca",
+    "short": "Quanto guardar por mês para chegar a uma meta numa data, com rendimento, inflação e aportes crescentes.",
+    "g": { "infl": "Inflação", "more": "Aportes" },
+    "l": { "goal": "Meta", "now": "Já guardado", "years": "Prazo", "ret": "Rendimento anual esperado", "real": "A meta está", "infl": "Inflação anual (IPCA)", "raise": "Aumentar o aporte por ano em", "when": "O aporte é feito", "cur": "Moeda" },
+    "o": { "nominal": "no valor que vou precisar", "today": "em dinheiro de hoje", "end": "no fim do mês", "start": "no início do mês" },
+    "k": { "kMonthly": "Guardar por mês", "subRising": "sobe até {v} no último ano", "subWeekly": "cerca de {v} por semana", "kGoal": "Meta no prazo", "subInfl": "{v} em dinheiro de hoje", "subNominal": "como informado", "kInterest": "Ganho com rendimento", "subShare": "{v} do saldo final", "kPlain": "Por mês sem rendimento", "subPlain": "o necessário numa conta a 0 %", "subReached": "meta atingida em {v} sem novos aportes", "invalid": "Confira os valores destacados.", "nDone": "Suas economias atuais chegam sozinhas à meta com esse rendimento." },
+    "c": { "cGrowth": "Saldo e valor aportado", "lYear": "Ano", "lDeposits": "Aportado", "lBalance": "Saldo", "cMix": "De onde vem o valor final", "lStart": "Saldo inicial", "lInterest": "Rendimento", "tYear": "Plano por ano", "lDeposit": "Aporte mensal", "lPaidIn": "Aportado até agora" }
+  },
+  "tr": {
+    "slug": "birikim-hedefi-hesaplama",
+    "short": "Belirli bir tarihe kadar hedef tutara ulaşmak için ayda ne kadar biriktirmeniz gerektiğini faiz, enflasyon ve artan katkıyla hesaplar.",
+    "g": { "infl": "Enflasyon", "more": "Katkı seçenekleri" },
+    "l": { "goal": "Birikim hedefi", "now": "Şu anki birikim", "years": "Hedefe kalan süre", "ret": "Beklenen yıllık getiri", "real": "Hedef tutar", "infl": "Yıllık enflasyon", "raise": "Katkıyı her yıl artır", "when": "Ödeme zamanı", "cur": "Para birimi" },
+    "o": { "nominal": "o gün ihtiyacım olan tutar", "today": "bugünkü parayla", "end": "ay sonunda", "start": "ay başında" },
+    "k": { "kMonthly": "Aylık biriktirin", "subRising": "son yıl {v} olur", "subWeekly": "haftada yaklaşık {v}", "kGoal": "Vade sonundaki hedef", "subInfl": "bugünkü parayla {v}", "subNominal": "girdiğiniz gibi", "kInterest": "Getiriden gelen", "subShare": "son bakiyenin {v} kadarı", "kPlain": "Getirisiz aylık tutar", "subPlain": "faizsiz hesapta gereken taksit", "subReached": "yeni ödeme olmadan {v} içinde hedefe ulaşılır", "invalid": "Lütfen işaretli değerleri kontrol edin.", "nDone": "Mevcut birikiminiz bu getiriyle tek başına hedefe ulaşıyor." },
+    "c": { "cGrowth": "Bakiye ve yatırılan para", "lYear": "Yıl", "lDeposits": "Yatırılan", "lBalance": "Bakiye", "cMix": "Son tutarın kaynağı", "lStart": "Başlangıç birikimi", "lInterest": "Getiri", "tYear": "Yıllara göre birikim planı", "lDeposit": "Aylık katkı", "lPaidIn": "Şimdiye kadar yatırılan" }
+  }
+}
