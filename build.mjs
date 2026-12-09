@@ -219,25 +219,9 @@ function write(p, html) {
 const altFor = (key) => Object.fromEntries(site.langs.map((l) => [l, url(l, key)]));
 const orgLd = { '@context': 'https://schema.org', '@type': 'Organization', name: 'CalcuDay', url: site.origin, logo: abs('/icons/icon-512.png'), email: site.email };
 
-// ---------- home ----------
-for (const lang of site.langs) {
-  const t = L[lang], h = t.home, alternates = altFor('home');
-  const feat = LIVE.map((id) => `<a class="card feat" href="${url(lang, id)}"><span class="ic">${I[catOf(id).icon]}</span><span><strong>${esc(t.tools[id])}</strong><p>${esc(t.t[id].short)}</p></span></a>`).join('');
-  const cats = site.categories.map((c) => `<section class="cat" id="cat-${c.id}"><h2><a href="${url(lang, `cat-${c.id}`)}">${I[c.icon]}${esc(t.cats[c.id])}</a></h2><div class="grid-t">${c.tools.map((id) => LIVE.includes(id)
-    ? `<a class="card tcard" href="${url(lang, id)}">${esc(t.tools[id])}${I.arrow}</a>`
-    : `<div class="card tcard soon">${esc(t.tools[id])}<em>${esc(t.ui.soon)}</em></div>`).join('')}</div></section>`).join('');
-  const main = `<section class="hero"><div class="badges">${h.badges.map((b) => `<span class="badge">${esc(b)}</span>`).join('')}</div>
-<h1>${esc(h.h1)}</h1><p class="lead">${esc(h.lead)}</p></section>
-<div class="why">${h.why.map((w) => `<div class="card"><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></div>`).join('')}</div>
-
-`;
-  const jsonld = [orgLd, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'CalcuDay', url: abs(base(lang)), inLanguage: lang, description: h.description }];
-  write(base(lang), page(lang, { title: h.title, description: h.description, path: base(lang), alternates, jsonld }, main));
-  pages.push({ alternates, pri: '1.0' });
-}
-
 // ---------- tools ----------
 const report = [];
+const HOME_TOOL = 'mortgage', HOMEC = {}, HOMES = {};
 for (const id of LIVE) {
   const T = TOOLS[id];
   const alternates = altFor(id);
@@ -324,10 +308,38 @@ ${toolbar}
 <script src="/assets/tools/${id}.js?v=${V}" defer></script>
 <script src="/assets/ux.js?v=${V}" defer></script>`;
     write(p, page(lang, { title: doc.meta.title, description: doc.meta.description, path: p, alternates, jsonld, cat: cat.id, tool: id }, html, scripts));
+    if (id === HOME_TOOL) {
+      const others = POP.filter((x) => x !== id).slice(0, 3).map((x) => `<a class="hp" href="${url(lang, x)}">${esc(POPN[lang][POP.indexOf(x)])}</a>`).join('');
+      HOMEC[lang] = `<section class="home-tool"><div class="ht-bar"><span class="hp on">${esc(POPN[lang][POP.indexOf(id)])}</span>${others}<a class="ht-full" href="${p}">${esc(t.tools[id])} ${I.arrow}</a></div>
+<div class="tool console">${formHtml}${[pre.kpis, pre.charts, pre.table, pre.note].filter(Boolean).reduce((h, x) => h.split(x).join(''), outHtml).replace('<h1 id="h1">', '<h2 class="h1" id="h1">').replace(/<\/h1>/, '</h2>')}</div>${cmpHtml}</section>`;
+      HOMES[lang] = scripts;
+    }
     pages.push({ alternates, pri: '0.9' });
     report.push({ lang, id, words: words(content) });
   }
 }
+
+// ---------- home ----------
+function buildHome() {
+for (const lang of site.langs) {
+  const t = L[lang], h = t.home, alternates = altFor('home');
+  const feat = LIVE.map((id) => `<a class="card feat" href="${url(lang, id)}"><span class="ic">${I[catOf(id).icon]}</span><span><strong>${esc(t.tools[id])}</strong><p>${esc(t.t[id].short)}</p></span></a>`).join('');
+  const cats = site.categories.map((c) => `<section class="cat" id="cat-${c.id}"><h2><a href="${url(lang, `cat-${c.id}`)}">${I[c.icon]}${esc(t.cats[c.id])}</a></h2><div class="grid-t">${c.tools.map((id) => LIVE.includes(id)
+    ? `<a class="card tcard" href="${url(lang, id)}">${esc(t.tools[id])}${I.arrow}</a>`
+    : `<div class="card tcard soon">${esc(t.tools[id])}<em>${esc(t.ui.soon)}</em></div>`).join('')}</div></section>`).join('');
+  const main = `<section class="hero"><div class="badges">${h.badges.map((b) => `<span class="badge">${esc(b)}</span>`).join('')}</div>
+<h1>${esc(h.h1)}</h1><p class="lead">${esc(h.lead)}</p></section>
+${HOMEC[lang] || ''}
+<div class="why">${h.why.map((w) => `<div class="card"><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></div>`).join('')}</div>
+
+`;
+  const jsonld = [orgLd, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'CalcuDay', url: abs(base(lang)), inLanguage: lang, description: h.description }];
+  write(base(lang), page(lang, { title: h.title, description: h.description, path: base(lang), alternates, jsonld }, main, HOMES[lang] || ''));
+  pages.push({ alternates, pri: '1.0' });
+}
+}
+
+buildHome();
 
 // ---------- category hubs ----------
 for (const c of site.categories) {

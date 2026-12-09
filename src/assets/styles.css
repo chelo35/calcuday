@@ -403,3 +403,13 @@ main{padding:20px 0 40px}
 .p-in{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
 .p-in .keys{position:sticky;bottom:-1px;background:var(--card,#fff);padding-top:8px;box-shadow:0 -8px 12px -8px rgba(0,0,0,.12);z-index:2}
 }
+/* home: featured calculator */
+.home-tool{margin:8px 0 36px}
+.ht-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}
+.hp{padding:7px 14px;border-radius:999px;background:var(--chip);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--line)}
+.hp.on{background:var(--accent);color:var(--onac);border-color:var(--accent)}
+.hp:hover{border-color:var(--accent)}
+.ht-full{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px;color:var(--accent);text-decoration:none}
+.ht-full svg{width:16px;height:16px}
+.p-scr h2.h1{font-size:20px;font-weight:900;line-height:1.25;letter-spacing:-.01em;margin:0;text-transform:none;color:var(--ink)}
+@media (max-width:760px){.ht-full{margin-left:0;width:100%}}
