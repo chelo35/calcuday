@@ -147,6 +147,10 @@ const POPN = {
   tr: ['Bileşik Faiz', 'Konut Kredisi', 'Maaş', 'LLM Token', 'GPU VRAM', 'Beton'],
 };
 const POP = ['compound-interest', 'mortgage', 'salary-net', 'llm-token-cost', 'gpu-vram', 'concrete'];
+function megaCols(lang, active) {
+  const t = L[lang];
+  return site.categories.map((c) => `<div class="dcat"><h3><a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a></h3>${c.tools.filter((id) => LIVE.includes(id)).map((id) => `<a href="${url(lang, id)}"${id === active ? ' aria-current="page"' : ''}>${esc(t.tools[id])}</a>`).join('')}</div>`).join('');
+}
 function directory(lang, active) {
   const t = L[lang], x = X[lang];
   return `<section class="dir" aria-labelledby="dir-h"><div class="dir-h"><h2 id="dir-h">${esc(x.all)} <span>(${site.categories.length} · ${LIVE.length})</span></h2><p>${esc(x.allSub)}</p></div><div class="dir-g">${site.categories.map((c) => `<div class="dcat"><h3><a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a></h3>${c.tools.filter((id) => LIVE.includes(id)).map((id) => `<a href="${url(lang, id)}"${id === active ? ' aria-current="page"' : ''}>${esc(t.tools[id])}</a>`).join('')}</div>`).join('')}</div></section>`;
@@ -163,6 +167,7 @@ function header(lang, alternates, activeCat, activeTool) {
 <ul class="results" id="q-res" role="listbox" hidden></ul>
 </div>
 <nav class="pills" aria-label="${esc(X[lang].popular)}">${POP.map((id, n) => LIVE.includes(id) ? `<a href="${url(lang, id)}" title="${esc(t.tools[id])}"${id === activeTool ? ' aria-current="page"' : ''}>${esc(POPN[lang][n])}</a>` : '').join('')}</nav>
+<details class="mega"><summary>${esc(X[lang].all)}<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="mega-p">${megaCols(lang, activeTool)}</div></details>
 <div class="tools-r">
 <button class="icon-btn" id="theme" type="button" aria-label="${esc(u.theme)}" title="${esc(u.theme)}">${I.sun}${I.moon}</button>
 <details class="lang"><summary aria-label="${esc(u.language)}">${I.globe}${lang}</summary><ul>${langs}</ul></details>
@@ -196,7 +201,7 @@ ${header(lang, opts.alternates, opts.cat, opts.tool)}
 <div class="shell">${adRail('l', lang)}
 <div class="wrap"><main id="main">${mainHtml}</main></div>
 ${adRail('r', lang)}</div>
-<div class="wrap">${directory(lang, opts.tool)}</div>
+${opts.tool ? '' : `<div class="wrap">${directory(lang)}</div>`}
 ${footer(lang)}
 <script>window.CD=${JSON.stringify(boot).replace(/</g, '\\u003c')}</script>
 <script src="/assets/core.js?v=${V}" defer></script>
