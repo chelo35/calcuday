@@ -109,7 +109,6 @@
     cbtn.querySelector('span').textContent = show ? ui.hideChart : ui.showChart; CD.store.set('cd:charts', show ? '1' : '0');
   }
   cbtn.addEventListener('click', function () { setCharts(charts.hidden); });
-  if (CD.store.get('cd:charts') === '0') setCharts(false);
 
   /* line chart tooltip */
   function bindTips() {
@@ -190,6 +189,63 @@
   var deb; form.addEventListener('input', function () { clearTimeout(deb); deb = setTimeout(run, 120); });
   form.addEventListener('change', run);
   form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
+
+  /* console: chart tabs, steppers, keypad, copy */
+  var tabs = $('ch-tabs'), tabL = tabs ? JSON.parse(tabs.getAttribute('data-l')) : {}, tabI = 0;
+  function drawTabs() {
+    if (!tabs) return;
+    var figs = charts.querySelectorAll('figure.chart'), seen = {};
+    if (tabI >= figs.length) tabI = 0;
+    tabs.hidden = figs.length < 2;
+    var html = Array.prototype.map.call(figs, function (f, i) {
+      var ty = f.getAttribute('data-type'); seen[ty] = (seen[ty] || 0) + 1;
+      var n = Array.prototype.filter.call(figs, function (g) { return g.getAttribute('data-type') === ty; }).length;
+      return '<button type="button" role="tab" class="tab' + (i === tabI ? ' on' : '') + '" aria-selected="' + (i === tabI) + '" data-i="' + i + '" title="' + CDCore.esc(f.querySelector('figcaption').textContent) + '">' + CDCore.esc(tabL[ty] || ty) + (n > 1 ? ' ' + seen[ty] : '') + '</button>';
+    }).join('');
+    if (tabs._h !== html) { tabs.innerHTML = html; tabs._h = html; }
+    Array.prototype.forEach.call(figs, function (f, i) { f.hidden = i !== tabI; });
+  }
+  if (tabs) {
+    var figs0 = Array.prototype.slice.call(charts.querySelectorAll('figure.chart')), pick = function (ty) { return figs0.findIndex(function (f) { return f.getAttribute('data-type') === ty; }); };
+    tabI = Math.max(0, pick('diagram') > -1 ? pick('diagram') : pick('line'));
+    tabs.addEventListener('click', function (e) { var b = e.target.closest('.tab'); if (!b) return; tabI = +b.getAttribute('data-i'); drawTabs(); });
+    new MutationObserver(drawTabs).observe(charts, { childList: true }); drawTabs();
+  }
+  var lastF = null;
+  form.querySelectorAll('input[inputmode="decimal"]').forEach(function (inp) {
+    var ctl = inp.parentNode, mk = function (sign) {
+      var b = d.createElement('button'); b.type = 'button'; b.className = 'step'; b.textContent = sign > 0 ? '+' : '−';
+      b.setAttribute('aria-label', (sign > 0 ? '+ ' : '− ') + (form.querySelector('label[for="' + inp.id + '"]') || {}).textContent);
+      b.addEventListener('click', function () {
+        var v = parseFloat(String(inp.value).replace(/\s/g, '').replace(',', '.')) || 0, a = Math.abs(v);
+        var st = a >= 100000 ? 10000 : a >= 10000 ? 1000 : a >= 1000 ? 100 : a >= 100 ? 10 : a >= 10 ? 1 : a >= 1 ? 0.5 : 0.1;
+        var nv = Math.round((v + sign * st) * 100) / 100; if (nv < 0 && v >= 0) nv = 0;
+        inp.value = String(nv); lastF = inp; inp.dispatchEvent(new Event('input', { bubbles: true }));
+      });
+      return b;
+    };
+    ctl.classList.add('stepper'); ctl.insertBefore(mk(-1), inp); ctl.appendChild(mk(1));
+    var u = ctl.querySelector('.u'), lb = form.querySelector('label[for="' + inp.id + '"]');
+    if (u && lb) { var lu = d.createElement('span'); lu.className = 'lu'; lb.appendChild(lu); var sync = function () { lu.textContent = u.textContent ? ' (' + u.textContent + ')' : ''; }; sync(); new MutationObserver(sync).observe(u, { childList: true, characterData: true, subtree: true }); }
+    inp.addEventListener('focus', function () { lastF = inp; });
+  });
+  var keys = $('keys');
+  if (keys) keys.addEventListener('click', function (e) {
+    var b = e.target.closest('.k'); if (!b) return;
+    var k = b.getAttribute('data-k'), inp = lastF || form.querySelector('input[inputmode="decimal"]');
+    if (k === '=') { run(); return; }
+    if (!inp) return;
+    if (k === 'C') inp.value = '';
+    else if (k === '←') inp.value = String(inp.value).slice(0, -1);
+    else inp.value = (String(inp.value) === '0' && k !== '.' ? '' : inp.value) + k;
+    inp.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+  var cpb = $('b-copy');
+  if (cpb) cpb.addEventListener('click', function () {
+    var txt = d.getElementById('h1').textContent + ': ' + Array.prototype.map.call($('kpis').querySelectorAll('.kpi'), function (k) { return k.querySelector('.kl').textContent + ' ' + k.querySelector('.kv').textContent; }).join(' · ');
+    var ok = function () { CD.toast(ui.copied); };
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(ok, function () {}); 
+  });
 
   readURL(); drawRecent(); run();
 })();

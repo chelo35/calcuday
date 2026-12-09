@@ -118,6 +118,7 @@ function head(lang, { title, description, path: p, alternates, jsonld = [], og =
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${abs(p)}">${alt}
 <meta name="theme-color" content="#F8FAFC">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap">
 <meta property="og:type" content="website"><meta property="og:site_name" content="CalcuDay"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${abs(p)}"><meta property="og:image" content="${abs(og)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="${t.locale.replace('-', '_')}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
@@ -129,7 +130,28 @@ ${site.ads.enabled && site.ads.client ? `<script async src="https://pagead2.goog
 </head>`;
 }
 
-function header(lang, alternates, activeCat) {
+const X = {
+  en: { p1: 'Inputs & keypad', p2: 'Digital display', p3: 'Charts', local: 'Calculated in your browser', calc: 'Calculate', copy: 'Copy result', line: 'Line', bar: 'Bar', pie: 'Pie', draw: 'Drawing', all: 'All calculators', allSub: 'Open any tool directly', popular: 'Popular', more: 'More' },
+  de: { p1: 'Eingaben & Tastenfeld', p2: 'Digitale Anzeige', p3: 'Diagramme', local: 'Im Browser berechnet', calc: 'Berechnen', copy: 'Ergebnis kopieren', line: 'Linie', bar: 'Balken', pie: 'Kreis', draw: 'Zeichnung', all: 'Alle Rechner', allSub: 'Jedes Tool direkt öffnen', popular: 'Beliebt', more: 'Mehr' },
+  fr: { p1: 'Saisies & pavé', p2: 'Écran numérique', p3: 'Graphiques', local: 'Calculé dans votre navigateur', calc: 'Calculer', copy: 'Copier le résultat', line: 'Courbe', bar: 'Barres', pie: 'Secteurs', draw: 'Schéma', all: 'Tous les calculateurs', allSub: 'Ouvrez un outil directement', popular: 'Populaires', more: 'Plus' },
+  es: { p1: 'Datos y teclado', p2: 'Pantalla digital', p3: 'Gráficos', local: 'Calculado en tu navegador', calc: 'Calcular', copy: 'Copiar resultado', line: 'Línea', bar: 'Barras', pie: 'Circular', draw: 'Dibujo', all: 'Todas las calculadoras', allSub: 'Abre cualquier herramienta', popular: 'Populares', more: 'Más' },
+  pt: { p1: 'Entradas e teclado', p2: 'Visor digital', p3: 'Gráficos', local: 'Calculado no seu navegador', calc: 'Calcular', copy: 'Copiar resultado', line: 'Linha', bar: 'Barras', pie: 'Pizza', draw: 'Desenho', all: 'Todas as calculadoras', allSub: 'Abra qualquer ferramenta', popular: 'Populares', more: 'Mais' },
+  tr: { p1: 'Girişler & tuş takımı', p2: 'Dijital ekran', p3: 'Grafik', local: 'Tarayıcıda hesaplanır', calc: 'Hesapla', copy: 'Sonucu kopyala', line: 'Çizgi', bar: 'Bar', pie: 'Daire', draw: 'Çizim', all: 'Tüm hesaplayıcılar', allSub: 'Bir araca tıklayıp doğrudan açın', popular: 'Popüler', more: 'Diğer' },
+};
+const POPN = {
+  en: ['Compound interest', 'Mortgage', 'Salary', 'LLM tokens', 'GPU VRAM', 'Concrete'],
+  de: ['Zinseszins', 'Baufinanzierung', 'Gehalt', 'LLM-Token', 'GPU-VRAM', 'Beton'],
+  fr: ['Intérêts composés', 'Prêt immobilier', 'Salaire', 'Tokens LLM', 'VRAM GPU', 'Béton'],
+  es: ['Interés compuesto', 'Hipoteca', 'Sueldo', 'Tokens LLM', 'VRAM GPU', 'Hormigón'],
+  pt: ['Juros compostos', 'Financiamento', 'Salário', 'Tokens LLM', 'VRAM GPU', 'Concreto'],
+  tr: ['Bileşik Faiz', 'Konut Kredisi', 'Maaş', 'LLM Token', 'GPU VRAM', 'Beton'],
+};
+const POP = ['compound-interest', 'mortgage', 'salary-net', 'llm-token-cost', 'gpu-vram', 'concrete'];
+function directory(lang, active) {
+  const t = L[lang], x = X[lang];
+  return `<section class="dir" aria-labelledby="dir-h"><div class="dir-h"><h2 id="dir-h">${esc(x.all)} <span>(${site.categories.length} · ${LIVE.length})</span></h2><p>${esc(x.allSub)}</p></div><div class="dir-g">${site.categories.map((c) => `<div class="dcat"><h3><a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a></h3>${c.tools.filter((id) => LIVE.includes(id)).map((id) => `<a href="${url(lang, id)}"${id === active ? ' aria-current="page"' : ''}>${esc(t.tools[id])}</a>`).join('')}</div>`).join('')}</div></section>`;
+}
+function header(lang, alternates, activeCat, activeTool) {
   const t = L[lang], u = t.ui;
   const langs = site.langs.map((l) => `<li><a href="${(alternates || {})[l] || base(l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${L[l].name}</a></li>`).join('');
   const cats = site.categories.map((c) => `<li><a href="${url(lang, `cat-${c.id}`)}"${c.id === activeCat ? ' aria-current="true"' : ''}>${I[c.icon]}${esc(t.cats[c.id])}</a></li>`).join('');
@@ -140,12 +162,12 @@ function header(lang, alternates, activeCat) {
 <div class="search-box">${I.search}<label class="sr" for="q">${esc(u.searchLabel)}</label><input id="q" type="search" placeholder="${esc(u.search)}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="q-res" aria-autocomplete="list"><button class="icon-btn" id="q-mic" type="button" hidden aria-label="${esc(u.voiceSearch)}" title="${esc(u.voiceSearch)}">${I.mic}</button></div>
 <ul class="results" id="q-res" role="listbox" hidden></ul>
 </div>
+<nav class="pills" aria-label="${esc(X[lang].popular)}">${POP.map((id, n) => LIVE.includes(id) ? `<a href="${url(lang, id)}" title="${esc(t.tools[id])}"${id === activeTool ? ' aria-current="page"' : ''}>${esc(POPN[lang][n])}</a>` : '').join('')}</nav>
 <div class="tools-r">
 <button class="icon-btn" id="theme" type="button" aria-label="${esc(u.theme)}" title="${esc(u.theme)}">${I.sun}${I.moon}</button>
 <details class="lang"><summary aria-label="${esc(u.language)}">${I.globe}${lang}</summary><ul>${langs}</ul></details>
 </div>
-</div></header>
-<nav class="cats" aria-label="${esc(u.categories)}"><ul>${cats}</ul></nav>`;
+</div></header>`;
 }
 
 const adRail = (side, lang) => `<aside class="ad-rail ad-${side}" aria-label="${esc(L[lang].ui.ad)}"${site.ads.enabled ? '' : ' hidden'}><div>${site.ads.enabled ? `<span class="ad-label">${esc(L[lang].ui.ad)}</span><ins class="adsbygoogle" style="display:block;width:160px;height:600px" data-ad-client="${site.ads.client}" data-ad-slot="${side === 'l' ? site.ads.slotLeft : site.ads.slotRight}"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script>` : ''}</div></aside>`;
@@ -154,7 +176,9 @@ function footer(lang) {
   const t = L[lang], u = t.ui;
   return `<footer class="ftr"><div class="wrap ftr-in">
 <div><a class="brand" href="${base(lang)}">${I.logo}<span>Calcu<b>Day</b></span></a><p>${esc(u.footerTag)}</p></div>
-<nav aria-label="Footer"><a href="${url(lang, 'about')}">${esc(u.about)}</a><a href="${url(lang, 'privacy')}">${esc(u.privacy)}</a><a href="mailto:${site.email}">${site.email}</a></nav>
+<nav aria-label="${esc(X[lang].popular)}"><h4>${esc(X[lang].popular)}</h4>${POP.slice(0, 4).map((id) => `<a href="${url(lang, id)}">${esc(t.tools[id])}</a>`).join('')}</nav>
+<nav aria-label="${esc(u.categories)}"><h4>${esc(u.categories)}</h4>${site.categories.map((c) => `<a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a>`).join('')}</nav>
+<nav aria-label="CalcuDay"><h4>CalcuDay</h4><a href="${url(lang, 'about')}">${esc(u.about)}</a><a href="${url(lang, 'privacy')}">${esc(u.privacy)}</a><a href="mailto:${site.email}">${site.email}</a></nav>
 </div><div class="wrap"><p class="disclaimer">© ${new Date().getFullYear()} CalcuDay · ${esc(u.disclaimer)}</p></div></footer>`;
 }
 
@@ -168,10 +192,11 @@ function page(lang, opts, mainHtml, scripts = '') {
   const boot = { lang, locale: t.locale, ui: { soon: t.ui.soon, noResults: t.ui.noResults, listening: t.ui.listening, offline: t.ui.offline, copied: t.ui.copied, invalid: t.ui.invalid, showChart: t.ui.showChart, hideChart: t.ui.hideChart, scenarioA: t.ui.scenarioA, scenarioB: t.ui.scenarioB, diff: t.ui.diff, voiceFillHint: t.ui.voiceFillHint }, dur: t.dur, idx: searchIndex(lang) };
   return `${head(lang, opts)}
 <body>
-${header(lang, opts.alternates, opts.cat)}
+${header(lang, opts.alternates, opts.cat, opts.tool)}
 <div class="shell">${adRail('l', lang)}
 <div class="wrap"><main id="main">${mainHtml}</main></div>
 ${adRail('r', lang)}</div>
+<div class="wrap">${directory(lang, opts.tool)}</div>
 ${footer(lang)}
 <script>window.CD=${JSON.stringify(boot).replace(/</g, '\\u003c')}</script>
 <script src="/assets/core.js?v=${V}" defer></script>
@@ -199,8 +224,8 @@ for (const lang of site.langs) {
   const main = `<section class="hero"><div class="badges">${h.badges.map((b) => `<span class="badge">${esc(b)}</span>`).join('')}</div>
 <h1>${esc(h.h1)}</h1><p class="lead">${esc(h.lead)}</p></section>
 <div class="why">${h.why.map((w) => `<div class="card"><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></div>`).join('')}</div>
-<h2>${esc(h.featured)}</h2>${feat}
-<h2 class="sr">${esc(t.ui.allTools)}</h2>${cats}`;
+
+`;
   const jsonld = [orgLd, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'CalcuDay', url: abs(base(lang)), inLanguage: lang, description: h.description }];
   write(base(lang), page(lang, { title: h.title, description: h.description, path: base(lang), alternates, jsonld }, main));
   pages.push({ alternates, pri: '1.0' });
@@ -240,9 +265,11 @@ for (const id of LIVE) {
     const block = (b) => Array.isArray(b) ? row(b)
       : b.card ? `<fieldset class="mini"><legend>${esc(lab(b.card))}</legend>${b.rows.map(row).join('')}</fieldset>`
       : `<details class="grp"${b.closed ? '' : ' open'}><summary>${esc((s.g && s.g[b.g]) || s.group)}</summary>${b.rows.map(block).join('')}</details>`;
-    const formHtml = `<form class="card inputs" id="cd-form" novalidate><h2>${esc(u.inputs)}</h2>
+    const x = X[lang];
+    const keys = ['7', '8', '9', 'C', '4', '5', '6', '←', '1', '2', '3', '.', '0', '00'].map((k) => `<button type="button" class="k" data-k="${k}"${k === '←' ? ` aria-label="Backspace"` : ''}>${k}</button>`).join('');
+    const formHtml = `<form class="panel p-in inputs" id="cd-form" novalidate><div class="ph"><h2>1 · ${esc(x.p1)}</h2><span class="tag">${esc(t.cats[cat.id])}</span></div>
 ${T.layout.map(block).join('\n')}
-<button class="btn" type="button" id="b-reset">${I.reset}${esc(u.reset)}</button>
+<div class="keys" id="keys" aria-label="Keypad">${keys}<button type="button" class="k go" data-k="=">${esc(x.calc)} =</button></div>
 </form>`;
     const toolbar = `<div class="bar">
 <button class="btn" type="button" id="b-compare" aria-pressed="false">${I.ab}${esc(u.compare)}</button>
@@ -254,14 +281,19 @@ ${T.layout.map(block).join('\n')}
 <button class="btn" type="button" id="b-print">${I.print}${esc(u.print)}</button>
 <details class="pop" id="recent" hidden><summary class="btn">${I.clock}${esc(u.recent)}</summary><div class="menu"><ul class="recent" id="recent-list"></ul><button type="button" id="recent-clear">${esc(u.clearRecent)}</button></div></details>
 </div>`;
-    const outHtml = `<div class="out"><h2 class="sr">${esc(u.results)}</h2>${toolbar}
+    const outHtml = `<section class="panel p-scr" aria-labelledby="h1"><div class="ph"><h2>2 · ${esc(x.p2)}</h2><span>${esc(x.local)}</span></div>
+<h1 id="h1">${esc(doc.meta.h1)}</h1>
 <div class="kpis" id="kpis" aria-live="polite">${pre.kpis}</div>
 <p class="note" id="res-note"${pre.note ? '' : ' hidden'}>${pre.note}</p>
-<section class="card cmp" id="cmp" hidden aria-live="polite"><p class="note">${esc(u.compareHint)}</p><div class="tbl-wrap" id="cmp-body"></div></section>
-<div class="charts-h"><h2>${esc(u.results)}</h2><button class="btn" type="button" id="b-charts" aria-expanded="true" aria-controls="charts">${I.chart}<span>${esc(u.hideChart)}</span></button></div>
+${toolbar}
+<div class="acts"><button class="btn pri" type="button" id="b-copy">${esc(x.copy)}</button><button class="btn" type="button" id="b-reset">${I.reset}${esc(u.reset)}</button></div>
+</section>
+<section class="panel p-ch" aria-label="${esc(x.p3)}"><div class="ph"><h2>3 · ${esc(x.p3)}</h2><button class="btn" type="button" id="b-charts" aria-expanded="true" aria-controls="charts" hidden>${I.chart}<span>${esc(u.hideChart)}</span></button></div>
+<div class="tabs" id="ch-tabs" role="tablist" data-l='${JSON.stringify({ line: x.line, hbars: x.bar, donut: x.pie, diagram: x.draw })}'></div>
 <div class="charts" id="charts">${pre.charts}</div>
 <details class="tbl" id="tbl"><summary>${esc(pre.tableTitle)}</summary><div class="scroll" id="tbl-body">${pre.table}</div></details>
-</div>`;
+</section>`;
+    const cmpHtml = `<section class="card cmp" id="cmp" hidden aria-live="polite"><p class="note">${esc(u.compareHint)}</p><div class="tbl-wrap" id="cmp-body"></div></section>`;
     const sec = doc.sections;
     const faqItems = sec.faq.body.split(/^### /m).slice(1).map((b) => { const nl = b.indexOf('\n'); return { q: b.slice(0, nl).trim(), a: b.slice(nl + 1).trim() }; });
     const content = `<div class="content prose">
@@ -274,8 +306,8 @@ ${T.layout.map(block).join('\n')}
     const related = cat.tools.filter((x) => x !== id);
     const relHtml = `<section class="cat related" style="margin-top:40px"><h2>${I[cat.icon]}${esc(t.cats[cat.id])}</h2><div class="grid-t">${related.map((x) => LIVE.includes(x) ? `<a class="card tcard" href="${url(lang, x)}">${esc(t.tools[x])}${I.arrow}</a>` : `<div class="card tcard soon">${esc(t.tools[x])}<em>${esc(u.soon)}</em></div>`).join('')}</div></section>`;
     const crumbs = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li><a href="${url(lang, `cat-${cat.id}`)}">${esc(t.cats[cat.id])}</a></li><li aria-current="page">${esc(t.tools[id])}</li></ol>`;
-    const html = `${crumbs}<h1>${esc(doc.meta.h1)}</h1><p class="lead">${esc(doc.meta.lead)}</p>
-<div class="tool">${formHtml}${outHtml}</div>${content}${relHtml}<p class="disclaimer">${esc(u.disclaimer)}</p>`;
+    const html = `${crumbs}
+<div class="tool console">${formHtml}${outHtml}</div>${cmpHtml}<p class="lead">${esc(doc.meta.lead)}</p>${content}<p class="disclaimer">${esc(u.disclaimer)}</p>`;
     const p = url(lang, id);
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'WebApplication', name: t.tools[id], url: abs(p), applicationCategory: APPCAT[cat.id], operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: doc.meta.description },
@@ -286,7 +318,7 @@ ${T.layout.map(block).join('\n')}
     const scripts = `<script>window.CD.tool=${JSON.stringify(toolBoot).replace(/</g, '\\u003c')}</script>
 <script src="/assets/tools/${id}.js?v=${V}" defer></script>
 <script src="/assets/ux.js?v=${V}" defer></script>`;
-    write(p, page(lang, { title: doc.meta.title, description: doc.meta.description, path: p, alternates, jsonld, cat: cat.id }, html, scripts));
+    write(p, page(lang, { title: doc.meta.title, description: doc.meta.description, path: p, alternates, jsonld, cat: cat.id, tool: id }, html, scripts));
     pages.push({ alternates, pri: '0.9' });
     report.push({ lang, id, words: words(content) });
   }
