@@ -1,0 +1,308 @@
+{
+ "en": {
+  "slug": "slope-calculator-degrees-percent",
+  "short": "Convert a slope between degrees, percent grade, ratio 1:x, roof pitch x/12 and rise over run.",
+  "l": {
+   "mode": "I know the slope as",
+   "val": "Slope value",
+   "rise": "Rise (only for rise / run)",
+   "run": "Horizontal distance (run)"
+  },
+  "o": {
+   "pct": "Percent grade (%)",
+   "deg": "Degrees (°)",
+   "ratio": "Ratio 1 : x",
+   "pitch": "Roof pitch x / 12",
+   "pm": "Per mille (‰)",
+   "rr": "Rise and run"
+  },
+  "k": {
+   "kDeg": "Angle",
+   "subRad": "{v} radians",
+   "kPct": "Grade",
+   "subPm": "{v}",
+   "kRatio": "Ratio 1 : x",
+   "subPitch": "roof pitch {v} / 12",
+   "kLen": "Length along the slope",
+   "subRise": "rise {v}",
+   "eDeg": "An angle must be below 90°.",
+   "eRatio": "Enter a ratio above 0, e.g. 12 for 1 : 12.",
+   "eRun": "Enter a horizontal distance above 0.",
+   "invalid": "Please check the highlighted values.",
+   "nSteep": "Steeper than 45°: the grade is over 100 %, which is normal for roofs and stairs but not for ramps or roads."
+  },
+  "c": {
+   "cTri": "Your slope",
+   "dRun": "run {v}",
+   "dRise": "rise {v}",
+   "cRef": "Compared with common slopes (grade %)",
+   "refRamp": "Wheelchair ramp",
+   "refDrain": "Drain pipe",
+   "refRoad": "Steep road",
+   "refRoof": "Tiled roof",
+   "refStair": "Stair",
+   "lYours": "Your slope",
+   "tRef": "Conversion table",
+   "lSlope": "Slope",
+   "lDeg": "Degrees",
+   "lPct": "Percent",
+   "lRatio": "1 : x",
+   "lPitch": "x / 12"
+  }
+ },
+ "de": {
+  "slug": "gefaelle-rechner-grad-prozent",
+  "short": "Gefälle und Steigung umrechnen: Grad, Prozent, Promille, Verhältnis 1:x, Dachneigung und Höhe zu Länge.",
+  "l": {
+   "mode": "Bekannte Angabe",
+   "val": "Wert",
+   "rise": "Höhenunterschied (nur für Höhe / Länge)",
+   "run": "Waagerechte Länge"
+  },
+  "o": {
+   "pct": "Prozent (%)",
+   "deg": "Grad (°)",
+   "ratio": "Verhältnis 1 : x",
+   "pitch": "Dachneigung x / 12 (US)",
+   "pm": "Promille (‰)",
+   "rr": "Höhe und Länge"
+  },
+  "k": {
+   "kDeg": "Neigungswinkel",
+   "subRad": "{v} rad",
+   "kPct": "Gefälle in Prozent",
+   "subPm": "{v}",
+   "kRatio": "Verhältnis 1 : x",
+   "subPitch": "US-Dachneigung {v} / 12",
+   "kLen": "Schräge Länge",
+   "subRise": "Höhenunterschied {v}",
+   "eDeg": "Der Winkel muss unter 90° liegen.",
+   "eRatio": "Ein Verhältnis über 0 eingeben, z. B. 12 für 1 : 12.",
+   "eRun": "Eine waagerechte Länge über 0 eingeben.",
+   "invalid": "Bitte prüfen Sie die markierten Werte.",
+   "nSteep": "Steiler als 45°: über 100 % Steigung, normal für Dächer und Treppen, nicht für Rampen oder Straßen."
+  },
+  "c": {
+   "cTri": "Ihr Gefälle",
+   "dRun": "Länge {v}",
+   "dRise": "Höhe {v}",
+   "cRef": "Im Vergleich zu üblichen Neigungen (%)",
+   "refRamp": "Rollstuhlrampe",
+   "refDrain": "Abwasserrohr",
+   "refRoad": "Steile Straße",
+   "refRoof": "Ziegeldach",
+   "refStair": "Treppe",
+   "lYours": "Ihr Wert",
+   "tRef": "Umrechnungstabelle",
+   "lSlope": "Neigung",
+   "lDeg": "Grad",
+   "lPct": "Prozent",
+   "lRatio": "1 : x",
+   "lPitch": "x / 12"
+  }
+ },
+ "fr": {
+  "slug": "calcul-pente-degres-pourcentage",
+  "short": "Convertir une pente entre degrés, pourcentage, pour mille, rapport 1:x et hauteur sur longueur.",
+  "l": {
+   "mode": "Je connais la pente en",
+   "val": "Valeur",
+   "rise": "Dénivelé (seulement hauteur / longueur)",
+   "run": "Longueur horizontale"
+  },
+  "o": {
+   "pct": "Pourcentage (%)",
+   "deg": "Degrés (°)",
+   "ratio": "Rapport 1 : x",
+   "pitch": "Pente de toit x / 12 (US)",
+   "pm": "Pour mille (‰)",
+   "rr": "Hauteur et longueur"
+  },
+  "k": {
+   "kDeg": "Angle",
+   "subRad": "{v} radians",
+   "kPct": "Pente en pourcentage",
+   "subPm": "{v}",
+   "kRatio": "Rapport 1 : x",
+   "subPitch": "pente US {v} / 12",
+   "kLen": "Longueur rampante",
+   "subRise": "dénivelé {v}",
+   "eDeg": "L'angle doit être inférieur à 90°.",
+   "eRatio": "Saisissez un rapport supérieur à 0, par exemple 12 pour 1 : 12.",
+   "eRun": "Saisissez une longueur horizontale supérieure à 0.",
+   "invalid": "Vérifiez les valeurs en rouge.",
+   "nSteep": "Plus de 45° : la pente dépasse 100 %, courant pour un toit ou un escalier, pas pour une rampe ou une route."
+  },
+  "c": {
+   "cTri": "Votre pente",
+   "dRun": "longueur {v}",
+   "dRise": "hauteur {v}",
+   "cRef": "Comparée aux pentes courantes (%)",
+   "refRamp": "Rampe PMR",
+   "refDrain": "Évacuation",
+   "refRoad": "Route raide",
+   "refRoof": "Toit en tuiles",
+   "refStair": "Escalier",
+   "lYours": "Votre pente",
+   "tRef": "Table de conversion",
+   "lSlope": "Pente",
+   "lDeg": "Degrés",
+   "lPct": "Pourcentage",
+   "lRatio": "1 : x",
+   "lPitch": "x / 12"
+  }
+ },
+ "es": {
+  "slug": "calculadora-pendiente-grados-porcentaje",
+  "short": "Convierte una pendiente entre grados, porcentaje, por mil, relación 1:x y altura sobre longitud.",
+  "l": {
+   "mode": "Conozco la pendiente en",
+   "val": "Valor",
+   "rise": "Desnivel (solo altura / longitud)",
+   "run": "Distancia horizontal"
+  },
+  "o": {
+   "pct": "Porcentaje (%)",
+   "deg": "Grados (°)",
+   "ratio": "Relación 1 : x",
+   "pitch": "Pendiente de tejado x / 12 (EE. UU.)",
+   "pm": "Por mil (‰)",
+   "rr": "Altura y longitud"
+  },
+  "k": {
+   "kDeg": "Ángulo",
+   "subRad": "{v} radianes",
+   "kPct": "Pendiente en porcentaje",
+   "subPm": "{v}",
+   "kRatio": "Relación 1 : x",
+   "subPitch": "pendiente EE. UU. {v} / 12",
+   "kLen": "Longitud inclinada",
+   "subRise": "desnivel {v}",
+   "eDeg": "El ángulo debe ser menor de 90°.",
+   "eRatio": "Escribe una relación mayor que 0, por ejemplo 12 para 1 : 12.",
+   "eRun": "Escribe una distancia horizontal mayor que 0.",
+   "invalid": "Revisa los valores marcados.",
+   "nSteep": "Más de 45°: la pendiente supera el 100 %, normal en tejados y escaleras, no en rampas ni carreteras."
+  },
+  "c": {
+   "cTri": "Tu pendiente",
+   "dRun": "longitud {v}",
+   "dRise": "altura {v}",
+   "cRef": "Frente a pendientes habituales (%)",
+   "refRamp": "Rampa accesible",
+   "refDrain": "Tubo de desagüe",
+   "refRoad": "Carretera empinada",
+   "refRoof": "Tejado de teja",
+   "refStair": "Escalera",
+   "lYours": "Tu pendiente",
+   "tRef": "Tabla de conversión",
+   "lSlope": "Pendiente",
+   "lDeg": "Grados",
+   "lPct": "Porcentaje",
+   "lRatio": "1 : x",
+   "lPitch": "x / 12"
+  }
+ },
+ "pt": {
+  "slug": "calculadora-inclinacao-graus-porcentagem",
+  "short": "Converta uma inclinação entre graus, porcentagem, por mil, razão 1:x e altura sobre comprimento.",
+  "l": {
+   "mode": "Conheço a inclinação em",
+   "val": "Valor",
+   "rise": "Desnível (só para altura / comprimento)",
+   "run": "Distância horizontal"
+  },
+  "o": {
+   "pct": "Porcentagem (%)",
+   "deg": "Graus (°)",
+   "ratio": "Razão 1 : x",
+   "pitch": "Inclinação de telhado x / 12 (EUA)",
+   "pm": "Por mil (‰)",
+   "rr": "Altura e comprimento"
+  },
+  "k": {
+   "kDeg": "Ângulo",
+   "subRad": "{v} radianos",
+   "kPct": "Inclinação em porcentagem",
+   "subPm": "{v}",
+   "kRatio": "Razão 1 : x",
+   "subPitch": "padrão EUA {v} / 12",
+   "kLen": "Comprimento inclinado",
+   "subRise": "desnível {v}",
+   "eDeg": "O ângulo precisa ser menor que 90°.",
+   "eRatio": "Digite uma razão maior que 0, por exemplo 12 para 1 : 12.",
+   "eRun": "Digite uma distância horizontal maior que 0.",
+   "invalid": "Confira os valores destacados.",
+   "nSteep": "Acima de 45°: a inclinação passa de 100 %, normal em telhados e escadas, não em rampas ou ruas."
+  },
+  "c": {
+   "cTri": "Sua inclinação",
+   "dRun": "comprimento {v}",
+   "dRise": "altura {v}",
+   "cRef": "Comparada a inclinações comuns (%)",
+   "refRamp": "Rampa acessível",
+   "refDrain": "Tubo de esgoto",
+   "refRoad": "Rua íngreme",
+   "refRoof": "Telhado cerâmico",
+   "refStair": "Escada",
+   "lYours": "Sua inclinação",
+   "tRef": "Tabela de conversão",
+   "lSlope": "Inclinação",
+   "lDeg": "Graus",
+   "lPct": "Porcentagem",
+   "lRatio": "1 : x",
+   "lPitch": "x / 12"
+  }
+ },
+ "tr": {
+  "slug": "egim-hesaplama-derece-yuzde",
+  "short": "Eğimi derece, yüzde, binde, 1:x oranı ve yükseklik/uzunluk arasında çevirir; eğimli uzunluğu da bulur.",
+  "l": {
+   "mode": "Bildiğim eğim",
+   "val": "Eğim değeri",
+   "rise": "Yükseklik farkı (yalnızca yükseklik / uzunluk için)",
+   "run": "Yatay mesafe"
+  },
+  "o": {
+   "pct": "Yüzde (%)",
+   "deg": "Derece (°)",
+   "ratio": "Oran 1 : x",
+   "pitch": "Çatı eğimi x / 12 (ABD)",
+   "pm": "Binde (‰)",
+   "rr": "Yükseklik ve uzunluk"
+  },
+  "k": {
+   "kDeg": "Açı",
+   "subRad": "{v} radyan",
+   "kPct": "Yüzde eğim",
+   "subPm": "{v}",
+   "kRatio": "Oran 1 : x",
+   "subPitch": "ABD çatı eğimi {v} / 12",
+   "kLen": "Eğimli uzunluk",
+   "subRise": "yükseklik farkı {v}",
+   "eDeg": "Açı 90°'den küçük olmalı.",
+   "eRatio": "0'dan büyük bir oran girin, örneğin 1 : 12 için 12.",
+   "eRun": "0'dan büyük bir yatay mesafe girin.",
+   "invalid": "Lütfen işaretli değerleri kontrol edin.",
+   "nSteep": "45°'den dik: eğim %100'ü geçiyor. Çatı ve merdivende normal, rampa ya da yolda değil."
+  },
+  "c": {
+   "cTri": "Eğiminiz",
+   "dRun": "yatay {v}",
+   "dRise": "yükseklik {v}",
+   "cRef": "Yaygın eğimlerle karşılaştırma (%)",
+   "refRamp": "Engelli rampası",
+   "refDrain": "Atık su borusu",
+   "refRoad": "Dik yol",
+   "refRoof": "Kiremit çatı",
+   "refStair": "Merdiven",
+   "lYours": "Sizin eğiminiz",
+   "tRef": "Çevirme tablosu",
+   "lSlope": "Eğim",
+   "lDeg": "Derece",
+   "lPct": "Yüzde",
+   "lRatio": "1 : x",
+   "lPitch": "x / 12"
+  }
+ }
+}

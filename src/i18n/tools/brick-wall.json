@@ -1,0 +1,56 @@
+{
+  "en": {
+    "slug": "brick-calculator",
+    "short": "Bricks or blocks for a wall with openings and waste, plus mortar, cement bags, sand and cost.",
+    "g": { "brick": "Brick or block size", "mortar": "Mortar mix", "cost": "Prices" },
+    "l": { "sys": "Units", "L": "Wall length", "H": "Wall height", "open": "Doors and windows area", "bl": "Brick length", "bh": "Brick height", "bd": "Brick depth (wall thickness)", "joint": "Mortar joint", "leaves": "Wall build", "waste": "Waste allowance", "ratio": "Cement : sand", "cemBag": "Cement bag", "brickPrice": "Price per brick", "bagPrice": "Price per bag", "sandPrice": "Sand price", "cur": "Currency" },
+    "o": { "metric": "Metric (m, cm, mm)", "us": "US (ft, in)", "1": "Single wythe", "2": "Double wythe", "3": "1 : 3 (strong)", "4": "1 : 4 (general)", "5": "1 : 5", "6": "1 : 6 (light)" },
+    "k": { "kBricks": "Bricks to buy", "subPerM2": "{v} per m² of wall", "subPerFt2": "{v} per sq ft of wall", "kArea": "Net wall area", "subMortar": "{v} of wet mortar", "kCement": "Cement bags", "subSand": "plus {v} of sand", "kCost": "Material cost", "subCostM2": "{v} per m²", "subCostFt2": "{v} per sq ft", "eArea": "The openings are as large as the wall. Check length, height and openings.", "invalid": "Please check the highlighted values.", "nGlue": "With a 0 mm joint the blocks are glued (thin-bed), so no sand-cement mortar is counted." },
+    "c": { "cCost": "Where the money goes", "lBricks": "Bricks", "lCement": "Cement", "lSand": "Sand", "cRatio": "Cement bags by mix", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "tMat": "Shopping list", "lItem": "Item", "lQty": "Quantity", "lCost": "Cost", "lMortarWet": "Wet mortar", "lTotal": "Total", "uPcs": "pcs", "uBags": "bags" }
+  },
+  "de": {
+    "slug": "mauerstein-ziegel-rechner",
+    "short": "Steine für eine Wand mit Öffnungen und Verschnitt, dazu Mörtelmenge, Zementsäcke, Sand und Kosten.",
+    "g": { "brick": "Steinformat", "mortar": "Mörtelmischung", "cost": "Preise" },
+    "l": { "sys": "Einheiten", "L": "Wandlänge", "H": "Wandhöhe", "open": "Fläche von Türen und Fenstern", "bl": "Steinlänge", "bh": "Steinhöhe", "bd": "Steinbreite (Wanddicke)", "joint": "Fugendicke", "leaves": "Wandaufbau", "waste": "Verschnitt", "ratio": "Zement : Sand", "cemBag": "Zementsack", "brickPrice": "Preis pro Stein", "bagPrice": "Preis pro Sack", "sandPrice": "Sandpreis", "cur": "Währung" },
+    "o": { "metric": "Metrisch (m, cm, mm)", "us": "US (ft, in)", "1": "Einschalig", "2": "Zweischalig", "3": "1 : 3 (fest)", "4": "1 : 4 (Standard)", "5": "1 : 5", "6": "1 : 6 (mager)" },
+    "k": { "kBricks": "Steine kaufen", "subPerM2": "{v} pro m² Wand", "subPerFt2": "{v} pro sq ft Wand", "kArea": "Wandfläche netto", "subMortar": "{v} Frischmörtel", "kCement": "Zementsäcke", "subSand": "dazu {v} Sand", "kCost": "Materialkosten", "subCostM2": "{v} pro m²", "subCostFt2": "{v} pro sq ft", "eArea": "Die Öffnungen sind so groß wie die Wand. Länge, Höhe und Öffnungen prüfen.", "invalid": "Bitte prüfen Sie die markierten Werte.", "nGlue": "Bei 0 mm Fuge wird verklebt (Dünnbettmörtel), daher wird kein Zement-Sand-Mörtel gerechnet." },
+    "c": { "cCost": "Wohin das Geld geht", "lBricks": "Steine", "lCement": "Zement", "lSand": "Sand", "cRatio": "Zementsäcke je Mischung", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "tMat": "Einkaufsliste", "lItem": "Material", "lQty": "Menge", "lCost": "Kosten", "lMortarWet": "Frischmörtel", "lTotal": "Gesamt", "uPcs": "Stk.", "uBags": "Säcke" }
+  },
+  "fr": {
+    "slug": "calcul-briques-parpaings",
+    "short": "Nombre de briques ou de parpaings pour un mur avec ouvertures et pertes, plus mortier, sacs de ciment, sable et coût.",
+    "g": { "brick": "Format du bloc", "mortar": "Dosage du mortier", "cost": "Prix" },
+    "l": { "sys": "Unités", "L": "Longueur du mur", "H": "Hauteur du mur", "open": "Surface des portes et fenêtres", "bl": "Longueur du bloc", "bh": "Hauteur du bloc", "bd": "Épaisseur du bloc", "joint": "Épaisseur du joint", "leaves": "Type de mur", "waste": "Pertes", "ratio": "Ciment : sable", "cemBag": "Sac de ciment", "brickPrice": "Prix par bloc", "bagPrice": "Prix du sac", "sandPrice": "Prix du sable", "cur": "Devise" },
+    "o": { "metric": "Métrique (m, cm, mm)", "us": "US (ft, in)", "1": "Simple paroi", "2": "Double paroi", "3": "1 : 3 (fort)", "4": "1 : 4 (courant)", "5": "1 : 5", "6": "1 : 6 (maigre)" },
+    "k": { "kBricks": "Blocs à acheter", "subPerM2": "{v} par m² de mur", "subPerFt2": "{v} par sq ft", "kArea": "Surface nette du mur", "subMortar": "{v} de mortier frais", "kCement": "Sacs de ciment", "subSand": "plus {v} de sable", "kCost": "Coût des matériaux", "subCostM2": "{v} par m²", "subCostFt2": "{v} par sq ft", "eArea": "Les ouvertures sont aussi grandes que le mur. Vérifiez les dimensions.", "invalid": "Vérifiez les valeurs en rouge.", "nGlue": "Avec un joint de 0 mm les blocs sont collés (joint mince) : aucun mortier ciment-sable n'est compté." },
+    "c": { "cCost": "Répartition du budget", "lBricks": "Blocs", "lCement": "Ciment", "lSand": "Sable", "cRatio": "Sacs de ciment selon le dosage", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "tMat": "Liste d'achats", "lItem": "Matériau", "lQty": "Quantité", "lCost": "Coût", "lMortarWet": "Mortier frais", "lTotal": "Total", "uPcs": "pièces", "uBags": "sacs" }
+  },
+  "es": {
+    "slug": "calculadora-ladrillos-bloques",
+    "short": "Ladrillos o bloques para un muro con huecos y desperdicio, más mortero, sacos de cemento, arena y coste.",
+    "g": { "brick": "Tamaño de la pieza", "mortar": "Dosificación del mortero", "cost": "Precios" },
+    "l": { "sys": "Unidades", "L": "Largo del muro", "H": "Alto del muro", "open": "Superficie de puertas y ventanas", "bl": "Largo de la pieza", "bh": "Alto de la pieza", "bd": "Grosor de la pieza", "joint": "Espesor de la junta", "leaves": "Tipo de muro", "waste": "Desperdicio", "ratio": "Cemento : arena", "cemBag": "Saco de cemento", "brickPrice": "Precio por pieza", "bagPrice": "Precio del saco", "sandPrice": "Precio de la arena", "cur": "Moneda" },
+    "o": { "metric": "Métrico (m, cm, mm)", "us": "EE. UU. (ft, in)", "1": "Una hoja", "2": "Dos hojas", "3": "1 : 3 (fuerte)", "4": "1 : 4 (general)", "5": "1 : 5", "6": "1 : 6 (pobre)" },
+    "k": { "kBricks": "Piezas a comprar", "subPerM2": "{v} por m² de muro", "subPerFt2": "{v} por sq ft", "kArea": "Superficie neta", "subMortar": "{v} de mortero fresco", "kCement": "Sacos de cemento", "subSand": "más {v} de arena", "kCost": "Coste de materiales", "subCostM2": "{v} por m²", "subCostFt2": "{v} por sq ft", "eArea": "Los huecos son tan grandes como el muro. Revisa las medidas.", "invalid": "Revisa los valores marcados.", "nGlue": "Con junta de 0 mm las piezas van pegadas con adhesivo, así que no se calcula mortero de cemento y arena." },
+    "c": { "cCost": "En qué se va el dinero", "lBricks": "Piezas", "lCement": "Cemento", "lSand": "Arena", "cRatio": "Sacos de cemento según dosificación", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "tMat": "Lista de compra", "lItem": "Material", "lQty": "Cantidad", "lCost": "Coste", "lMortarWet": "Mortero fresco", "lTotal": "Total", "uPcs": "uds.", "uBags": "sacos" }
+  },
+  "pt": {
+    "slug": "calculadora-tijolos-blocos",
+    "short": "Tijolos ou blocos para uma parede com vãos e perdas, mais argamassa, sacos de cimento, areia e custo.",
+    "g": { "brick": "Tamanho do tijolo ou bloco", "mortar": "Traço da argamassa", "cost": "Preços" },
+    "l": { "sys": "Unidades", "L": "Comprimento da parede", "H": "Altura da parede", "open": "Área de portas e janelas", "bl": "Comprimento da peça", "bh": "Altura da peça", "bd": "Largura da peça", "joint": "Espessura da junta", "leaves": "Tipo de parede", "waste": "Perdas", "ratio": "Cimento : areia", "cemBag": "Saco de cimento", "brickPrice": "Preço por peça", "bagPrice": "Preço do saco", "sandPrice": "Preço da areia", "cur": "Moeda" },
+    "o": { "metric": "Métrico (m, cm, mm)", "us": "EUA (ft, in)", "1": "Meia vez (simples)", "2": "Uma vez (dupla)", "3": "1 : 3 (forte)", "4": "1 : 4 (comum)", "5": "1 : 5", "6": "1 : 6 (fraco)" },
+    "k": { "kBricks": "Peças a comprar", "subPerM2": "{v} por m² de parede", "subPerFt2": "{v} por sq ft", "kArea": "Área líquida", "subMortar": "{v} de argamassa", "kCement": "Sacos de cimento", "subSand": "mais {v} de areia", "kCost": "Custo do material", "subCostM2": "{v} por m²", "subCostFt2": "{v} por sq ft", "eArea": "Os vãos são do tamanho da parede. Confira as medidas.", "invalid": "Confira os valores destacados.", "nGlue": "Com junta de 0 mm os blocos são colados, então não entra argamassa de cimento e areia." },
+    "c": { "cCost": "Para onde vai o dinheiro", "lBricks": "Peças", "lCement": "Cimento", "lSand": "Areia", "cRatio": "Sacos de cimento por traço", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "tMat": "Lista de compras", "lItem": "Material", "lQty": "Quantidade", "lCost": "Custo", "lMortarWet": "Argamassa", "lTotal": "Total", "uPcs": "un.", "uBags": "sacos" }
+  },
+  "tr": {
+    "slug": "tugla-bims-hesaplama",
+    "short": "Kapı ve pencere boşluklarıyla bir duvar için tuğla ya da bims adedi, harç, çimento torbası, kum ve maliyet.",
+    "g": { "brick": "Tuğla / blok ölçüsü", "mortar": "Harç karışımı", "cost": "Fiyatlar" },
+    "l": { "sys": "Birim", "L": "Duvar uzunluğu", "H": "Duvar yüksekliği", "open": "Kapı ve pencere alanı", "bl": "Tuğla boyu", "bh": "Tuğla yüksekliği", "bd": "Tuğla eni (duvar kalınlığı)", "joint": "Derz kalınlığı", "leaves": "Duvar tipi", "waste": "Fire payı", "ratio": "Çimento : kum", "cemBag": "Çimento torbası", "brickPrice": "Adet fiyatı", "bagPrice": "Torba fiyatı", "sandPrice": "Kum fiyatı", "cur": "Para birimi" },
+    "o": { "metric": "Metrik (m, cm, mm)", "us": "ABD (ft, in)", "1": "Tek sıra", "2": "Çift sıra", "3": "1 : 3 (güçlü)", "4": "1 : 4 (genel)", "5": "1 : 5", "6": "1 : 6 (zayıf)" },
+    "k": { "kBricks": "Alınacak adet", "subPerM2": "m² başına {v} adet", "subPerFt2": "sq ft başına {v} adet", "kArea": "Net duvar alanı", "subMortar": "{v} yaş harç", "kCement": "Çimento torbası", "subSand": "artı {v} kum", "kCost": "Malzeme maliyeti", "subCostM2": "m² başına {v}", "subCostFt2": "sq ft başına {v}", "eArea": "Boşluklar duvar kadar büyük. Ölçüleri kontrol edin.", "invalid": "Lütfen işaretli değerleri kontrol edin.", "nGlue": "Derz 0 mm olunca bloklar yapıştırıcıyla örülür; çimento-kum harcı hesaba katılmaz." },
+    "c": { "cCost": "Para nereye gidiyor", "lBricks": "Tuğla / blok", "lCement": "Çimento", "lSand": "Kum", "cRatio": "Karışıma göre çimento torbası", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "tMat": "Alışveriş listesi", "lItem": "Malzeme", "lQty": "Miktar", "lCost": "Tutar", "lMortarWet": "Yaş harç", "lTotal": "Toplam", "uPcs": "adet", "uBags": "torba" }
+  }
+}

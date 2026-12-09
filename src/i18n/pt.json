@@ -21,7 +21,7 @@
     "offline": "Você está offline. As calculadoras abertas antes continuam funcionando.", "skip": "Pular para o conteúdo"
   },
   "dur": { "y1": "1 ano", "m1": "1 mês", "y": "{n} anos", "m": "{n} meses", "h": "{n} h", "min": "{n} min" },
-  "units": { "hd": "h/dia", "hw": "h/sem.", "yr": "anos", "mo": "nº", "%": "%", "min": "min", "mons": "meses", "hmo": "h/mês", "day": "por dia", "dmo": "dias", "tok": "tokens" },
+  "units": { "hrs": "h", "hd": "h/dia", "hw": "h/sem.", "yr": "anos", "mo": "nº", "%": "%", "min": "min", "mons": "meses", "hmo": "h/mês", "day": "por dia", "dmo": "dias", "tok": "tokens" },
   "cats": {
     "ai": "IA e Tecnologia", "energy": "Energia e Carro elétrico", "build": "Construção e Engenharia", "finance": "Finanças pessoais", "edu": "Matemática, Estudo e Cozinha"
   },
@@ -30,7 +30,8 @@
     "ev-vs-gas": "Carro elétrico vs gasolina em 5 anos", "solar-roi": "Retorno de energia solar no telhado", "ac-btu": "BTUs de ar-condicionado e aquecimento", "appliance-energy": "Consumo de eletrodomésticos e conta de luz",
     "concrete": "Volume de concreto e sacos", "paint-floor-tile": "Tinta, papel de parede, piso e revestimento", "cable-size": "Bitola de cabo e queda de tensão", "ohms-law": "Lei de Ohm, potência e resistência", "stairs": "Cálculo de escada: degraus, piso e ângulo", "roof-pitch": "Inclinação, área e materiais do telhado",
     "mortgage": "Simulador de financiamento imobiliário e amortização", "rent-vs-buy": "Alugar ou comprar? Em 30 anos", "compound-interest": "Juros compostos e aposentadoria", "debt-payoff": "Quitar dívidas: avalanche vs bola de neve", "salary-net": "Salário bruto para líquido e aumento", "inflation": "Inflação e poder de compra",
-    "statistics": "Desvio padrão e intervalo de confiança", "gpa": "Média de notas e nota necessária na prova final", "workdays": "Dias úteis entre duas datas", "dough-hydration": "Hidratação de massa de pão e pizza", "recipe-scaler": "Ajustar receita e porções"
+    "statistics": "Desvio padrão e intervalo de confiança", "gpa": "Média de notas e nota necessária na prova final", "workdays": "Dias úteis entre duas datas", "dough-hydration": "Hidratação de massa de pão e pizza", "recipe-scaler": "Ajustar receita e porções",
+    "overtime-pay": "Calculadora de horas extras", "loan-prepayment": "Simulador de amortização antecipada", "savings-goal": "Calculadora de meta de poupança", "yeast-converter": "Conversor de fermento fresco e seco", "time-duration": "Calculadora de horas trabalhadas", "brick-wall": "Calculadora de tijolos e blocos com argamassa", "plaster-screed": "Calculadora de reboco e contrapiso", "slope-converter": "Calculadora de inclinação: graus e porcentagem"
   },
   "slugs": { "mortgage": "simulador-financiamento-imobiliario", "about": "sobre", "privacy": "privacidade" },
   "home": {

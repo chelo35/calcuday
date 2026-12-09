@@ -21,7 +21,7 @@
     "offline": "Çevrimdışısınız. Daha önce açtığınız araçlar çalışmaya devam eder.", "skip": "İçeriğe geç"
   },
   "dur": { "y": "{n} yıl", "m": "{n} ay", "h": "{n} sa", "min": "{n} dk" },
-  "units": { "hd": "sa/gün", "hw": "saat/hafta", "yr": "yıl", "mo": ". ay", "%": "%", "min": "dk", "mons": "ay", "hmo": "saat/ay", "day": "günde", "dmo": "gün", "tok": "token" },
+  "units": { "hrs": "saat", "hd": "sa/gün", "hw": "saat/hafta", "yr": "yıl", "mo": ". ay", "%": "%", "min": "dk", "mons": "ay", "hmo": "saat/ay", "day": "günde", "dmo": "gün", "tok": "token" },
   "cats": {
     "ai": "Yapay Zekâ & Teknoloji", "energy": "Enerji & Elektrikli Araç", "build": "İnşaat & Mühendislik", "finance": "Bireysel Finans", "edu": "Matematik, Eğitim & Mutfak"
   },
@@ -30,7 +30,8 @@
     "ev-vs-gas": "Elektrikli vs Benzinli Araç 5 Yıllık Maliyet", "solar-roi": "Çatı Güneş Paneli Geri Dönüş (ROI)", "ac-btu": "Oda Klima BTU & Isıtma Kapasitesi", "appliance-energy": "Ev Aletleri Elektrik Tüketimi & Aylık Fatura",
     "concrete": "Beton Hacmi & Hazır Torba Sayısı", "paint-floor-tile": "Boya, Duvar Kağıdı, Parke & Fayans Metrajı", "cable-size": "Kablo Kesiti & Voltaj Düşümü", "ohms-law": "Ohm Kanunu, Güç & Direnç", "stairs": "Merdiven Basamak Geometrisi", "roof-pitch": "Çatı Eğimi, Alan & Malzeme",
     "mortgage": "Konut Kredisi & Erken Ödeme Hesaplama", "rent-vs-buy": "Ev Almak mı Kiralamak mı? (30 Yıl)", "compound-interest": "Bileşik Faiz & Emeklilik Birikimi", "debt-payoff": "Borç Kapatma: Çığ vs Kartopu", "salary-net": "Brütten Nete Maaş & Zam Hesabı", "inflation": "Enflasyon & Alım Gücü Hesabı",
-    "statistics": "Standart Sapma & Güven Aralığı", "gpa": "Not Ortalaması & Final Hedefi", "workdays": "İki Tarih Arası İş Günü", "dough-hydration": "Ekmek & Pizza Hamuru Hidrasyon", "recipe-scaler": "Tarif & Porsiyon Ölçekleyici"
+    "statistics": "Standart Sapma & Güven Aralığı", "gpa": "Not Ortalaması & Final Hedefi", "workdays": "İki Tarih Arası İş Günü", "dough-hydration": "Ekmek & Pizza Hamuru Hidrasyon", "recipe-scaler": "Tarif & Porsiyon Ölçekleyici",
+    "overtime-pay": "Fazla Mesai Ücreti Hesaplama", "loan-prepayment": "Kredi Erken Kapama & Ara Ödeme", "savings-goal": "Birikim Hedefi Hesaplama", "yeast-converter": "Maya Dönüştürücü: Yaş, Kuru, İnstant", "time-duration": "Saat Hesaplama & Mesai Süresi", "brick-wall": "Tuğla & Bims Hesaplama (Harç Dahil)", "plaster-screed": "Sıva & Şap Hesaplama", "slope-converter": "Eğim Hesaplama: Derece, Yüzde, Oran"
   },
   "slugs": { "mortgage": "konut-kredisi-hesaplama", "about": "hakkimizda", "privacy": "gizlilik" },
   "home": {

@@ -1,0 +1,56 @@
+{
+  "en": {
+    "slug": "plaster-screed-calculator",
+    "short": "Cement bags, sand and water for sand-cement plaster, render or floor screed, with drying time.",
+    "g": { "cost": "Prices" },
+    "l": { "job": "Job (fills typical values)", "area": "Area", "thick": "Thickness", "ratio": "Cement : sand", "waste": "Waste allowance", "cemBag": "Cement bag", "bagPrice": "Price per bag", "sandPrice": "Sand price", "cur": "Currency" },
+    "o": { "plaster": "Internal plaster", "render": "External render", "screed": "Floor screed", "mortar": "Bedding mortar layer", "3": "1 : 3 (strong)", "4": "1 : 4 (general)", "5": "1 : 5 (plaster)", "6": "1 : 6 (light)" },
+    "k": { "kBags": "Cement bags", "subKg": "{v} of cement", "kSand": "Sand", "subTonnes": "about {v}", "kWet": "Wet volume", "subWater": "about {v} of water", "kDays": "Days to dry (approx.)", "subCost": "materials {v}", "invalid": "Please check the highlighted values.", "nThin": "Sand-cement screed under 35 mm tends to crack. Go thicker or use a bonded or flowing screed.", "nLayers": "Plaster or render thicker than 25 mm should go on in two coats, letting the first one set." },
+    "c": { "cRatio": "Cement bags by mix", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "cCost": "Material cost", "lCement": "Cement", "lSand": "Sand", "tMat": "Materials", "lItem": "Item", "lQty": "Quantity", "lPerM2": "Per m²", "lCost": "Cost", "lWater": "Water", "lTotal": "Total", "uBags": "bags" }
+  },
+  "de": {
+    "slug": "putz-estrich-rechner",
+    "short": "Zementsäcke, Sand und Wasser für Zementputz, Außenputz oder Estrich, mit grober Trocknungszeit.",
+    "g": { "cost": "Preise" },
+    "l": { "job": "Arbeit (füllt typische Werte)", "area": "Fläche", "thick": "Schichtdicke", "ratio": "Zement : Sand", "waste": "Verlust", "cemBag": "Zementsack", "bagPrice": "Preis pro Sack", "sandPrice": "Sandpreis", "cur": "Währung" },
+    "o": { "plaster": "Innenputz", "render": "Außenputz", "screed": "Zementestrich", "mortar": "Mörtelbett", "3": "1 : 3 (fest)", "4": "1 : 4 (Standard)", "5": "1 : 5 (Putz)", "6": "1 : 6 (mager)" },
+    "k": { "kBags": "Zementsäcke", "subKg": "{v} Zement", "kSand": "Sand", "subTonnes": "etwa {v}", "kWet": "Frischvolumen", "subWater": "etwa {v} Wasser", "kDays": "Trocknung in Tagen (ca.)", "subCost": "Material {v}", "invalid": "Bitte prüfen Sie die markierten Werte.", "nThin": "Zementestrich unter 35 mm reißt leicht. Dicker einbauen oder Verbund- bzw. Fließestrich wählen.", "nLayers": "Putz über 25 mm besser in zwei Lagen auftragen und die erste anziehen lassen." },
+    "c": { "cRatio": "Zementsäcke je Mischung", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "cCost": "Materialkosten", "lCement": "Zement", "lSand": "Sand", "tMat": "Material", "lItem": "Posten", "lQty": "Menge", "lPerM2": "Pro m²", "lCost": "Kosten", "lWater": "Wasser", "lTotal": "Gesamt", "uBags": "Säcke" }
+  },
+  "fr": {
+    "slug": "calcul-enduit-mortier-chape",
+    "short": "Sacs de ciment, sable et eau pour un enduit ciment, un crépi extérieur ou une chape, avec temps de séchage.",
+    "g": { "cost": "Prix" },
+    "l": { "job": "Ouvrage (valeurs typiques)", "area": "Surface", "thick": "Épaisseur", "ratio": "Ciment : sable", "waste": "Pertes", "cemBag": "Sac de ciment", "bagPrice": "Prix du sac", "sandPrice": "Prix du sable", "cur": "Devise" },
+    "o": { "plaster": "Enduit intérieur", "render": "Enduit extérieur", "screed": "Chape ciment", "mortar": "Lit de mortier", "3": "1 : 3 (fort)", "4": "1 : 4 (courant)", "5": "1 : 5 (enduit)", "6": "1 : 6 (maigre)" },
+    "k": { "kBags": "Sacs de ciment", "subKg": "{v} de ciment", "kSand": "Sable", "subTonnes": "environ {v}", "kWet": "Volume frais", "subWater": "environ {v} d'eau", "kDays": "Séchage en jours (approx.)", "subCost": "matériaux {v}", "invalid": "Vérifiez les valeurs en rouge.", "nThin": "Une chape ciment de moins de 35 mm fissure facilement. Épaississez ou choisissez une chape adhérente ou fluide.", "nLayers": "Au-delà de 25 mm, appliquez l'enduit en deux passes en laissant prendre la première." },
+    "c": { "cRatio": "Sacs de ciment selon le dosage", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "cCost": "Coût des matériaux", "lCement": "Ciment", "lSand": "Sable", "tMat": "Matériaux", "lItem": "Élément", "lQty": "Quantité", "lPerM2": "Par m²", "lCost": "Coût", "lWater": "Eau", "lTotal": "Total", "uBags": "sacs" }
+  },
+  "es": {
+    "slug": "calculadora-mortero-enlucido-solera",
+    "short": "Sacos de cemento, arena y agua para enfoscado, revoco exterior o solera de mortero, con tiempo de secado.",
+    "g": { "cost": "Precios" },
+    "l": { "job": "Trabajo (rellena valores típicos)", "area": "Superficie", "thick": "Espesor", "ratio": "Cemento : arena", "waste": "Desperdicio", "cemBag": "Saco de cemento", "bagPrice": "Precio del saco", "sandPrice": "Precio de la arena", "cur": "Moneda" },
+    "o": { "plaster": "Enfoscado interior", "render": "Revoco exterior", "screed": "Solera / recrecido", "mortar": "Capa de agarre", "3": "1 : 3 (fuerte)", "4": "1 : 4 (general)", "5": "1 : 5 (enfoscado)", "6": "1 : 6 (pobre)" },
+    "k": { "kBags": "Sacos de cemento", "subKg": "{v} de cemento", "kSand": "Arena", "subTonnes": "unas {v}", "kWet": "Volumen de mortero", "subWater": "unos {v} de agua", "kDays": "Días de secado (aprox.)", "subCost": "materiales {v}", "invalid": "Revisa los valores marcados.", "nThin": "Una solera de mortero de menos de 35 mm suele fisurarse. Aumenta el espesor o usa un mortero autonivelante.", "nLayers": "Por encima de 25 mm, aplica el mortero en dos capas dejando fraguar la primera." },
+    "c": { "cRatio": "Sacos de cemento según dosificación", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "cCost": "Coste de materiales", "lCement": "Cemento", "lSand": "Arena", "tMat": "Materiales", "lItem": "Material", "lQty": "Cantidad", "lPerM2": "Por m²", "lCost": "Coste", "lWater": "Agua", "lTotal": "Total", "uBags": "sacos" }
+  },
+  "pt": {
+    "slug": "calculadora-reboco-contrapiso",
+    "short": "Sacos de cimento, areia e água para reboco, emboço externo ou contrapiso, com tempo de secagem.",
+    "g": { "cost": "Preços" },
+    "l": { "job": "Serviço (preenche valores típicos)", "area": "Área", "thick": "Espessura", "ratio": "Cimento : areia", "waste": "Perdas", "cemBag": "Saco de cimento", "bagPrice": "Preço do saco", "sandPrice": "Preço da areia", "cur": "Moeda" },
+    "o": { "plaster": "Reboco interno", "render": "Reboco externo", "screed": "Contrapiso", "mortar": "Camada de assentamento", "3": "1 : 3 (forte)", "4": "1 : 4 (comum)", "5": "1 : 5 (reboco)", "6": "1 : 6 (fraco)" },
+    "k": { "kBags": "Sacos de cimento", "subKg": "{v} de cimento", "kSand": "Areia", "subTonnes": "cerca de {v}", "kWet": "Volume de argamassa", "subWater": "cerca de {v} de água", "kDays": "Dias para secar (aprox.)", "subCost": "material {v}", "invalid": "Confira os valores destacados.", "nThin": "Contrapiso de cimento e areia com menos de 35 mm tende a trincar. Aumente a espessura ou use argamassa autonivelante.", "nLayers": "Acima de 25 mm, aplique o reboco em duas demãos, esperando a primeira puxar." },
+    "c": { "cRatio": "Sacos de cimento por traço", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "cCost": "Custo do material", "lCement": "Cimento", "lSand": "Areia", "tMat": "Materiais", "lItem": "Material", "lQty": "Quantidade", "lPerM2": "Por m²", "lCost": "Custo", "lWater": "Água", "lTotal": "Total", "uBags": "sacos" }
+  },
+  "tr": {
+    "slug": "siva-sap-hesaplama",
+    "short": "Çimento-kum sıvası, dış cephe sıvası ya da şap için çimento torbası, kum ve su miktarı, kuruma süresiyle.",
+    "g": { "cost": "Fiyatlar" },
+    "l": { "job": "İş türü (tipik değerleri doldurur)", "area": "Alan", "thick": "Kalınlık", "ratio": "Çimento : kum", "waste": "Fire payı", "cemBag": "Çimento torbası", "bagPrice": "Torba fiyatı", "sandPrice": "Kum fiyatı", "cur": "Para birimi" },
+    "o": { "plaster": "İç cephe sıvası", "render": "Dış cephe sıvası", "screed": "Şap", "mortar": "Yatak harcı", "3": "1 : 3 (güçlü)", "4": "1 : 4 (genel)", "5": "1 : 5 (sıva)", "6": "1 : 6 (zayıf)" },
+    "k": { "kBags": "Çimento torbası", "subKg": "{v} çimento", "kSand": "Kum", "subTonnes": "yaklaşık {v}", "kWet": "Yaş harç hacmi", "subWater": "yaklaşık {v} su", "kDays": "Kuruma süresi (gün, yaklaşık)", "subCost": "malzeme {v}", "invalid": "Lütfen işaretli değerleri kontrol edin.", "nThin": "35 mm'den ince çimento şapı kolay çatlar. Kalınlığı artırın ya da yapıştırmalı veya kendinden yayılan şap kullanın.", "nLayers": "25 mm'den kalın sıvayı iki katta uygulayın, ilk kat çekmeden ikincisine geçmeyin." },
+    "c": { "cRatio": "Karışıma göre çimento torbası", "r3": "1 : 3", "r4": "1 : 4", "r5": "1 : 5", "r6": "1 : 6", "cCost": "Malzeme maliyeti", "lCement": "Çimento", "lSand": "Kum", "tMat": "Malzemeler", "lItem": "Kalem", "lQty": "Miktar", "lPerM2": "m² başına", "lCost": "Tutar", "lWater": "Su", "lTotal": "Toplam", "uBags": "torba" }
+  }
+}

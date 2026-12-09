@@ -1,0 +1,320 @@
+{
+ "en": {
+  "slug": "hours-calculator-timesheet",
+  "short": "Hours and minutes between two times, a weekly timesheet with breaks, decimal hours, overtime and pay.",
+  "g": {
+   "pay": "Overtime and pay"
+  },
+  "l": {
+   "times": "Shifts, one per line (e.g. Mon 9:00 - 17:30 or 10pm - 6am)",
+   "brk": "Unpaid break per shift",
+   "round": "Round clock times to",
+   "limit": "Overtime after",
+   "rate": "Hourly pay (optional)",
+   "mult": "Overtime multiplier",
+   "cur": "Currency",
+   "after": "Only for shifts longer than"
+  },
+  "o": {
+   "0": "no rounding",
+   "5": "5 minutes",
+   "6": "6 minutes (1/10 h)",
+   "10": "10 minutes",
+   "15": "15 minutes"
+  },
+  "k": {
+   "kTotal": "Total worked",
+   "subShifts": "over {v} shifts",
+   "kDecimal": "Decimal hours",
+   "subAvg": "{v} h per shift on average",
+   "kOt": "Overtime",
+   "subLimit": "above {v} h a week",
+   "kPay": "Pay for the period",
+   "subRate": "at {v} an hour",
+   "kBreaks": "Breaks deducted",
+   "subBreaks": "unpaid time not counted",
+   "eNone": "Type at least one line with two times, for example 9:00 - 17:30.",
+   "invalid": "Please check the highlighted values.",
+   "nBad": "{v} line(s) had no start and end time and were skipped."
+  },
+  "c": {
+   "cDays": "Hours per shift",
+   "cSplit": "How the time splits",
+   "lRegular": "Regular",
+   "lOvertime": "Overtime",
+   "lBreak": "Breaks",
+   "tSheet": "Timesheet",
+   "lShift": "Shift",
+   "lStart": "Start",
+   "lEnd": "End",
+   "lBreakMin": "Break (min)",
+   "lWorked": "Worked",
+   "lDec": "Decimal"
+  }
+ },
+ "de": {
+  "slug": "stundenrechner-arbeitszeit",
+  "short": "Stunden und Minuten zwischen zwei Uhrzeiten, Wochen-Stundenzettel mit Pausen, Industrieminuten, Überstunden und Lohn.",
+  "g": {
+   "pay": "Überstunden und Lohn"
+  },
+  "l": {
+   "times": "Schichten, eine pro Zeile (z. B. Mo 08:00 - 16:30 oder 22:00 - 06:00)",
+   "brk": "Unbezahlte Pause pro Schicht",
+   "round": "Uhrzeiten runden auf",
+   "limit": "Überstunden ab",
+   "rate": "Stundenlohn (optional)",
+   "mult": "Faktor Überstunden",
+   "cur": "Währung",
+   "after": "Nur bei Schichten länger als"
+  },
+  "o": {
+   "0": "nicht runden",
+   "5": "5 Minuten",
+   "6": "6 Minuten (1/10 Std.)",
+   "10": "10 Minuten",
+   "15": "15 Minuten"
+  },
+  "k": {
+   "kTotal": "Arbeitszeit gesamt",
+   "subShifts": "an {v} Tagen",
+   "kDecimal": "Industriestunden",
+   "subAvg": "im Schnitt {v} Std. pro Tag",
+   "kOt": "Überstunden",
+   "subLimit": "über {v} Std. pro Woche",
+   "kPay": "Lohn für den Zeitraum",
+   "subRate": "bei {v} pro Stunde",
+   "kBreaks": "Abgezogene Pausen",
+   "subBreaks": "unbezahlte Zeit",
+   "eNone": "Mindestens eine Zeile mit zwei Uhrzeiten eingeben, z. B. 08:00 - 16:30.",
+   "invalid": "Bitte prüfen Sie die markierten Werte.",
+   "nBad": "{v} Zeile(n) ohne Anfangs- und Endzeit wurden übersprungen."
+  },
+  "c": {
+   "cDays": "Stunden pro Schicht",
+   "cSplit": "Aufteilung der Zeit",
+   "lRegular": "Regulär",
+   "lOvertime": "Überstunden",
+   "lBreak": "Pausen",
+   "tSheet": "Stundenzettel",
+   "lShift": "Schicht",
+   "lStart": "Beginn",
+   "lEnd": "Ende",
+   "lBreakMin": "Pause (Min.)",
+   "lWorked": "Gearbeitet",
+   "lDec": "Dezimal"
+  }
+ },
+ "fr": {
+  "slug": "calcul-heures-travail",
+  "short": "Durée entre deux heures, feuille d'heures hebdomadaire avec pauses, heures en centièmes, heures sup. et salaire.",
+  "g": {
+   "pay": "Heures sup. et salaire"
+  },
+  "l": {
+   "times": "Plages, une par ligne (ex. Lun 08:30 - 17:30 ou 22:00 - 06:00)",
+   "brk": "Pause non payée par jour",
+   "round": "Arrondir les heures à",
+   "limit": "Heures sup. au-delà de",
+   "rate": "Taux horaire (facultatif)",
+   "mult": "Coefficient heures sup.",
+   "cur": "Devise",
+   "after": "Seulement au-delà de"
+  },
+  "o": {
+   "0": "pas d'arrondi",
+   "5": "5 minutes",
+   "6": "6 minutes (1/10 h)",
+   "10": "10 minutes",
+   "15": "15 minutes"
+  },
+  "k": {
+   "kTotal": "Total travaillé",
+   "subShifts": "sur {v} jours",
+   "kDecimal": "En heures centièmes",
+   "subAvg": "{v} h par jour en moyenne",
+   "kOt": "Heures supplémentaires",
+   "subLimit": "au-delà de {v} h par semaine",
+   "kPay": "Salaire de la période",
+   "subRate": "à {v} de l'heure",
+   "kBreaks": "Pauses déduites",
+   "subBreaks": "temps non payé",
+   "eNone": "Saisissez au moins une ligne avec deux heures, par exemple 08:30 - 17:30.",
+   "invalid": "Vérifiez les valeurs en rouge.",
+   "nBad": "{v} ligne(s) sans heure de début et de fin ont été ignorées."
+  },
+  "c": {
+   "cDays": "Heures par jour",
+   "cSplit": "Répartition du temps",
+   "lRegular": "Normales",
+   "lOvertime": "Heures sup.",
+   "lBreak": "Pauses",
+   "tSheet": "Feuille d'heures",
+   "lShift": "Jour",
+   "lStart": "Début",
+   "lEnd": "Fin",
+   "lBreakMin": "Pause (min)",
+   "lWorked": "Travaillé",
+   "lDec": "Centièmes"
+  }
+ },
+ "es": {
+  "slug": "calculadora-horas-trabajadas",
+  "short": "Horas y minutos entre dos horas, registro semanal de jornada con descansos, horas decimales, horas extra y pago.",
+  "g": {
+   "pay": "Horas extra y pago"
+  },
+  "l": {
+   "times": "Jornadas, una por línea (ej. Lun 08:00 - 17:00 o 22:00 - 06:00)",
+   "brk": "Descanso no pagado por jornada",
+   "round": "Redondear las horas a",
+   "limit": "Horas extra a partir de",
+   "rate": "Precio por hora (opcional)",
+   "mult": "Coeficiente horas extra",
+   "cur": "Moneda",
+   "after": "Solo en jornadas de más de"
+  },
+  "o": {
+   "0": "sin redondeo",
+   "5": "5 minutos",
+   "6": "6 minutos (1/10 h)",
+   "10": "10 minutos",
+   "15": "15 minutos"
+  },
+  "k": {
+   "kTotal": "Total trabajado",
+   "subShifts": "en {v} jornadas",
+   "kDecimal": "Horas decimales",
+   "subAvg": "{v} h por jornada de media",
+   "kOt": "Horas extra",
+   "subLimit": "por encima de {v} h semanales",
+   "kPay": "Pago del periodo",
+   "subRate": "a {v} la hora",
+   "kBreaks": "Descansos descontados",
+   "subBreaks": "tiempo no pagado",
+   "eNone": "Escribe al menos una línea con dos horas, por ejemplo 08:00 - 17:00.",
+   "invalid": "Revisa los valores marcados.",
+   "nBad": "Se omitieron {v} línea(s) sin hora de inicio y fin."
+  },
+  "c": {
+   "cDays": "Horas por jornada",
+   "cSplit": "Reparto del tiempo",
+   "lRegular": "Ordinarias",
+   "lOvertime": "Extra",
+   "lBreak": "Descansos",
+   "tSheet": "Registro de jornada",
+   "lShift": "Jornada",
+   "lStart": "Entrada",
+   "lEnd": "Salida",
+   "lBreakMin": "Descanso (min)",
+   "lWorked": "Trabajado",
+   "lDec": "Decimal"
+  }
+ },
+ "pt": {
+  "slug": "calculadora-horas-trabalhadas",
+  "short": "Horas e minutos entre dois horários, folha de ponto semanal com intervalo, horas decimais, horas extras e pagamento.",
+  "g": {
+   "pay": "Horas extras e pagamento"
+  },
+  "l": {
+   "times": "Jornadas, uma por linha (ex.: Seg 08:00 - 17:48 ou 22:00 - 06:00)",
+   "brk": "Intervalo não pago por dia",
+   "round": "Arredondar horários para",
+   "limit": "Horas extras acima de",
+   "rate": "Valor da hora (opcional)",
+   "mult": "Multiplicador hora extra",
+   "cur": "Moeda",
+   "after": "Só em jornadas acima de"
+  },
+  "o": {
+   "0": "sem arredondar",
+   "5": "5 minutos",
+   "6": "6 minutos (1/10 h)",
+   "10": "10 minutos",
+   "15": "15 minutos"
+  },
+  "k": {
+   "kTotal": "Total trabalhado",
+   "subShifts": "em {v} dias",
+   "kDecimal": "Horas decimais",
+   "subAvg": "{v} h por dia em média",
+   "kOt": "Horas extras",
+   "subLimit": "acima de {v} h semanais",
+   "kPay": "Pagamento do período",
+   "subRate": "a {v} por hora",
+   "kBreaks": "Intervalos descontados",
+   "subBreaks": "tempo não pago",
+   "eNone": "Digite pelo menos uma linha com dois horários, por exemplo 08:00 - 17:48.",
+   "invalid": "Confira os valores destacados.",
+   "nBad": "{v} linha(s) sem horário de entrada e saída foram ignoradas."
+  },
+  "c": {
+   "cDays": "Horas por dia",
+   "cSplit": "Divisão do tempo",
+   "lRegular": "Normais",
+   "lOvertime": "Extras",
+   "lBreak": "Intervalos",
+   "tSheet": "Folha de ponto",
+   "lShift": "Dia",
+   "lStart": "Entrada",
+   "lEnd": "Saída",
+   "lBreakMin": "Intervalo (min)",
+   "lWorked": "Trabalhado",
+   "lDec": "Decimal"
+  }
+ },
+ "tr": {
+  "slug": "saat-hesaplama-mesai-suresi",
+  "short": "İki saat arası süreyi, molalı haftalık mesai çizelgesini, ondalık saati, fazla mesaiyi ve ücreti hesaplar.",
+  "g": {
+   "pay": "Fazla mesai ve ücret"
+  },
+  "l": {
+   "times": "Mesailer, her satıra bir tane (örn. Pzt 08:30 - 18:00 ya da 22:00 - 06:00)",
+   "brk": "Günlük ücretsiz mola",
+   "round": "Saatleri yuvarla",
+   "limit": "Fazla mesai başlangıcı",
+   "rate": "Saatlik ücret (isteğe bağlı)",
+   "mult": "Fazla mesai katsayısı",
+   "cur": "Para birimi",
+   "after": "Yalnızca şu süreden uzun mesailerde"
+  },
+  "o": {
+   "0": "yuvarlama yok",
+   "5": "5 dakikaya",
+   "6": "6 dakikaya (1/10 saat)",
+   "10": "10 dakikaya",
+   "15": "15 dakikaya"
+  },
+  "k": {
+   "kTotal": "Toplam çalışma",
+   "subShifts": "{v} günde",
+   "kDecimal": "Ondalık saat",
+   "subAvg": "günde ortalama {v} saat",
+   "kOt": "Fazla mesai",
+   "subLimit": "haftalık {v} saatin üstü",
+   "kPay": "Dönem ücreti",
+   "subRate": "saati {v} üzerinden",
+   "kBreaks": "Düşülen molalar",
+   "subBreaks": "ücretsiz süre",
+   "eNone": "İki saat içeren en az bir satır yazın, örneğin 08:30 - 18:00.",
+   "invalid": "Lütfen işaretli değerleri kontrol edin.",
+   "nBad": "Başlangıç ve bitiş saati olmayan {v} satır atlandı."
+  },
+  "c": {
+   "cDays": "Günlük çalışma saati",
+   "cSplit": "Sürenin dağılımı",
+   "lRegular": "Normal",
+   "lOvertime": "Fazla mesai",
+   "lBreak": "Molalar",
+   "tSheet": "Mesai çizelgesi",
+   "lShift": "Gün",
+   "lStart": "Giriş",
+   "lEnd": "Çıkış",
+   "lBreakMin": "Mola (dk)",
+   "lWorked": "Çalışılan",
+   "lDec": "Ondalık"
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "en": {
+    "slug": "overtime-pay-calculator",
+    "short": "Hourly rate from your salary, then pay for time-and-a-half, double time and night hours.",
+    "g": { "more": "Night work and deductions" },
+    "l": { "preset": "Country template", "pay": "Base pay", "period": "Pay is per", "basis": "Paid hours per month", "h1": "Overtime hours", "m1": "Overtime multiplier", "h2": "Weekend / holiday hours", "m2": "Weekend / holiday multiplier", "hn": "Night hours", "night": "Night premium", "ded": "Tax & deductions (estimate)", "cur": "Currency" },
+    "o": { "us": "United States (1.5× over 40 h)", "uk": "United Kingdom (contract rates)", "de": "Germany (typical agreements)", "fr": "France (25 % / 50 %)", "es": "Spain (agreement rates)", "br": "Brazil (50 % / 100 %)", "tr": "Türkiye (50 % / 100 %)", "custom": "Custom", "month": "month", "year": "year", "hour": "hour" },
+    "k": { "kHourly": "Hourly rate", "subOtRate": "one overtime hour pays {v}", "kOt": "Overtime pay", "subOtHours": "for {v} extra hours", "kGross": "Gross this month", "subPlus": "{v} on top of base pay", "kNet": "Overtime after deductions", "subDed": "estimated at {v} deductions", "invalid": "Please check the highlighted values.", "nHigh": "That is a lot of overtime for one month. Many countries cap overtime per week or per year, so check the legal limit that applies to you." },
+    "c": { "cMix": "What makes up this month's pay", "lBase": "Base pay", "lOt1": "Overtime", "lOt2": "Weekend / holiday", "lNight": "Night premium", "lGross": "Total", "cHour": "What one hour is worth", "lNormal": "Normal hour", "tPay": "Pay breakdown", "lItem": "Item", "lHours": "Hours", "lRate": "Per hour", "lAmount": "Amount" }
+  },
+  "de": {
+    "slug": "ueberstunden-rechner",
+    "short": "Stundenlohn aus dem Gehalt und Vergütung für Überstunden, Sonn- und Feiertage und Nachtarbeit.",
+    "g": { "more": "Nachtarbeit und Abzüge" },
+    "l": { "preset": "Ländervorlage", "pay": "Grundvergütung", "period": "Betrag gilt pro", "basis": "Bezahlte Stunden pro Monat", "h1": "Überstunden", "m1": "Faktor Überstunden", "h2": "Sonn- / Feiertagsstunden", "m2": "Faktor Sonn- / Feiertag", "hn": "Nachtstunden", "night": "Nachtzuschlag", "ded": "Steuern & Abgaben (Schätzung)", "cur": "Währung" },
+    "o": { "us": "USA (1,5× über 40 Std.)", "uk": "Vereinigtes Königreich (laut Vertrag)", "de": "Deutschland (übliche Tarifwerte)", "fr": "Frankreich (25 % / 50 %)", "es": "Spanien (laut Tarifvertrag)", "br": "Brasilien (50 % / 100 %)", "tr": "Türkei (50 % / 100 %)", "custom": "Eigene Werte", "month": "Monat", "year": "Jahr", "hour": "Stunde" },
+    "k": { "kHourly": "Stundenlohn", "subOtRate": "eine Überstunde bringt {v}", "kOt": "Überstundenvergütung", "subOtHours": "für {v} Mehrstunden", "kGross": "Brutto diesen Monat", "subPlus": "{v} über der Grundvergütung", "kNet": "Überstunden netto", "subDed": "geschätzt mit {v} Abzügen", "invalid": "Bitte prüfen Sie die markierten Werte.", "nHigh": "Das sind viele Überstunden für einen Monat. Das Arbeitszeitgesetz erlaubt im Schnitt höchstens 48 Stunden pro Woche." },
+    "c": { "cMix": "Zusammensetzung des Monatslohns", "lBase": "Grundvergütung", "lOt1": "Überstunden", "lOt2": "Sonn- / Feiertag", "lNight": "Nachtzuschlag", "lGross": "Gesamt", "cHour": "Wert einer Stunde", "lNormal": "Normale Stunde", "tPay": "Lohnaufstellung", "lItem": "Posten", "lHours": "Stunden", "lRate": "Pro Stunde", "lAmount": "Betrag" }
+  },
+  "fr": {
+    "slug": "calcul-heures-supplementaires",
+    "short": "Taux horaire à partir du salaire, puis majorations des heures supplémentaires, dimanches, jours fériés et nuit.",
+    "g": { "more": "Travail de nuit et prélèvements" },
+    "l": { "preset": "Modèle par pays", "pay": "Salaire de base", "period": "Montant par", "basis": "Heures payées par mois", "h1": "Heures supplémentaires", "m1": "Coefficient heures sup.", "h2": "Heures dimanche / férié", "m2": "Coefficient dimanche / férié", "hn": "Heures de nuit", "night": "Majoration de nuit", "ded": "Cotisations et impôt (estimation)", "cur": "Devise" },
+    "o": { "us": "États-Unis (1,5× au-delà de 40 h)", "uk": "Royaume-Uni (selon contrat)", "de": "Allemagne (conventions courantes)", "fr": "France (25 % puis 50 %)", "es": "Espagne (selon convention)", "br": "Brésil (50 % / 100 %)", "tr": "Turquie (50 % / 100 %)", "custom": "Personnalisé", "month": "mois", "year": "an", "hour": "heure" },
+    "k": { "kHourly": "Taux horaire", "subOtRate": "une heure sup. rapporte {v}", "kOt": "Montant des heures sup.", "subOtHours": "pour {v} heures en plus", "kGross": "Brut du mois", "subPlus": "{v} de plus que le salaire de base", "kNet": "Heures sup. après prélèvements", "subDed": "estimé avec {v} de prélèvements", "invalid": "Vérifiez les valeurs en rouge.", "nHigh": "C'est beaucoup d'heures supplémentaires pour un mois. Le contingent annuel est en principe de 220 heures, sauf accord différent." },
+    "c": { "cMix": "Composition de la paie du mois", "lBase": "Salaire de base", "lOt1": "Heures sup.", "lOt2": "Dimanche / férié", "lNight": "Majoration de nuit", "lGross": "Total", "cHour": "Valeur d'une heure", "lNormal": "Heure normale", "tPay": "Détail de la paie", "lItem": "Élément", "lHours": "Heures", "lRate": "Par heure", "lAmount": "Montant" }
+  },
+  "es": {
+    "slug": "calculadora-horas-extra",
+    "short": "Precio de la hora a partir del sueldo y pago de horas extra, festivos y horas nocturnas.",
+    "g": { "more": "Nocturnidad y retenciones" },
+    "l": { "preset": "Plantilla por país", "pay": "Salario base", "period": "Importe por", "basis": "Horas pagadas al mes", "h1": "Horas extra", "m1": "Coeficiente horas extra", "h2": "Horas en festivo / domingo", "m2": "Coeficiente festivo", "hn": "Horas nocturnas", "night": "Plus de nocturnidad", "ded": "IRPF y cotizaciones (estimación)", "cur": "Moneda" },
+    "o": { "us": "Estados Unidos (1,5× tras 40 h)", "uk": "Reino Unido (según contrato)", "de": "Alemania (convenios habituales)", "fr": "Francia (25 % / 50 %)", "es": "España (según convenio)", "br": "Brasil (50 % / 100 %)", "tr": "Turquía (50 % / 100 %)", "custom": "Personalizado", "month": "mes", "year": "año", "hour": "hora" },
+    "k": { "kHourly": "Precio por hora", "subOtRate": "una hora extra se paga a {v}", "kOt": "Pago por horas extra", "subOtHours": "por {v} horas adicionales", "kGross": "Bruto del mes", "subPlus": "{v} más que el salario base", "kNet": "Horas extra netas", "subDed": "estimando {v} de retenciones", "invalid": "Revisa los valores marcados.", "nHigh": "Son muchas horas extra para un mes. En España el máximo legal es de 80 horas extra al año." },
+    "c": { "cMix": "De qué se compone la nómina del mes", "lBase": "Salario base", "lOt1": "Horas extra", "lOt2": "Festivo / domingo", "lNight": "Nocturnidad", "lGross": "Total", "cHour": "Cuánto vale una hora", "lNormal": "Hora normal", "tPay": "Desglose del pago", "lItem": "Concepto", "lHours": "Horas", "lRate": "Por hora", "lAmount": "Importe" }
+  },
+  "pt": {
+    "slug": "calculadora-horas-extras",
+    "short": "Valor da hora a partir do salário e pagamento de horas extras a 50 % e 100 % e adicional noturno.",
+    "g": { "more": "Adicional noturno e descontos" },
+    "l": { "preset": "Modelo por país", "pay": "Salário base", "period": "Valor por", "basis": "Divisor de horas por mês", "h1": "Horas extras (dias úteis)", "m1": "Multiplicador hora extra", "h2": "Horas em domingo / feriado", "m2": "Multiplicador domingo / feriado", "hn": "Horas noturnas", "night": "Adicional noturno", "ded": "INSS e IR (estimativa)", "cur": "Moeda" },
+    "o": { "us": "Estados Unidos (1,5× acima de 40 h)", "uk": "Reino Unido (conforme contrato)", "de": "Alemanha (acordos comuns)", "fr": "França (25 % / 50 %)", "es": "Espanha (conforme convênio)", "br": "Brasil (50 % / 100 %)", "tr": "Turquia (50 % / 100 %)", "custom": "Personalizado", "month": "mês", "year": "ano", "hour": "hora" },
+    "k": { "kHourly": "Valor da hora", "subOtRate": "uma hora extra vale {v}", "kOt": "Total de horas extras", "subOtHours": "por {v} horas a mais", "kGross": "Bruto do mês", "subPlus": "{v} acima do salário base", "kNet": "Horas extras líquidas", "subDed": "estimando {v} de descontos", "invalid": "Confira os valores destacados.", "nHigh": "São muitas horas extras para um mês. A CLT limita a 2 horas extras por dia, salvo acordo de compensação." },
+    "c": { "cMix": "Composição do salário do mês", "lBase": "Salário base", "lOt1": "Horas extras", "lOt2": "Domingo / feriado", "lNight": "Adicional noturno", "lGross": "Total", "cHour": "Quanto vale uma hora", "lNormal": "Hora normal", "tPay": "Detalhamento", "lItem": "Item", "lHours": "Horas", "lRate": "Por hora", "lAmount": "Valor" }
+  },
+  "tr": {
+    "slug": "fazla-mesai-hesaplama",
+    "short": "Maaştan saatlik ücreti bulur, fazla mesai, hafta tatili, bayram ve gece çalışması ücretini hesaplar.",
+    "g": { "more": "Gece çalışması ve kesintiler" },
+    "l": { "preset": "Ülke şablonu", "pay": "Brüt ücret", "period": "Tutar", "basis": "Aylık ücrete esas saat", "h1": "Fazla mesai saati", "m1": "Fazla mesai katsayısı", "h2": "Hafta tatili / bayram saati", "m2": "Tatil / bayram katsayısı", "hn": "Gece saatleri", "night": "Gece zammı", "ded": "Vergi ve SGK kesintisi (tahmini)", "cur": "Para birimi" },
+    "o": { "us": "ABD (40 saat üstü 1,5×)", "uk": "Birleşik Krallık (sözleşmeye göre)", "de": "Almanya (yaygın toplu sözleşme)", "fr": "Fransa (%25 / %50)", "es": "İspanya (sözleşmeye göre)", "br": "Brezilya (%50 / %100)", "tr": "Türkiye (%50 / %100)", "custom": "Özel", "month": "aylık", "year": "yıllık", "hour": "saatlik" },
+    "k": { "kHourly": "Saatlik ücret", "subOtRate": "bir saat fazla mesai {v}", "kOt": "Fazla mesai ücreti", "subOtHours": "{v} saat ek çalışma için", "kGross": "Bu ayın brüt ücreti", "subPlus": "esas ücretin {v} üstünde", "kNet": "Fazla mesai net (tahmini)", "subDed": "{v} kesinti varsayımıyla", "invalid": "Lütfen işaretli değerleri kontrol edin.", "nHigh": "Bir ay için oldukça fazla mesai. İş Kanunu'na göre yıllık fazla çalışma 270 saati geçemez." },
+    "c": { "cMix": "Bu ayki ücretin bileşenleri", "lBase": "Esas ücret", "lOt1": "Fazla mesai", "lOt2": "Hafta tatili / bayram", "lNight": "Gece zammı", "lGross": "Toplam", "cHour": "Bir saatin değeri", "lNormal": "Normal saat", "tPay": "Ücret dökümü", "lItem": "Kalem", "lHours": "Saat", "lRate": "Saat başı", "lAmount": "Tutar" }
+  }
+}
