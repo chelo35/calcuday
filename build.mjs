@@ -54,7 +54,7 @@ function md(text) {
   while (i < lines.length) {
     const ln = lines[i];
     if (!ln.trim()) { i++; continue; }
-    if (ln.startsWith('```')) { const buf = []; i++; while (i < lines.length && !lines[i].startsWith('```')) buf.push(lines[i++]); i++; out.push(`<pre class="formula">${esc(buf.join('\n'))}</pre>`); continue; }
+    if (ln.startsWith('```')) { const buf = []; i++; while (i < lines.length && !lines[i].startsWith('```')) buf.push(lines[i++]); i++; out.push(`<div class="formula">${buf.filter((l) => l.trim()).map((l) => { const k = l.indexOf('='); return k > 0 && k < l.length - 1 ? `<div class="fl"><b>${esc(l.slice(0, k).trim())}</b><span>= ${esc(l.slice(k + 1).trim())}</span></div>` : `<div class="fl"><span>${esc(l.trim())}</span></div>`; }).join('')}</div>`); continue; }
     if (ln.startsWith('### ')) { out.push(`<h3>${inline(ln.slice(4))}</h3>`); i++; continue; }
     if (ln.startsWith('## ')) { out.push(`<h2>${inline(ln.slice(3))}</h2>`); i++; continue; }
     const ol = /^\d+\.\s/, ul = /^[-*]\s/;
@@ -159,12 +159,20 @@ const N = {
   pt: { allTools: 'Todas', favs: 'Favoritos', heroA: 'Sua central de', heroB: 'calculadoras', heroLead: 'Calculadoras rápidas, inteligentes e fáceis para o dia a dia, finanças, tecnologia e muito mais.', ben: ['Resultado na hora', '100% grátis', 'Sem cadastro'], popular: 'Calculadoras populares', viewAll: 'Ver todas', browse: 'Por categoria', sci: 'Calculadora científica', sciSub: 'Matemática avançada para o dia a dia.', basic: 'Básica', scientific: 'Científica', expr: 'Digite uma expressão', collapse: 'Recolher calculadora', expand: 'Abrir calculadora', bannerT: 'Planeje melhor. Calcule mais rápido.', bannerS: 'Do orçamento à obra, tudo em um só lugar.', bannerB: 'Ver todas as ferramentas', all: 'Todas', allCalcs: 'Todas as calculadoras', featH: 'Feito para as decisões do dia a dia', faqH: 'Perguntas frequentes', faq: [['Como encontro uma calculadora?', 'Use a busca ou navegue por uma categoria. Cada calculadora tem sua própria página.'], ['Posso usar o CalcuDay no celular?', 'Sim. O layout se adapta a celular, tablet e computador, e funciona offline depois da primeira visita.'], ['Como salvo minhas ferramentas favoritas?', 'Toque na estrela de um cartão ou ao lado do título de uma calculadora. Os favoritos ficam só no seu navegador.']], settings: 'Dados do cálculo', results: 'Seus resultados', related: 'Calculadoras relacionadas', more: 'Mais', search: 'Buscar', favAdd: 'Adicionar aos favoritos', noFav: 'Ainda não há favoritos. Toque na estrela de uma calculadora para salvá-la aqui.', error: 'Erro' },
   tr: { allTools: 'Tüm araçlar', favs: 'Favoriler', heroA: 'Her hesap için', heroB: 'tek adres', heroLead: 'Günlük hayat, finans, teknoloji ve daha fazlası için hızlı, akıllı ve kolay hesaplayıcılar.', ben: ['Anında sonuç', '%100 ücretsiz', 'Üyelik yok'], popular: 'Popüler hesaplayıcılar', viewAll: 'Tümünü gör', browse: 'Kategoriye göre', sci: 'Bilimsel hesap makinesi', sciSub: 'Günlük işler için ileri matematik.', basic: 'Temel', scientific: 'Bilimsel', expr: 'İşlem yazın', collapse: 'Hesap makinesini kapat', expand: 'Hesap makinesini aç', bannerT: 'Akıllıca planla. Hızlı hesapla.', bannerS: 'Bütçeden inşaata, hepsi tek yerde.', bannerB: 'Tüm araçları keşfet', all: 'Tümü', allCalcs: 'Tüm hesaplayıcılar', featH: 'Günlük kararlar için tasarlandı', faqH: 'Sık sorulan sorular', faq: [['Bir hesaplayıcıyı nasıl bulurum?', 'Arama kutusuna yazın ya da bir kategoriye göz atın. Her hesaplayıcının kendi sayfası var.'], ['CalcuDay telefonda çalışır mı?', 'Evet. Tasarım telefona, tablete ve bilgisayara uyum sağlar; ilk ziyaretten sonra internet olmadan da açılır.'], ['Favori araçlarımı nasıl kaydederim?', 'Bir hesaplayıcı kartındaki ya da başlığın yanındaki yıldıza dokunun. Favoriler yalnızca tarayıcınızda saklanır.']], settings: 'Hesaplama ayarları', results: 'Sonuçlarınız', related: 'İlgili hesaplayıcılar', more: 'Diğer', search: 'Ara', favAdd: 'Favorilere ekle', noFav: 'Henüz favori yok. Bir hesaplayıcının yıldızına dokunarak buraya ekleyin.', error: 'Hata' },
 };
+const CSHORT = {
+  en: { finance: 'Finance', ai: 'AI & Tech', energy: 'Energy & EV', build: 'Construction', edu: 'Math & Kitchen' },
+  de: { finance: 'Finanzen', ai: 'KI & Technik', energy: 'Energie & E-Auto', build: 'Bau', edu: 'Mathe & Küche' },
+  fr: { finance: 'Finances', ai: 'IA & Tech', energy: 'Énergie & VE', build: 'Construction', edu: 'Maths & Cuisine' },
+  es: { finance: 'Finanzas', ai: 'IA y Tecnología', energy: 'Energía y VE', build: 'Construcción', edu: 'Mates y Cocina' },
+  pt: { finance: 'Finanças', ai: 'IA e Tecnologia', energy: 'Energia e VE', build: 'Construção', edu: 'Matemática e Cozinha' },
+  tr: { finance: 'Finans', ai: 'Yapay Zekâ', energy: 'Enerji & Araç', build: 'İnşaat', edu: 'Matematik & Mutfak' },
+};
 const liveOf = (c) => c.tools.filter((id) => LIVE.includes(id));
 const starBtn = (lang, id, cls = 'star') => `<button type="button" class="${cls}" data-fav="${id}" aria-pressed="false" aria-label="${esc(N[lang].favAdd)}: ${esc(L[lang].t[id] ? L[lang].tools[id] : id)}" title="${esc(N[lang].favAdd)}">${I.star}</button>`;
 const tile = (lang, id, cls = '') => `<div class="tile${cls}" data-cat="${catOf(id).id}" data-id="${id}"><a href="${url(lang, id)}">${img(ART[id] || 'coin', 'art')}<strong>${esc(L[lang].tools[id])}</strong></a>${starBtn(lang, id)}</div>`;
 function megaCols(lang, active) {
   const t = L[lang];
-  return site.categories.map((c) => `<div class="dcat"><h3><a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a></h3>${liveOf(c).map((id) => `<a href="${url(lang, id)}"${id === active ? ' aria-current="page"' : ''}>${esc(t.tools[id])}</a>`).join('')}</div>`).join('');
+  return site.categories.map((c) => `<div class="dcat"><h3><a href="${url(lang, `cat-${c.id}`)}">${img(CART[c.id], 'mi')}${esc(t.cats[c.id])}</a></h3>${liveOf(c).map((id) => `<a href="${url(lang, id)}"${id === active ? ' aria-current="page"' : ''}>${img(ART[id] || 'coin', 'mi')}<span>${esc(t.tools[id])}</span></a>`).join('')}</div>`).join('');
 }
 // "All calculators" grid with category / favorites filters (home, hubs, legal pages)
 function directory(lang, headTag = 'h2') {
@@ -182,12 +190,8 @@ function header(lang, alternates, activeCat, activeTool) {
 <a class="brand" href="${base(lang)}" aria-label="CalcuDay – ${esc(u.home)}">${I.logo}<span>CalcuDay</span></a>
 <nav class="nav-l" aria-label="${esc(u.categories)}">
 <details class="mega"><summary>${esc(n.allTools)}${I.chev}</summary><div class="mega-p">${megaCols(lang, activeTool)}</div></details>
-<a href="${base(lang)}#categories">${esc(u.categories)}</a><a href="${base(lang)}#favorites">${esc(n.favs)}</a><a href="${url(lang, 'about')}">${esc(u.about)}</a>
+${site.categories.map((c) => `<a class="nc" href="${url(lang, `cat-${c.id}`)}"${c.id === activeCat ? ' aria-current="page"' : ''} title="${esc(t.cats[c.id])}">${esc(CSHORT[lang][c.id])}</a>`).join('')}
 </nav>
-<div class="search" role="search">
-<div class="search-box">${I.search}<label class="sr" for="q">${esc(u.searchLabel)}</label><input id="q" type="search" placeholder="${esc(u.search)}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="q-res" aria-autocomplete="list"><button class="icon-btn" id="q-mic" type="button" hidden aria-label="${esc(u.voiceSearch)}" title="${esc(u.voiceSearch)}">${I.mic}</button></div>
-<ul class="results" id="q-res" role="listbox" hidden></ul>
-</div>
 <div class="tools-r">
 <details class="lang"><summary aria-label="${esc(u.language)}">${I.globe}<span>${L[lang].name}</span>${I.chev}</summary><ul>${langs}</ul></details>
 <button class="icon-btn sq" id="theme" type="button" aria-label="${esc(u.theme)}" title="${esc(u.theme)}">${I.sun}${I.moon}</button>
@@ -207,7 +211,7 @@ function footer(lang) {
 </div><div class="wrap"><p class="disclaimer">© ${new Date().getFullYear()} CalcuDay · ${esc(u.disclaimer)}</p></div></footer>
 <nav class="mbar" aria-label="${esc(n.more)}">
 <a href="${base(lang)}">${I.home}<span>${esc(u.home)}</span></a>
-<button type="button" id="m-search">${I.search}<span>${esc(n.search)}</span></button>
+<a href="${base(lang)}#ara" id="m-search">${I.search}<span>${esc(n.search)}</span></a>
 <button type="button" id="m-tools">${I.grid}<span>${esc(n.allTools)}</span></button>
 <a href="${base(lang)}#favorites">${I.heart}<span>${esc(n.favs)}</span></a>
 </nav>`;
@@ -316,6 +320,7 @@ ${toolbar}
 <section class="card faq"><h2>${esc(sec.faq.title)}</h2>${faqItems.map((f) => `<details><summary>${inline(f.q)}</summary>${md(f.a)}</details>`).join('')}</section>
 </div>`;
     const related = liveOf(cat).filter((r) => r !== id);
+    { const pool = [...LIVE.slice(LIVE.indexOf(id) + 1), ...LIVE.slice(0, LIVE.indexOf(id))].filter((r) => !related.includes(r)); const want = Math.max(6, Math.ceil(related.length / 6) * 6); if (want === related.length) { /* full rows */ } else related.push(...pool.slice(0, want - related.length)); }
     const relHtml = `<section class="sec related"><div class="sec-h"><h2>${esc(n.related)}</h2><a class="btn" href="${url(lang, `cat-${cat.id}`)}">${esc(t.cats[cat.id])} ${I.arrow}</a></div><div class="tiles sm">${related.map((r) => tile(lang, r)).join('')}</div></section>`;
     const crumbs = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li><a href="${url(lang, `cat-${cat.id}`)}">${esc(t.cats[cat.id])}</a></li><li aria-current="page">${esc(t.tools[id])}</li></ol>`;
     const h1w = esc(doc.meta.h1).split(' '), h1h = h1w.length > 1 ? `${h1w.slice(0, -1).join(' ')} <span class="accent">${h1w[h1w.length - 1]}</span>` : h1w[0];
@@ -347,7 +352,7 @@ for (const lang of site.langs) {
   const key = (k) => `<button type="button" data-k="${esc(k)}"${'÷×−+=AC'.includes(k) ? ' class="op"' : ''}>${esc(k)}</button>`;
   const main = `<section class="hero"><div class="hero-t">
 <h1>${esc(n.heroA)} <span class="accent">${esc(n.heroB)}</span></h1><p class="lead">${esc(n.heroLead)}</p>
-<div class="search hero-s" role="search"><div class="search-box">${I.search}<label class="sr" for="q2">${esc(u.searchLabel)}</label><input id="q2" type="search" placeholder="${esc(u.search)}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="q2-res" aria-autocomplete="list"><span class="go" aria-hidden="true">${I.arrow}</span></div><ul class="results" id="q2-res" role="listbox" hidden></ul></div>
+<div class="search hero-s" id="ara" role="search"><div class="search-box">${I.search}<label class="sr" for="q2">${esc(u.searchLabel)}</label><input id="q2" type="search" placeholder="${esc(u.search)}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="q2-res" aria-autocomplete="list"><button class="icon-btn" id="q-mic" type="button" hidden aria-label="${esc(u.voiceSearch)}" title="${esc(u.voiceSearch)}">${I.mic}</button><span class="go" aria-hidden="true">${I.arrow}</span></div><ul class="results" id="q2-res" role="listbox" hidden></ul></div>
 <ul class="benefits">${n.ben.map((b) => `<li>${I.check}${esc(b)}</li>`).join('')}</ul></div>
 <img class="robot" src="/img/robot.webp" width="720" height="480" alt="" fetchpriority="high" decoding="async"></section>
 <section class="sec" id="popular" aria-labelledby="pop-h"><div class="sec-h"><h2 id="pop-h">${esc(n.popular)}</h2><a class="btn" href="#all">${esc(n.viewAll)} ${I.arrow}</a></div><div class="tiles pop">${POP.map((id) => tile(lang, id)).join('')}</div></section>
