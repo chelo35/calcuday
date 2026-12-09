@@ -158,10 +158,11 @@ h3{font-size:1.05rem;margin:0 0 6px}
 .hero{position:relative;display:grid;grid-template-columns:46% 54%;align-items:center;min-height:330px;padding:6px 0 0}
 .hero::before{content:"";position:absolute;inset:-40px 0 0 30%;pointer-events:none;background:radial-gradient(ellipse at 60% 60%,#42BAFF44,transparent 60%);z-index:-1}
 :root[data-theme="dark"] .hero::before{background:radial-gradient(ellipse at 60% 60%,#155BFF55,transparent 60%)}
+.hero-t{min-width:0;max-width:100%}
 .hero h1{font-size:clamp(2.4rem,1.4rem + 3.8vw,4.3rem);letter-spacing:-.05em;line-height:1.02;font-weight:900;margin:0 0 14px}
 .hero h1 .accent{display:block}
 .hero .lead{font-size:clamp(1rem,.9rem + .4vw,1.25rem);color:var(--ink);opacity:.85;max-width:500px}
-.hero-s{margin:20px 0 12px;max-width:460px;width:100%}
+.search.hero-s{margin:20px 0 12px;max-width:460px;width:100%}
 .hero-s .search-box{height:54px;padding:0 6px 0 18px;box-shadow:var(--shadow)}
 .hero-s input{height:50px;font-size:1rem}
 .hero-s .icon-btn{margin-right:4px}
@@ -399,7 +400,7 @@ article.prose{max-width:860px}
   .tiles.cats,.dir-g{grid-template-columns:repeat(3,minmax(0,1fr))}
   .mega-p{grid-template-columns:repeat(3,minmax(0,1fr))}
   .sci{grid-template-columns:1fr 1.4fr}.sci-k{grid-column:1/-1}
-  .search{max-width:260px}
+
 }
 @media (max-width:959px){
   .tool{grid-template-columns:minmax(0,1fr)}
