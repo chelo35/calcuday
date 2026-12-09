@@ -412,9 +412,6 @@ article.prose{max-width:860px}
   .wrap{padding:0 14px}
   .hdr-in{height:58px;gap:10px}
   .nav-l{display:none}
-  .search{display:none;position:absolute;left:12px;right:12px;top:62px;max-width:none}
-  .hdr.s-open .search{display:block}
-  .hdr.s-open .search-box{box-shadow:var(--shadow)}
   .tools-r{margin-left:auto}
   .lang summary span{display:none}
   .mega{display:block}
