@@ -3,10 +3,10 @@
   'use strict';
   var d = document, box = d.getElementById('sci'); if (!box) return;
   var X = d.getElementById('sc-x'), O = d.getElementById('sc-o'), ang = d.getElementById('sc-ang'), ui = (window.CD || {}).ui || {};
-  var FN = { log: Math.log10, ln: Math.log, sqrt: Math.sqrt, abs: Math.abs, sin: Math.sin, cos: Math.cos, tan: Math.tan };
+  var FN = { log: Math.log10, ln: Math.log, sqrt: Math.sqrt, cbrt: Math.cbrt, abs: Math.abs, sin: Math.sin, cos: Math.cos, tan: Math.tan };
   function evaluate(src) {
-    var s = src.replace(/\s/g, '').replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-').replace(/π/g, 'pi').replace(/√/g, 'sqrt').replace(/,/g, '.');
-    var tk = s.match(/\d*\.\d+|\d+\.?\d*|sin|cos|tan|log|ln|sqrt|abs|pi|e|[()+*/^%-]/g) || [];
+    var s = src.replace(/\s/g, '').replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-').replace(/π/g, 'pi').replace(/√/g, 'sqrt').replace(/∛/g, 'cbrt').replace(/mod/g, '%').replace(/,/g, '.');
+    var tk = s.match(/\d*\.\d+|\d+\.?\d*|sin|cos|tan|log|ln|sqrt|cbrt|abs|pi|e|[()+*/^%-]/g) || [];
     if (tk.join('') !== s || !tk.length) throw Error();
     var i = 0, P = { '+': 1, '-': 1, '*': 2, '/': 2, '%': 2, '^': 3 };
     function atom() {
@@ -34,7 +34,7 @@
   function equal() {
     try { O.textContent = evaluate(X.value).toLocaleString(window.CD.locale, { maximumFractionDigits: 10 }); } catch (e) { O.textContent = ui.error || 'Error'; }
   }
-  var MAP = { '√': 'sqrt(', 'x²': '^2', 'xʸ': '^', 'π': 'π', 'sin': 'sin(', 'cos': 'cos(', 'tan': 'tan(', 'log': 'log(', 'ln': 'ln(', 'abs': 'abs(' };
+  var MAP = { 'x³': '^3', '∛': '∛(', 'eˣ': 'e^', '10ˣ': '10^', 'mod': ' mod ', '√': 'sqrt(', 'x²': '^2', 'xʸ': '^', 'π': 'π', 'sin': 'sin(', 'cos': 'cos(', 'tan': 'tan(', 'log': 'log(', 'ln': 'ln(', 'abs': 'abs(' };
   box.querySelector('.sci-k').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
     var k = b.getAttribute('data-k');
@@ -42,6 +42,8 @@
     else if (k === 'AC') { X.value = ''; O.textContent = '0'; }
     else if (k === '⌫') X.value = X.value.slice(0, -1);
     else if (k === '1/x') X.value = '1/(' + X.value + ')';
+    else if (k === '±') X.value = X.value ? '−(' + X.value + ')' : '−';
+    else if (k === '%' ) X.value += '/100';
     else X.value += MAP[k] || k;
   });
   X.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); equal(); } });

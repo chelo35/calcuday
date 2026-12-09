@@ -46,6 +46,26 @@ await p.goto(B + '/#favorites', { waitUntil: 'networkidle' }); await p.waitForTi
 log((await p.$$eval('#all .tile:not([hidden])', (t) => t.map((x) => x.dataset.id))).join() === 'mortgage', 'favorites filter shows only saved tools');
 await p.fill('#sc-x', '2^10+sqrt(16)'); await p.click('.sci-n [data-k="="]');
 log((await p.textContent('#sc-o')).replace(/\D/g, '') === '1028', 'scientific calculator: 2^10+sqrt(16) = 1028');
+for (const [keys, want] of [[['AC', '4', '5', '÷', '3', '='], '15'], [['AC', '2', 'x³', '+', '∛', '2', '7', ')', '='], '11'], [['AC', '5', '0', '%', '='], '0.5'], [['AC', '7', '±', '='], '-7']]) {
+  for (const k of keys) await p.click(`.sci-k [data-k="${k}"]`);
+  const got = (await p.textContent('#sc-o')).replace(/[−–]/g, '-').replace(/,/g, '');
+  log(got === want, `calculator keys ${keys.join(' ')} → ${got}`);
+}
+const kb = await p.evaluate(() => { const f = document.querySelector('.sci-f').getBoundingClientRect(), n = document.querySelector('.sci-n').getBoundingClientRect(), s = document.querySelector('.sci-s').getBoundingClientRect(); return [Math.round(f.height), Math.round(n.height), Math.round(s.bottom), Math.round(n.bottom)]; });
+log(kb[0] === kb[1] && Math.abs(kb[2] - kb[3]) <= 2, `calculator pads and screen aligned (${kb})`);
+// voice search: real speech can't run headless, so a fake SpeechRecognition returns typical spoken phrases
+const SAY = { '/': ['how much concrete do I need', 'concrete'], '/de/': ['wie viel Beton brauche ich', 'concrete'], '/fr/': ['calcul du prêt immobilier', 'mortgage'], '/es/': ['cuántas frigorías necesita mi aire acondicionado', 'ac-btu'], '/pt/': ['calculadora de juros compostos', 'compound-interest'], '/tr/': ['betonun hesaplanması', 'concrete'] };
+for (const [home, [phrase, want]] of Object.entries(SAY)) {
+  const vp = await ctx.newPage();
+  await vp.addInitScript((ph) => { window.SpeechRecognition = function () { const r = this; r.start = () => { window.__lang = r.lang; setTimeout(() => { r.onresult({ results: [[{ transcript: ph }]] }); r.onend(); }, 20); }; }; }, phrase);
+  await vp.goto(B + home, { waitUntil: 'networkidle' });
+  await vp.click('#q-mic'); await vp.waitForTimeout(200);
+  const first = await vp.$eval('#q2-res a', (a) => a.getAttribute('href')).catch(() => '');
+  const lang = await vp.evaluate(() => window.__lang + '|' + document.documentElement.lang);
+  const exp = await vp.$eval(`#all .tile[data-id="${want}"] a`, (a) => a.getAttribute('href'));
+  log(!!first && first === exp, `voice ${home} "${phrase}" (${lang}) → ${first}`);
+  await vp.close();
+}
 await p.goto(B + '/mortgage-calculator/', { waitUntil: 'networkidle' });
 await p.fill('#f-extra', '0');
 await p.goto(B + '/tr/konut-kredisi-hesaplama/?amount=3000000&extra=10000', { waitUntil: 'networkidle' });

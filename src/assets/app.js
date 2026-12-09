@@ -13,10 +13,10 @@
     d.body.appendChild(t); setTimeout(function () { t.remove(); }, 2200);
   };
   CD.listen = function (btn, onText) {
-    var rec = new CD.SR(); rec.lang = CD.locale; rec.interimResults = false; rec.maxAlternatives = 1;
+    var rec = new CD.SR(); rec.lang = CD.locale; rec.interimResults = false; rec.maxAlternatives = 5; rec.continuous = false;
     btn.classList.add('live');
-    rec.onresult = function (e) { onText(e.results[0][0].transcript); };
-    rec.onend = rec.onerror = function () { btn.classList.remove('live'); };
+    rec.onresult = function (e) { var r = e.results[0], alts = []; for (var i = 0; i < r.length; i++) alts.push(r[i].transcript); onText(alts[0], alts); };
+    rec.onend = rec.onerror = function () { btn.classList.remove('live'); if (btn._end) btn._end(); };
     try { rec.start(); } catch (e) { btn.classList.remove('live'); }
   };
 
@@ -32,12 +32,32 @@
   var idx = CD.idx || [];
   var norm = function (s) { return s.toLocaleLowerCase(CD.locale).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i'); };
   idx.forEach(function (t) { t._n = norm(t.n + ' ' + t.c + ' ' + (t.k || '')); });
+  /* spoken queries carry filler words and suffixes: score by matching words and word stems */
+  function rank(terms) {
+    var W = /[^\p{L}\p{N}]+/u;
+    idx.forEach(function (t) { if (!t._w) { t._w = t._n.split(W); t._x = norm(t.d || '').split(W); } });
+    var hit = function (ws, w, st) { return ws.some(function (x) { return x.length > 1 && (x.indexOf(w) === 0 || (x.length > 3 && w.indexOf(x) === 0) || (st && w.length > 5 && x.indexOf(w.slice(0, 5)) === 0)); }); };
+    var sc = idx.map(function () { return 0; });
+    terms.forEach(function (w) {
+      if (w.length < 3) return;
+      var m = idx.map(function (t) { return hit(t._w, w, 1) ? 3 : w.length > 4 && hit(t._x, w) ? 1 : 0; }), df = m.filter(Boolean).length;
+      if (!df) return; var idf = Math.log(1 + idx.length / df);
+      m.forEach(function (v, i) { sc[i] += v * idf; });
+    });
+    return idx.map(function (t, i) { return { t: t, s: sc[i] + (sc[i] && t.u ? 0.01 : 0) }; }).filter(function (o) { return o.s > 0.5; })
+      .sort(function (a, b) { return b.s - a.s; }).slice(0, 8).map(function (o) { return o.t; });
+  }
+  CD.voiceBest = function (alts) {
+    var best = alts[0], top = -1;
+    alts.forEach(function (a) { var r = rank(norm(a).split(/\s+/)); var sc = r.length ? 1 + 1 / r.length : 0; if (sc > top) { top = sc; best = a; } });
+    return best;
+  };
   function bindSearch(box) {
     var q = box.querySelector('input'), list = box.querySelector('.results'), sel = -1, pre = q.id + 'o';
-    function show(v) {
-      var terms = norm(v).split(/\s+/).filter(Boolean);
+    function show(v, loose) {
+      var terms = norm(v).replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
       if (!terms.length) { list.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
-      var hits = idx.filter(function (t) { return terms.every(function (w) { return t._n.indexOf(w) > -1; }); })
+      var hits = loose ? rank(terms) : idx.filter(function (t) { return terms.every(function (w) { return t._n.indexOf(w) > -1; }); })
         .sort(function (a, b) { return (b.u ? 1 : 0) - (a.u ? 1 : 0); }).slice(0, 8);
       sel = -1;
       list.innerHTML = hits.length ? hits.map(function (t, i) {
@@ -46,8 +66,8 @@
       }).join('') : '<li><span class="off">' + CDCore.esc(CD.ui.noResults) + '</span></li>';
       list.hidden = false; q.setAttribute('aria-expanded', 'true');
     }
-    q.addEventListener('input', function () { show(q.value); });
-    q.addEventListener('focus', function () { if (q.value) show(q.value); });
+    q.addEventListener('input', function () { q._loose = false; show(q.value); });
+    q.addEventListener('focus', function () { if (q.value) show(q.value, q._loose); });
     q.addEventListener('keydown', function (e) {
       var opts = list.querySelectorAll('a');
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
@@ -73,8 +93,8 @@
     if (CD.SR && mic) {
       mic.hidden = false;
       mic.addEventListener('click', function () {
-        q.placeholder = CD.ui.listening;
-        CD.listen(mic, function (txt) { q.value = txt.replace(/[.?!]$/, ''); boxes[0].show(q.value); q.focus(); });
+        var ph = q.placeholder; q.placeholder = CD.ui.listening; mic._end = function () { q.placeholder = ph; };
+        CD.listen(mic, function (txt, alts) { q.value = CD.voiceBest(alts || [txt]).replace(/[.?!。]$/, ''); q._loose = true; q.focus(); boxes[0].show(q.value, true); });
       });
     }
     var toSearch = function () { if (location.hash === '#ara') { q.scrollIntoView({ block: 'center' }); q.focus({ preventScroll: true }); } };
