@@ -83,7 +83,7 @@
   }
 
   function line(ch, S, ctx) {
-    var W = 600, H = 230, pl = 58, pr = 12, pt = 12, pb = 28;
+    var W = 480, H = 330, pl = 56, pr = 12, pt = 12, pb = 28;
     var all = []; ch.series.forEach(function (s) { all = all.concat(s.v); });
     var max = Math.max(0, Math.max.apply(null, all)), min = Math.min(0, Math.min.apply(null, all)), n = ch.x.length;
     if (max - min <= 0) max = 1;
@@ -134,7 +134,7 @@
       return '<div class="kpi' + (k.tone ? ' ' + k.tone : '') + '"><span class="kl">' + esc(S[k.k]) + '</span><b class="kv">' + esc(k.f === 'key' ? (S[k.v] || k.v) : fmt(k.v, k.f, ctx)) + '</b><span class="ks">' + esc(sub) + '</span></div>';
     }).join('');
     var charts = res.charts.map(function (c) {
-      return '<figure class="chart' + (c.wide ? ' wide' : '') + '"><figcaption>' + esc(S[c.t]) + '</figcaption>' + CH[c.type](c, S, ctx) + '</figure>';
+      return '<figure class="chart' + (c.wide ? ' wide' : '') + '" data-type="' + c.type + '"><figcaption>' + esc(S[c.t]) + '</figcaption>' + CH[c.type](c, S, ctx) + '</figure>';
     }).join('');
     var table = '';
     if (res.table) {

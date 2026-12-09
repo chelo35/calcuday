@@ -74,7 +74,7 @@
 
   /* close language menu on outside click */
   d.addEventListener('click', function (e) {
-    d.querySelectorAll('details.lang[open],details.pop[open]').forEach(function (m) { if (!m.contains(e.target)) m.open = false; });
+    d.querySelectorAll('details.lang[open],details.pop[open],details.mega[open]').forEach(function (m) { if (!m.contains(e.target)) m.open = false; });
   });
 
   /* PWA */
