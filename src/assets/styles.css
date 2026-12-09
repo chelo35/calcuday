@@ -369,3 +369,10 @@ main{padding:20px 0 40px}
 .p-ch .hbars{gap:8px}.p-ch .hl{font-size:12.5px;margin-bottom:3px}.p-ch .hl b{font-family:var(--mono);font-size:12px}.p-ch .ht{height:8px}
 .p-ch figcaption{font-size:13px;color:var(--muted);margin-bottom:10px}
 .console+.cmp+.lead,.console+.lead{margin-top:28px}
+/* full-width, symmetric content below the console */
+.content.prose{max-width:none}
+@media (min-width:960px){.content{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.content .faq{grid-column:1/-1}}
+.content section{margin:0}
+.console~.lead{max-width:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;font-size:1.02rem}
+.p-ch .chart{display:flex;flex-direction:column;justify-content:center}
+.p-ch .linec svg{max-height:420px}

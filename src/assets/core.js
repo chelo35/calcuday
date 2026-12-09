@@ -83,7 +83,7 @@
   }
 
   function line(ch, S, ctx) {
-    var W = 600, H = 230, pl = 58, pr = 12, pt = 12, pb = 28;
+    var W = 480, H = 330, pl = 56, pr = 12, pt = 12, pb = 28;
     var all = []; ch.series.forEach(function (s) { all = all.concat(s.v); });
     var max = Math.max(0, Math.max.apply(null, all)), min = Math.min(0, Math.min.apply(null, all)), n = ch.x.length;
     if (max - min <= 0) max = 1;
