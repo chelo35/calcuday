@@ -84,7 +84,14 @@ const words = (html) => html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolea
 
 // ---------- icons ----------
 const I = {
-  logo: `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#059669"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><rect x="13" y="30" width="16" height="4.5" rx="2.25" fill="#fff"/><rect x="18.75" y="24.25" width="4.5" height="16" rx="2.25" fill="#fff"/><rect x="35" y="25.5" width="16" height="4.5" rx="2.25" fill="#fff"/><rect x="35" y="34.5" width="16" height="4.5" rx="2.25" fill="#fff" opacity=".85"/></svg>`,
+  logo: `<svg viewBox="0 0 40 44" aria-hidden="true"><path d="M20 1 39 11 20 22 1 11Z" fill="#00baff"/><path d="M1 11 20 22 20 43 1 32Z" fill="#0068ef"/><path d="M20 22 39 11 39 32 20 43Z" fill="#123acb"/><path d="M20 8 30 13 20 19 10 13Z" fill="#d9faff"/><path d="M8 20 15 24 15 34 8 30Z" fill="#8ae8ff"/><path d="M25 24 32 20 32 30 25 34Z" fill="#4caaff"/></svg>`,
+  gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>',
+  grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>',
+  star: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>',
+  chev: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>',
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
   mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
   sun: '<svg class="theme-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
@@ -117,13 +124,12 @@ function head(lang, { title, description, path: p, alternates, jsonld = [], og =
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${abs(p)}">${alt}
-<meta name="theme-color" content="#F8FAFC">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap">
+<meta name="theme-color" content="#EDF4FF">
 <meta property="og:type" content="website"><meta property="og:site_name" content="CalcuDay"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${abs(p)}"><meta property="og:image" content="${abs(og)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="${t.locale.replace('-', '_')}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/icons/icon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<script>(function(){try{var t=localStorage.getItem('cd:theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);if(t==='dark')document.querySelector('meta[name=theme-color]').content='#090E17'}catch(e){}})()</script>
+<script>(function(){try{var t=localStorage.getItem('cd:theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);if(t==='dark')document.querySelector('meta[name=theme-color]').content='#070B20'}catch(e){}})()</script>
 <link rel="stylesheet" href="/assets/styles.css?v=${V}">
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 ${site.ads.enabled && site.ads.client ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.ads.client}" crossorigin="anonymous"></script>` : ''}
@@ -138,39 +144,52 @@ const X = {
   pt: { p1: 'Entradas e teclado', p2: 'Visor digital', p3: 'Gráficos', local: 'Calculado no seu navegador', calc: 'Calcular', copy: 'Copiar resultado', line: 'Linha', bar: 'Barras', pie: 'Pizza', draw: 'Desenho', all: 'Todas as calculadoras', allSub: 'Abra qualquer ferramenta', popular: 'Populares', more: 'Mais' },
   tr: { p1: 'Girişler & tuş takımı', p2: 'Dijital ekran', p3: 'Grafik', local: 'Tarayıcıda hesaplanır', calc: 'Hesapla', copy: 'Sonucu kopyala', line: 'Çizgi', bar: 'Bar', pie: 'Daire', draw: 'Çizim', all: 'Tüm hesaplayıcılar', allSub: 'Bir araca tıklayıp doğrudan açın', popular: 'Popüler', more: 'Diğer' },
 };
-const POPN = {
-  en: ['Compound interest', 'Mortgage', 'Salary', 'LLM tokens', 'GPU VRAM', 'Concrete'],
-  de: ['Zinseszins', 'Baufinanzierung', 'Gehalt', 'LLM-Token', 'GPU-VRAM', 'Beton'],
-  fr: ['Intérêts composés', 'Prêt immobilier', 'Salaire', 'Tokens LLM', 'VRAM GPU', 'Béton'],
-  es: ['Interés compuesto', 'Hipoteca', 'Sueldo', 'Tokens LLM', 'VRAM GPU', 'Hormigón'],
-  pt: ['Juros compostos', 'Financiamento', 'Salário', 'Tokens LLM', 'VRAM GPU', 'Concreto'],
-  tr: ['Bileşik Faiz', 'Konut Kredisi', 'Maaş', 'LLM Token', 'GPU VRAM', 'Beton'],
+const POP = ['mortgage', 'compound-interest', 'salary-net', 'llm-token-cost', 'ev-vs-gas', 'concrete'];
+// 3D artwork (src/static/img) per tool and category
+const ART = { mortgage: 'house', 'rent-vs-buy': 'rent', 'compound-interest': 'growth', 'debt-payoff': 'debt', 'salary-net': 'coin', inflation: 'inflation', 'overtime-pay': 'clock', 'loan-prepayment': 'loan', 'savings-goal': 'savings', 'llm-token-cost': 'ai', 'gpu-vram': 'gpu', 'video-bitrate': 'video', 'saas-metrics': 'saas', 'ev-vs-gas': 'car', 'solar-roi': 'solar', 'ac-btu': 'ac', 'appliance-energy': 'plug', concrete: 'hat', 'paint-floor-tile': 'paint', 'cable-size': 'wire', 'ohms-law': 'bolt', stairs: 'stairs', 'roof-pitch': 'roof', 'brick-wall': 'brick', 'plaster-screed': 'trowel', 'slope-converter': 'angle', statistics: 'stats', gpa: 'grade', workdays: 'calendar', 'dough-hydration': 'bread', 'recipe-scaler': 'recipe', 'yeast-converter': 'yeast', 'time-duration': 'timesheet' };
+const CART = { finance: 'coin', ai: 'ai', energy: 'leaf', build: 'crane', edu: 'math' };
+const ASZ = JSON.parse(fs.readFileSync(path.join(SRC, 'static/img/sizes.json'), 'utf8'));
+const img = (name, cls, lazy = true) => { const [w, h] = ASZ[name] || [200, 160]; return `<img class="${cls}" src="/img/${name}.webp" width="${w}" height="${h}" alt=""${lazy ? ' loading="lazy"' : ''} decoding="async">`; };
+const N = {
+  en: { allTools: 'All tools', favs: 'Favorites', heroA: 'Your ultimate', heroB: 'calculator hub', heroLead: 'Smart, fast and easy-to-use calculators for everyday life, finance, tech and more.', ben: ['Instant results', '100% free', 'No registration'], popular: 'Popular calculators', viewAll: 'View all', browse: 'Browse by category', sci: 'Scientific calculator', sciSub: 'Advanced math for everyday use.', basic: 'Basic', scientific: 'Scientific', expr: 'Enter expression', collapse: 'Collapse calculator', expand: 'Expand calculator', bannerT: 'Plan smarter. Calculate faster.', bannerS: 'From budgets to builds, all in one place.', bannerB: 'Explore all tools', all: 'All', allCalcs: 'All calculators', featH: 'Made for everyday decisions', faqH: 'Frequently asked questions', faq: [['How do I find a calculator?', 'Type in the search box or browse a category. Every calculator opens on its own page.'], ['Can I use CalcuDay on my phone?', 'Yes. The layout adapts to phones, tablets and desktops, and it works offline after your first visit.'], ['How do I save my favorite tools?', 'Tap the star on a calculator card or next to a calculator’s title. Favorites are stored only in your browser.']], settings: 'Calculation settings', results: 'Your results', related: 'Related calculators', more: 'More', search: 'Search', favAdd: 'Add to favorites', noFav: 'No favorites yet. Tap the star on any calculator to save it here.', error: 'Error' },
+  de: { allTools: 'Alle Rechner', favs: 'Favoriten', heroA: 'Dein Rechner-Hub', heroB: 'für jeden Tag', heroLead: 'Schnelle, smarte und einfache Rechner für Alltag, Finanzen, Technik und mehr.', ben: ['Sofort Ergebnisse', '100 % kostenlos', 'Ohne Anmeldung'], popular: 'Beliebte Rechner', viewAll: 'Alle ansehen', browse: 'Nach Kategorie', sci: 'Wissenschaftlicher Rechner', sciSub: 'Höhere Mathematik für den Alltag.', basic: 'Einfach', scientific: 'Wissenschaftlich', expr: 'Ausdruck eingeben', collapse: 'Rechner einklappen', expand: 'Rechner ausklappen', bannerT: 'Klüger planen. Schneller rechnen.', bannerS: 'Vom Budget bis zum Bau, alles an einem Ort.', bannerB: 'Alle Rechner entdecken', all: 'Alle', allCalcs: 'Alle Rechner', featH: 'Für Entscheidungen im Alltag', faqH: 'Häufige Fragen', faq: [['Wie finde ich einen Rechner?', 'Nutze die Suche oder stöbere in einer Kategorie. Jeder Rechner hat eine eigene Seite.'], ['Funktioniert CalcuDay auf dem Handy?', 'Ja. Das Layout passt sich Handy, Tablet und Desktop an und funktioniert nach dem ersten Besuch auch offline.'], ['Wie speichere ich Lieblingsrechner?', 'Tippe auf den Stern auf einer Rechnerkarte oder neben dem Titel. Favoriten bleiben nur in deinem Browser.']], settings: 'Eingaben', results: 'Deine Ergebnisse', related: 'Ähnliche Rechner', more: 'Mehr', search: 'Suche', favAdd: 'Zu Favoriten hinzufügen', noFav: 'Noch keine Favoriten. Tippe bei einem Rechner auf den Stern, um ihn hier zu speichern.', error: 'Fehler' },
+  fr: { allTools: 'Tous les outils', favs: 'Favoris', heroA: 'Votre centrale de', heroB: 'calculateurs', heroLead: 'Des calculateurs rapides, malins et simples pour le quotidien, les finances, la tech et plus encore.', ben: ['Résultats immédiats', '100 % gratuit', 'Sans inscription'], popular: 'Calculateurs populaires', viewAll: 'Tout voir', browse: 'Par catégorie', sci: 'Calculatrice scientifique', sciSub: 'Des maths avancées au quotidien.', basic: 'Simple', scientific: 'Scientifique', expr: 'Saisir une expression', collapse: 'Réduire la calculatrice', expand: 'Ouvrir la calculatrice', bannerT: 'Planifiez mieux. Calculez plus vite.', bannerS: 'Du budget aux travaux, tout au même endroit.', bannerB: 'Voir tous les outils', all: 'Tous', allCalcs: 'Tous les calculateurs', featH: 'Pensé pour les décisions du quotidien', faqH: 'Questions fréquentes', faq: [['Comment trouver un calculateur ?', 'Utilisez la recherche ou parcourez une catégorie. Chaque calculateur a sa propre page.'], ['CalcuDay fonctionne-t-il sur mobile ?', 'Oui. La mise en page s’adapte au téléphone, à la tablette et à l’ordinateur, et fonctionne hors ligne après la première visite.'], ['Comment enregistrer mes outils favoris ?', 'Touchez l’étoile sur une carte ou à côté du titre d’un calculateur. Les favoris restent uniquement dans votre navigateur.']], settings: 'Paramètres du calcul', results: 'Vos résultats', related: 'Calculateurs associés', more: 'Plus', search: 'Recherche', favAdd: 'Ajouter aux favoris', noFav: 'Aucun favori pour l’instant. Touchez l’étoile d’un calculateur pour l’enregistrer ici.', error: 'Erreur' },
+  es: { allTools: 'Todas', favs: 'Favoritos', heroA: 'Tu centro de', heroB: 'calculadoras', heroLead: 'Calculadoras rápidas, inteligentes y fáciles para el día a día, las finanzas, la tecnología y más.', ben: ['Resultados al instante', '100 % gratis', 'Sin registro'], popular: 'Calculadoras populares', viewAll: 'Ver todas', browse: 'Por categoría', sci: 'Calculadora científica', sciSub: 'Matemáticas avanzadas para el día a día.', basic: 'Básica', scientific: 'Científica', expr: 'Escribe una expresión', collapse: 'Contraer calculadora', expand: 'Abrir calculadora', bannerT: 'Planifica mejor. Calcula más rápido.', bannerS: 'Del presupuesto a la obra, todo en un lugar.', bannerB: 'Ver todas las herramientas', all: 'Todas', allCalcs: 'Todas las calculadoras', featH: 'Pensado para las decisiones diarias', faqH: 'Preguntas frecuentes', faq: [['¿Cómo encuentro una calculadora?', 'Usa el buscador o explora una categoría. Cada calculadora tiene su propia página.'], ['¿Puedo usar CalcuDay en el móvil?', 'Sí. El diseño se adapta a móviles, tabletas y ordenadores, y funciona sin conexión tras la primera visita.'], ['¿Cómo guardo mis herramientas favoritas?', 'Toca la estrella en una tarjeta o junto al título de una calculadora. Los favoritos se guardan solo en tu navegador.']], settings: 'Datos del cálculo', results: 'Tus resultados', related: 'Calculadoras relacionadas', more: 'Más', search: 'Buscar', favAdd: 'Añadir a favoritos', noFav: 'Aún no tienes favoritos. Toca la estrella de una calculadora para guardarla aquí.', error: 'Error' },
+  pt: { allTools: 'Todas', favs: 'Favoritos', heroA: 'Sua central de', heroB: 'calculadoras', heroLead: 'Calculadoras rápidas, inteligentes e fáceis para o dia a dia, finanças, tecnologia e muito mais.', ben: ['Resultado na hora', '100% grátis', 'Sem cadastro'], popular: 'Calculadoras populares', viewAll: 'Ver todas', browse: 'Por categoria', sci: 'Calculadora científica', sciSub: 'Matemática avançada para o dia a dia.', basic: 'Básica', scientific: 'Científica', expr: 'Digite uma expressão', collapse: 'Recolher calculadora', expand: 'Abrir calculadora', bannerT: 'Planeje melhor. Calcule mais rápido.', bannerS: 'Do orçamento à obra, tudo em um só lugar.', bannerB: 'Ver todas as ferramentas', all: 'Todas', allCalcs: 'Todas as calculadoras', featH: 'Feito para as decisões do dia a dia', faqH: 'Perguntas frequentes', faq: [['Como encontro uma calculadora?', 'Use a busca ou navegue por uma categoria. Cada calculadora tem sua própria página.'], ['Posso usar o CalcuDay no celular?', 'Sim. O layout se adapta a celular, tablet e computador, e funciona offline depois da primeira visita.'], ['Como salvo minhas ferramentas favoritas?', 'Toque na estrela de um cartão ou ao lado do título de uma calculadora. Os favoritos ficam só no seu navegador.']], settings: 'Dados do cálculo', results: 'Seus resultados', related: 'Calculadoras relacionadas', more: 'Mais', search: 'Buscar', favAdd: 'Adicionar aos favoritos', noFav: 'Ainda não há favoritos. Toque na estrela de uma calculadora para salvá-la aqui.', error: 'Erro' },
+  tr: { allTools: 'Tüm araçlar', favs: 'Favoriler', heroA: 'Her hesap için', heroB: 'tek adres', heroLead: 'Günlük hayat, finans, teknoloji ve daha fazlası için hızlı, akıllı ve kolay hesaplayıcılar.', ben: ['Anında sonuç', '%100 ücretsiz', 'Üyelik yok'], popular: 'Popüler hesaplayıcılar', viewAll: 'Tümünü gör', browse: 'Kategoriye göre', sci: 'Bilimsel hesap makinesi', sciSub: 'Günlük işler için ileri matematik.', basic: 'Temel', scientific: 'Bilimsel', expr: 'İşlem yazın', collapse: 'Hesap makinesini kapat', expand: 'Hesap makinesini aç', bannerT: 'Akıllıca planla. Hızlı hesapla.', bannerS: 'Bütçeden inşaata, hepsi tek yerde.', bannerB: 'Tüm araçları keşfet', all: 'Tümü', allCalcs: 'Tüm hesaplayıcılar', featH: 'Günlük kararlar için tasarlandı', faqH: 'Sık sorulan sorular', faq: [['Bir hesaplayıcıyı nasıl bulurum?', 'Arama kutusuna yazın ya da bir kategoriye göz atın. Her hesaplayıcının kendi sayfası var.'], ['CalcuDay telefonda çalışır mı?', 'Evet. Tasarım telefona, tablete ve bilgisayara uyum sağlar; ilk ziyaretten sonra internet olmadan da açılır.'], ['Favori araçlarımı nasıl kaydederim?', 'Bir hesaplayıcı kartındaki ya da başlığın yanındaki yıldıza dokunun. Favoriler yalnızca tarayıcınızda saklanır.']], settings: 'Hesaplama ayarları', results: 'Sonuçlarınız', related: 'İlgili hesaplayıcılar', more: 'Diğer', search: 'Ara', favAdd: 'Favorilere ekle', noFav: 'Henüz favori yok. Bir hesaplayıcının yıldızına dokunarak buraya ekleyin.', error: 'Hata' },
 };
-const POP = ['compound-interest', 'mortgage', 'salary-net', 'llm-token-cost', 'gpu-vram', 'concrete'];
+const liveOf = (c) => c.tools.filter((id) => LIVE.includes(id));
+const starBtn = (lang, id, cls = 'star') => `<button type="button" class="${cls}" data-fav="${id}" aria-pressed="false" aria-label="${esc(N[lang].favAdd)}: ${esc(L[lang].t[id] ? L[lang].tools[id] : id)}" title="${esc(N[lang].favAdd)}">${I.star}</button>`;
+const tile = (lang, id, cls = '') => `<div class="tile${cls}" data-cat="${catOf(id).id}" data-id="${id}"><a href="${url(lang, id)}">${img(ART[id] || 'coin', 'art')}<strong>${esc(L[lang].tools[id])}</strong></a>${starBtn(lang, id)}</div>`;
 function megaCols(lang, active) {
   const t = L[lang];
-  return site.categories.map((c) => `<div class="dcat"><h3><a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a></h3>${c.tools.filter((id) => LIVE.includes(id)).map((id) => `<a href="${url(lang, id)}"${id === active ? ' aria-current="page"' : ''}>${esc(t.tools[id])}</a>`).join('')}</div>`).join('');
+  return site.categories.map((c) => `<div class="dcat"><h3><a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a></h3>${liveOf(c).map((id) => `<a href="${url(lang, id)}"${id === active ? ' aria-current="page"' : ''}>${esc(t.tools[id])}</a>`).join('')}</div>`).join('');
 }
-function directory(lang, active) {
-  const t = L[lang], x = X[lang];
-  return `<section class="dir" aria-labelledby="dir-h"><div class="dir-h"><h2 id="dir-h">${esc(x.all)} <span>(${site.categories.length} · ${LIVE.length})</span></h2><p>${esc(x.allSub)}</p></div><div class="dir-g">${site.categories.map((c) => `<div class="dcat"><h3><a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a></h3>${c.tools.filter((id) => LIVE.includes(id)).map((id) => `<a href="${url(lang, id)}"${id === active ? ' aria-current="page"' : ''}>${esc(t.tools[id])}</a>`).join('')}</div>`).join('')}</div></section>`;
+// "All calculators" grid with category / favorites filters (home, hubs, legal pages)
+function directory(lang, headTag = 'h2') {
+  const t = L[lang], n = N[lang];
+  const chips = [`<button type="button" class="chip on" data-f="all">${esc(n.all)}</button>`, ...site.categories.map((c) => `<button type="button" class="chip" data-f="${c.id}">${esc(t.cats[c.id])}</button>`), `<button type="button" class="chip" data-f="fav">${I.star}${esc(n.favs)}</button>`].join('');
+  return `<section class="sec dir" id="all" aria-labelledby="all-h"><div class="sec-h"><${headTag} id="all-h">${esc(n.allCalcs)}</${headTag}><span class="count">${LIVE.length}</span></div>
+<div class="filters" role="group" aria-label="${esc(t.ui.categories)}">${chips}</div>
+<div class="tiles dir-g">${site.categories.flatMap(liveOf).map((id) => tile(lang, id)).join('')}</div><p class="empty" hidden>${esc(n.noFav)}</p></section>`;
 }
 function header(lang, alternates, activeCat, activeTool) {
-  const t = L[lang], u = t.ui;
+  const t = L[lang], u = t.ui, n = N[lang];
   const langs = site.langs.map((l) => `<li><a href="${(alternates || {})[l] || base(l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${L[l].name}</a></li>`).join('');
-  const cats = site.categories.map((c) => `<li><a href="${url(lang, `cat-${c.id}`)}"${c.id === activeCat ? ' aria-current="true"' : ''}>${I[c.icon]}${esc(t.cats[c.id])}</a></li>`).join('');
   return `<a class="skip" href="#main">${esc(u.skip)}</a>
 <header class="hdr"><div class="wrap hdr-in">
-<a class="brand" href="${base(lang)}" aria-label="CalcuDay – ${esc(u.home)}">${I.logo}<span>Calcu<b>Day</b></span></a>
+<a class="brand" href="${base(lang)}" aria-label="CalcuDay – ${esc(u.home)}">${I.logo}<span>CalcuDay</span></a>
+<nav class="nav-l" aria-label="${esc(u.categories)}">
+<details class="mega"><summary>${esc(n.allTools)}${I.chev}</summary><div class="mega-p">${megaCols(lang, activeTool)}</div></details>
+<a href="${base(lang)}#categories">${esc(u.categories)}</a><a href="${base(lang)}#favorites">${esc(n.favs)}</a><a href="${url(lang, 'about')}">${esc(u.about)}</a>
+</nav>
 <div class="search" role="search">
 <div class="search-box">${I.search}<label class="sr" for="q">${esc(u.searchLabel)}</label><input id="q" type="search" placeholder="${esc(u.search)}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="q-res" aria-autocomplete="list"><button class="icon-btn" id="q-mic" type="button" hidden aria-label="${esc(u.voiceSearch)}" title="${esc(u.voiceSearch)}">${I.mic}</button></div>
 <ul class="results" id="q-res" role="listbox" hidden></ul>
 </div>
-<nav class="pills" aria-label="${esc(X[lang].popular)}">${POP.map((id, n) => LIVE.includes(id) ? `<a href="${url(lang, id)}" title="${esc(t.tools[id])}"${id === activeTool ? ' aria-current="page"' : ''}>${esc(POPN[lang][n])}</a>` : '').join('')}</nav>
-<details class="mega"><summary>${esc(X[lang].all)}<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="mega-p">${megaCols(lang, activeTool)}</div></details>
 <div class="tools-r">
-<button class="icon-btn" id="theme" type="button" aria-label="${esc(u.theme)}" title="${esc(u.theme)}">${I.sun}${I.moon}</button>
-<details class="lang"><summary aria-label="${esc(u.language)}">${I.globe}${lang}</summary><ul>${langs}</ul></details>
+<details class="lang"><summary aria-label="${esc(u.language)}">${I.globe}<span>${L[lang].name}</span>${I.chev}</summary><ul>${langs}</ul></details>
+<button class="icon-btn sq" id="theme" type="button" aria-label="${esc(u.theme)}" title="${esc(u.theme)}">${I.sun}${I.moon}</button>
 </div>
 </div></header>`;
 }
@@ -178,13 +197,19 @@ function header(lang, alternates, activeCat, activeTool) {
 const adRail = (side, lang) => `<aside class="ad-rail ad-${side}" aria-label="${esc(L[lang].ui.ad)}"${site.ads.enabled ? '' : ' hidden'}><div>${site.ads.enabled ? `<span class="ad-label">${esc(L[lang].ui.ad)}</span><ins class="adsbygoogle" style="display:block;width:160px;height:600px" data-ad-client="${site.ads.client}" data-ad-slot="${side === 'l' ? site.ads.slotLeft : site.ads.slotRight}"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script>` : ''}</div></aside>`;
 
 function footer(lang) {
-  const t = L[lang], u = t.ui;
+  const t = L[lang], u = t.ui, n = N[lang];
   return `<footer class="ftr"><div class="wrap ftr-in">
-<div><a class="brand" href="${base(lang)}">${I.logo}<span>Calcu<b>Day</b></span></a><p>${esc(u.footerTag)}</p></div>
-<nav aria-label="${esc(X[lang].popular)}"><h4>${esc(X[lang].popular)}</h4>${POP.slice(0, 4).map((id) => `<a href="${url(lang, id)}">${esc(t.tools[id])}</a>`).join('')}</nav>
+<div><a class="brand" href="${base(lang)}">${I.logo}<span>CalcuDay</span></a><p>${esc(u.footerTag)}</p></div>
+<nav aria-label="${esc(n.allTools)}"><h4>${esc(n.allTools)}</h4><a href="${base(lang)}#all">${esc(n.allCalcs)}</a>${POP.slice(0, 4).map((id) => `<a href="${url(lang, id)}">${esc(t.tools[id])}</a>`).join('')}<a href="${base(lang)}#favorites">${esc(n.favs)}</a></nav>
 <nav aria-label="${esc(u.categories)}"><h4>${esc(u.categories)}</h4>${site.categories.map((c) => `<a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a>`).join('')}</nav>
 <nav aria-label="CalcuDay"><h4>CalcuDay</h4><a href="${url(lang, 'about')}">${esc(u.about)}</a><a href="${url(lang, 'privacy')}">${esc(u.privacy)}</a><a href="mailto:${site.email}">${site.email}</a></nav>
-</div><div class="wrap"><p class="disclaimer">© ${new Date().getFullYear()} CalcuDay · ${esc(u.disclaimer)}</p></div></footer>`;
+</div><div class="wrap"><p class="disclaimer">© ${new Date().getFullYear()} CalcuDay · ${esc(u.disclaimer)}</p></div></footer>
+<nav class="mbar" aria-label="${esc(n.more)}">
+<a href="${base(lang)}">${I.home}<span>${esc(u.home)}</span></a>
+<button type="button" id="m-search">${I.search}<span>${esc(n.search)}</span></button>
+<button type="button" id="m-tools">${I.grid}<span>${esc(n.allTools)}</span></button>
+<a href="${base(lang)}#favorites">${I.heart}<span>${esc(n.favs)}</span></a>
+</nav>`;
 }
 
 function searchIndex(lang) {
@@ -194,14 +219,14 @@ function searchIndex(lang) {
 
 function page(lang, opts, mainHtml, scripts = '') {
   const t = L[lang];
-  const boot = { lang, locale: t.locale, ui: { soon: t.ui.soon, noResults: t.ui.noResults, listening: t.ui.listening, offline: t.ui.offline, copied: t.ui.copied, invalid: t.ui.invalid, showChart: t.ui.showChart, hideChart: t.ui.hideChart, scenarioA: t.ui.scenarioA, scenarioB: t.ui.scenarioB, diff: t.ui.diff, voiceFillHint: t.ui.voiceFillHint }, dur: t.dur, idx: searchIndex(lang) };
+  const boot = { lang, locale: t.locale, ui: { soon: t.ui.soon, noResults: t.ui.noResults, listening: t.ui.listening, offline: t.ui.offline, copied: t.ui.copied, invalid: t.ui.invalid, showChart: t.ui.showChart, hideChart: t.ui.hideChart, scenarioA: t.ui.scenarioA, scenarioB: t.ui.scenarioB, diff: t.ui.diff, voiceFillHint: t.ui.voiceFillHint, error: N[lang].error, collapse: N[lang].collapse, expand: N[lang].expand }, dur: t.dur, idx: searchIndex(lang) };
   return `${head(lang, opts)}
-<body>
+<body${opts.bodyClass ? ` class="${opts.bodyClass}"` : ''}>
 ${header(lang, opts.alternates, opts.cat, opts.tool)}
 <div class="shell">${adRail('l', lang)}
 <div class="wrap"><main id="main">${mainHtml}</main></div>
 ${adRail('r', lang)}</div>
-${opts.tool ? '' : `<div class="wrap">${directory(lang)}</div>`}
+${opts.tool || opts.home ? '' : `<div class="wrap">${directory(lang)}</div>`}
 ${footer(lang)}
 <script>window.CD=${JSON.stringify(boot).replace(/</g, '\\u003c')}</script>
 <script src="/assets/core.js?v=${V}" defer></script>
@@ -209,6 +234,7 @@ ${footer(lang)}
 ${scripts}
 </body></html>`;
 }
+
 
 const pageMap = new Map(); const pages = { push: (pg) => pageMap.set(JSON.stringify(pg.alternates), pg) }; // for sitemap
 function write(p, html) {
@@ -221,7 +247,6 @@ const orgLd = { '@context': 'https://schema.org', '@type': 'Organization', name:
 
 // ---------- tools ----------
 const report = [];
-const HOME_TOOL = 'mortgage', HOMEC = {}, HOMES = {};
 for (const id of LIVE) {
   const T = TOOLS[id];
   const alternates = altFor(id);
@@ -254,11 +279,10 @@ for (const id of LIVE) {
     const block = (b) => Array.isArray(b) ? row(b)
       : b.card ? `<fieldset class="mini"><legend>${esc(lab(b.card))}</legend>${b.rows.map(row).join('')}</fieldset>`
       : `<details class="grp"${b.closed ? '' : ' open'}><summary>${esc((s.g && s.g[b.g]) || s.group)}</summary>${b.rows.map(block).join('')}</details>`;
-    const x = X[lang];
-    const keys = ['7', '8', '9', 'C', '4', '5', '6', '←', '1', '2', '3', '.', '0', '00'].map((k) => `<button type="button" class="k" data-k="${k}"${k === '←' ? ` aria-label="Backspace"` : ''}>${k}</button>`).join('');
-    const formHtml = `<form class="panel p-in inputs" id="cd-form" novalidate><div class="ph"><h2>1 · ${esc(x.p1)}</h2><span class="tag">${esc(t.cats[cat.id])}</span></div>
-${T.layout.map(block).join('\n')}
-<div class="keys" id="keys" aria-label="Keypad">${keys}<button type="button" class="k go" data-k="=">${esc(x.calc)} =</button></div>
+    const x = X[lang], n = N[lang];
+    const formHtml = `<form class="panel inputs" id="cd-form" novalidate><div class="ph"><h2>${I.gear}${esc(n.settings)}</h2></div>
+<div class="fields">${T.layout.map(block).join('\n')}</div>
+<div class="acts"><button class="btn pri" type="submit" id="b-calc">${esc(x.calc)}</button><button class="btn" type="button" id="b-reset">${I.reset}${esc(u.reset)}</button></div>
 </form>`;
     const toolbar = `<div class="bar">
 <button class="btn" type="button" id="b-compare" aria-pressed="false">${I.ab}${esc(u.compare)}</button>
@@ -268,19 +292,16 @@ ${T.layout.map(block).join('\n')}
 <a data-net="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-net="x" href="#" target="_blank" rel="noopener">X</a><a data-net="fb" href="#" target="_blank" rel="noopener">Facebook</a>
 <button type="button" id="b-copy">${esc(u.copyLink)}</button></div></details>
 <button class="btn" type="button" id="b-print">${I.print}${esc(u.print)}</button>
+<button class="btn" type="button" id="b-copyres">${esc(x.copy)}</button>
 <details class="pop" id="recent" hidden><summary class="btn">${I.clock}${esc(u.recent)}</summary><div class="menu"><ul class="recent" id="recent-list"></ul><button type="button" id="recent-clear">${esc(u.clearRecent)}</button></div></details>
 </div>`;
-    const outHtml = `<section class="panel p-scr" aria-labelledby="h1"><div class="ph"><h2>2 · ${esc(x.p2)}</h2><span>${esc(x.local)}</span></div>
-<h1 id="h1">${esc(doc.meta.h1)}</h1>
+    const outHtml = `<section class="panel out" id="out" aria-labelledby="res-h"><div class="ph"><h2 id="res-h">${I.chart}${esc(n.results)}</h2><button class="btn" type="button" id="b-charts" aria-expanded="true" aria-controls="charts" hidden>${I.chart}<span>${esc(u.hideChart)}</span></button></div>
 <div class="kpis" id="kpis" aria-live="polite">${pre.kpis}</div>
 <p class="note" id="res-note"${pre.note ? '' : ' hidden'}>${pre.note}</p>
-${toolbar}
-<div class="acts"><button class="btn pri" type="button" id="b-copy">${esc(x.copy)}</button><button class="btn" type="button" id="b-reset">${I.reset}${esc(u.reset)}</button></div>
-</section>
-<section class="panel p-ch" aria-label="${esc(x.p3)}"><div class="ph"><h2>3 · ${esc(x.p3)}</h2><button class="btn" type="button" id="b-charts" aria-expanded="true" aria-controls="charts" hidden>${I.chart}<span>${esc(u.hideChart)}</span></button></div>
 <div class="tabs" id="ch-tabs" role="tablist" data-l='${JSON.stringify({ line: x.line, hbars: x.bar, donut: x.pie, diagram: x.draw })}'></div>
 <div class="charts" id="charts">${pre.charts}</div>
 <details class="tbl" id="tbl"><summary>${esc(pre.tableTitle)}</summary><div class="scroll" id="tbl-body">${pre.table}</div></details>
+${toolbar}
 </section>`;
     const cmpHtml = `<section class="card cmp" id="cmp" hidden aria-live="polite"><p class="note">${esc(u.compareHint)}</p><div class="tbl-wrap" id="cmp-body"></div></section>`;
     const sec = doc.sections;
@@ -292,11 +313,12 @@ ${toolbar}
 <section class="card"><h2>${esc(sec.tips.title)}</h2>${md(sec.tips.body)}</section>
 <section class="card faq"><h2>${esc(sec.faq.title)}</h2>${faqItems.map((f) => `<details><summary>${inline(f.q)}</summary>${md(f.a)}</details>`).join('')}</section>
 </div>`;
-    const related = cat.tools.filter((x) => x !== id);
-    const relHtml = `<section class="cat related" style="margin-top:40px"><h2>${I[cat.icon]}${esc(t.cats[cat.id])}</h2><div class="grid-t">${related.map((x) => LIVE.includes(x) ? `<a class="card tcard" href="${url(lang, x)}">${esc(t.tools[x])}${I.arrow}</a>` : `<div class="card tcard soon">${esc(t.tools[x])}<em>${esc(u.soon)}</em></div>`).join('')}</div></section>`;
+    const related = liveOf(cat).filter((r) => r !== id);
+    const relHtml = `<section class="sec related"><div class="sec-h"><h2>${esc(n.related)}</h2><a class="btn" href="${url(lang, `cat-${cat.id}`)}">${esc(t.cats[cat.id])} ${I.arrow}</a></div><div class="tiles sm">${related.map((r) => tile(lang, r)).join('')}</div></section>`;
     const crumbs = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li><a href="${url(lang, `cat-${cat.id}`)}">${esc(t.cats[cat.id])}</a></li><li aria-current="page">${esc(t.tools[id])}</li></ol>`;
-    const html = `${crumbs}
-<div class="tool console">${formHtml}${outHtml}</div>${cmpHtml}<p class="lead">${esc(doc.meta.lead)}</p>${content}<p class="disclaimer">${esc(u.disclaimer)}</p>`;
+    const thead = `<div class="thead"><div class="thead-t"><h1 id="h1">${esc(doc.meta.h1)}</h1><p class="lead">${esc(doc.meta.lead)}</p></div><div class="thead-a">${img(ART[id] || 'coin', 'art', false).replace('<img', '<img fetchpriority="high"')}${starBtn(lang, id, 'star big')}</div></div>`;
+    const html = `${crumbs}${thead}
+<div class="tool">${formHtml}${outHtml}</div>${cmpHtml}${content}${relHtml}<p class="disclaimer">${esc(u.disclaimer)}</p>`;
     const p = url(lang, id);
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'WebApplication', name: t.tools[id], url: abs(p), applicationCategory: APPCAT[cat.id], operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: doc.meta.description },
@@ -308,12 +330,6 @@ ${toolbar}
 <script src="/assets/tools/${id}.js?v=${V}" defer></script>
 <script src="/assets/ux.js?v=${V}" defer></script>`;
     write(p, page(lang, { title: doc.meta.title, description: doc.meta.description, path: p, alternates, jsonld, cat: cat.id, tool: id }, html, scripts));
-    if (id === HOME_TOOL) {
-      const others = POP.filter((x) => x !== id).slice(0, 3).map((x) => `<a class="hp" href="${url(lang, x)}">${esc(POPN[lang][POP.indexOf(x)])}</a>`).join('');
-      HOMEC[lang] = `<section class="home-tool"><div class="ht-bar"><span class="hp on">${esc(POPN[lang][POP.indexOf(id)])}</span>${others}<a class="ht-full" href="${p}">${esc(t.tools[id])} ${I.arrow}</a></div>
-<div class="tool console">${formHtml}${[pre.kpis, pre.charts, pre.table, pre.note].filter(Boolean).reduce((h, x) => h.split(x).join(''), outHtml).replace('<h1 id="h1">', '<h2 class="h1" id="h1">').replace(/<\/h1>/, '</h2>')}</div>${cmpHtml}</section>`;
-      HOMES[lang] = scripts;
-    }
     pages.push({ alternates, pri: '0.9' });
     report.push({ lang, id, words: words(content) });
   }
@@ -322,19 +338,27 @@ ${toolbar}
 // ---------- home ----------
 function buildHome() {
 for (const lang of site.langs) {
-  const t = L[lang], h = t.home, alternates = altFor('home');
-  const feat = LIVE.map((id) => `<a class="card feat" href="${url(lang, id)}"><span class="ic">${I[catOf(id).icon]}</span><span><strong>${esc(t.tools[id])}</strong><p>${esc(t.t[id].short)}</p></span></a>`).join('');
-  const cats = site.categories.map((c) => `<section class="cat" id="cat-${c.id}"><h2><a href="${url(lang, `cat-${c.id}`)}">${I[c.icon]}${esc(t.cats[c.id])}</a></h2><div class="grid-t">${c.tools.map((id) => LIVE.includes(id)
-    ? `<a class="card tcard" href="${url(lang, id)}">${esc(t.tools[id])}${I.arrow}</a>`
-    : `<div class="card tcard soon">${esc(t.tools[id])}<em>${esc(t.ui.soon)}</em></div>`).join('')}</div></section>`).join('');
-  const main = `<section class="hero"><div class="badges">${h.badges.map((b) => `<span class="badge">${esc(b)}</span>`).join('')}</div>
-<h1>${esc(h.h1)}</h1><p class="lead">${esc(h.lead)}</p></section>
-${HOMEC[lang] || ''}
-<div class="why">${h.why.map((w) => `<div class="card"><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></div>`).join('')}</div>
-
-`;
+  const t = L[lang], h = t.home, n = N[lang], u = t.ui, alternates = altFor('home');
+  const catTiles = site.categories.map((c) => `<div class="tile cat-t"><a href="${url(lang, `cat-${c.id}`)}">${img(CART[c.id], 'art')}<strong>${esc(t.cats[c.id])}</strong><span class="count">${esc(CATS[lang].count.replace('{n}', liveOf(c).length))}</span></a></div>`).join('');
+  const sciF = ['sin', 'cos', 'tan', 'log', 'ln', '√', 'x²', 'xʸ', 'π', 'e', '(', ')', 'abs', '%', '1/x', '⌫'], sciN = ['7', '8', '9', '÷', '4', '5', '6', '×', '1', '2', '3', '−', '0', '.', 'AC', '+', '='];
+  const key = (k) => `<button type="button" data-k="${esc(k)}"${'÷×−+=AC'.includes(k) ? ' class="op"' : ''}>${esc(k)}</button>`;
+  const main = `<section class="hero"><div class="hero-t">
+<h1>${esc(n.heroA)} <span class="accent">${esc(n.heroB)}</span></h1><p class="lead">${esc(n.heroLead)}</p>
+<div class="search hero-s" role="search"><div class="search-box">${I.search}<label class="sr" for="q2">${esc(u.searchLabel)}</label><input id="q2" type="search" placeholder="${esc(u.search)}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="q2-res" aria-autocomplete="list"><span class="go" aria-hidden="true">${I.arrow}</span></div><ul class="results" id="q2-res" role="listbox" hidden></ul></div>
+<ul class="benefits">${n.ben.map((b) => `<li>${I.check}${esc(b)}</li>`).join('')}</ul></div>
+<img class="robot" src="/img/robot.webp" width="720" height="480" alt="" fetchpriority="high" decoding="async"></section>
+<section class="sec" id="popular" aria-labelledby="pop-h"><div class="sec-h"><h2 id="pop-h">${esc(n.popular)}</h2><a class="btn" href="#all">${esc(n.viewAll)} ${I.arrow}</a></div><div class="tiles pop">${POP.map((id) => tile(lang, id)).join('')}</div></section>
+<section class="sec" id="categories" aria-labelledby="cat-h"><div class="sec-h"><h2 id="cat-h">${esc(n.browse)}</h2><a class="btn" href="#all">${esc(n.allTools)} ${I.arrow}</a></div><div class="tiles cats">${catTiles}</div></section>
+<section class="sci" id="sci" aria-labelledby="sci-h"><div class="sci-t"><h2 id="sci-h">${esc(n.sci)}</h2><p>${esc(n.sciSub)}</p><div class="sci-m"><button type="button" data-mode="basic">${esc(n.basic)}</button><button type="button" data-mode="sci" class="on">${esc(n.scientific)}</button><button type="button" id="sc-ang">DEG</button></div></div>
+<div class="sci-s"><input id="sc-x" aria-label="${esc(n.expr)}" placeholder="${esc(n.expr)}" autocomplete="off" spellcheck="false" inputmode="none"><output id="sc-o" aria-live="polite">0</output></div>
+<div class="sci-k"><div class="sci-f">${sciF.map(key).join('')}</div><div class="sci-n">${sciN.map(key).join('')}</div></div>
+<button type="button" class="sci-c" id="sc-c" aria-expanded="true">${esc(n.collapse)}</button></section>
+<section class="banner"><img class="rocket" src="/img/rocket.webp" width="469" height="111" alt="" loading="lazy" decoding="async"><div><h2>${esc(n.bannerT)}</h2><p>${esc(n.bannerS)}</p></div><a class="btn pri" href="#all">${esc(n.bannerB)} ${I.arrow}</a></section>
+${directory(lang)}
+<section class="sec" aria-labelledby="why-h"><div class="sec-h"><h2 id="why-h">${esc(n.featH)}</h2></div><div class="why">${h.why.map((w) => `<div class="card"><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></div>`).join('')}</div></section>
+<section class="sec faq-h" aria-labelledby="faq-h"><div class="sec-h"><h2 id="faq-h">${esc(n.faqH)}</h2></div>${n.faq.map(([q, a]) => `<details class="card"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
   const jsonld = [orgLd, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'CalcuDay', url: abs(base(lang)), inLanguage: lang, description: h.description }];
-  write(base(lang), page(lang, { title: h.title, description: h.description, path: base(lang), alternates, jsonld }, main, HOMES[lang] || ''));
+  write(base(lang), page(lang, { title: h.title, description: h.description, path: base(lang), alternates, jsonld, home: true, bodyClass: 'home' }, main, `<script src="/assets/sci.js?v=${V}" defer></script>`));
   pages.push({ alternates, pri: '1.0' });
 }
 }
@@ -346,12 +370,11 @@ for (const c of site.categories) {
   const key = `cat-${c.id}`, alternates = altFor(key);
   for (const lang of site.langs) {
     const t = L[lang], u = t.ui, C = CATS[lang][c.id], p = url(lang, key);
-    const live = c.tools.filter((id) => LIVE.includes(id));
-    const cards = live.map((id) => `<a class="card feat" href="${url(lang, id)}"><span class="ic">${I[c.icon]}</span><span><strong>${esc(t.tools[id])}</strong><p>${esc(t.t[id].short)}</p></span></a>`).join('');
-    const others = site.categories.filter((x) => x.id !== c.id).map((x) => `<a class="card tcard" href="${url(lang, `cat-${x.id}`)}">${esc(t.cats[x.id])}${I.arrow}</a>`).join('');
+    const live = liveOf(c);
+    const cards = live.map((id) => `<div class="tile feat" data-id="${id}"><a href="${url(lang, id)}">${img(ART[id] || 'coin', 'art')}<span><strong>${esc(t.tools[id])}</strong><p>${esc(t.t[id].short)}</p></span></a>${starBtn(lang, id)}</div>`).join('');
     const html = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li aria-current="page">${esc(t.cats[c.id])}</li></ol>
-<section class="hero"><div class="badges"><span class="badge">${esc(CATS[lang].count.replace('{n}', live.length))}</span></div><h1>${esc(C.h1)}</h1><p class="lead">${esc(C.description)}</p></section>
-${cards}<section class="cat related" style="margin-top:40px"><h2>${esc(u.categories)}</h2><div class="grid-t">${others}</div></section>`;
+<div class="thead"><div class="thead-t"><span class="badge">${esc(CATS[lang].count.replace('{n}', live.length))}</span><h1>${esc(C.h1)}</h1><p class="lead">${esc(C.description)}</p></div><div class="thead-a">${img(CART[c.id], 'art', false)}</div></div>
+<div class="feats">${cards}</div>`;
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: C.h1, url: abs(p), inLanguage: lang, description: C.description, mainEntity: { '@type': 'ItemList', itemListElement: live.map((id, i) => ({ '@type': 'ListItem', position: i + 1, name: t.tools[id], url: abs(url(lang, id)) })) } },
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[c.id], item: abs(p) }] }
@@ -375,7 +398,7 @@ for (const key of ['about', 'privacy']) {
 // ---------- 404 (one per language folder; Cloudflare Pages serves the nearest) ----------
 for (const lang of site.langs) {
   const u = L[lang].ui;
-  const html = `<section class="hero" style="text-align:center;padding:64px 0"><p class="badge">404</p><h1>${esc(u.notFoundTitle)}</h1><p class="lead" style="margin-inline:auto">${esc(u.notFoundText)}</p><a class="btn primary" href="${base(lang)}">${esc(u.backHome)}</a></section>`;
+  const html = `<section class="nf"><p class="badge">404</p><h1>${esc(u.notFoundTitle)}</h1><p class="lead" style="margin-inline:auto">${esc(u.notFoundText)}</p><a class="btn pri" href="${base(lang)}">${esc(u.backHome)}</a></section>`;
   write(`${base(lang)}404.html`, page(lang, { title: `${u.notFoundTitle} · CalcuDay`, description: u.notFoundText, path: base(lang) }, html).replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex">'));
 }
 
@@ -387,7 +410,7 @@ fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSite
 fs.writeFileSync(path.join(DIST, 'favicon.svg'), I.logo.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '));
 fs.writeFileSync(path.join(DIST, 'manifest.webmanifest'), JSON.stringify({
   name: 'CalcuDay', short_name: 'CalcuDay', description: L.en.home.description, start_url: '/', scope: '/', display: 'standalone',
-  background_color: '#F8FAFC', theme_color: '#10B981',
+  background_color: '#EDF4FF', theme_color: '#0068FF',
   icons: [{ src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: '/icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }, { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' }]
 }, null, 2));
 const precache = ['/', ...assetFiles.map((f) => `/assets/${f}?v=${V}`), ...LIVE.map((id) => `/assets/tools/${id}.js?v=${V}`), '/favicon.svg', '/manifest.webmanifest'];
@@ -399,7 +422,7 @@ self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL
 if(r.mode==='navigate'){e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(r,cp));return res}).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match('/'))));return}
 e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp))}return res})))});
 `);
-fs.writeFileSync(path.join(DIST, '_headers'), `/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/sw.js\n  Cache-Control: no-cache\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: microphone=(self), camera=(), geolocation=()\n`);
+fs.writeFileSync(path.join(DIST, '_headers'), `/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/img/*\n  Cache-Control: public, max-age=2592000\n/sw.js\n  Cache-Control: no-cache\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: microphone=(self), camera=(), geolocation=()\n`);
 
 fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'reports', 'build.json'), JSON.stringify({ version: V, pages: pageMap.size * site.langs.length, tools: report }, null, 2));

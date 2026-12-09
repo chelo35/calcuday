@@ -21,7 +21,8 @@ Cloudflare Pages settings: **Build command** `node build.mjs` · **Output direct
 | `src/i18n/{lang}.json` | UI strings, category + tool names, slugs, per-tool labels |
 | `src/tools/{id}.js` | tool definition (inputs, defaults per language) + `compute()` – shared by build and browser |
 | `src/content/{lang}/{id}.md` | how-to, formula, example, tips, FAQ (sections `## key \| Heading`) |
-| `src/assets/` | `styles.css` (tokens, light/dark), `core.js` (formatting + SVG charts), `app.js` (theme, text/voice search, PWA), `ux.js` (URL state, recent, A/B compare, share, print, voice fill) |
+| `src/assets/` | `styles.css` (tokens, light/dark), `core.js` (formatting + SVG charts), `app.js` (theme, text/voice search, favorites, directory filters, mobile bar, PWA), `ux.js` (URL state, recent, A/B compare, share, print, voice fill), `sci.js` (home scientific calculator) |
+| `src/static/img/` | 3D artwork (WebP) per tool + category, hero robot; `sizes.json` holds width/height. New tool → add its art key to `ART` in `build.mjs` |
 | `src/data/prices.json` | **the one place for AI model prices** (USD per 1M tokens, `updated` date shown on the page, also published at `/data/prices.json`) |
 | `src/static/` | icons and OG images (regenerate with `npm run images`) |
 

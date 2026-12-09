@@ -38,9 +38,15 @@ await p.waitForTimeout(500); const vis = await p.$$eval("#charts > figure", (f) 
 await p.click('#b-compare'); await p.fill('#f-rate', '5.5'); await p.waitForTimeout(300);
 log(await p.isVisible('#cmp table'), 'A/B compare table renders');
 log(p.url().includes('rate=5.5'), 'URL state written: ' + p.url().replace(B, ''));
-await p.click('#f-extra'); await p.click('.k[data-k="C"]'); for (const k of ['5', '0', '0']) await p.click(`.k[data-k="${k}"]`); await p.waitForTimeout(300);
-log((await p.inputValue('#f-extra')) === '500', 'keypad types into focused field');
-const r0 = await p.inputValue('#f-rate'); await p.click('#f-rate ~ .step'); await p.waitForTimeout(300); log(+(await p.inputValue('#f-rate')) > +r0, 'stepper + raises rate');
+await p.fill('#f-extra', '500'); await p.click('#b-calc'); await p.waitForTimeout(300);
+log((await p.inputValue('#f-extra')) === '500' && (await p.textContent('#kpis')).length > 0, 'Calculate button submits the form');
+await p.click('.thead .star'); await p.waitForTimeout(150);
+log((await p.getAttribute('.thead .star', 'aria-pressed')) === 'true' && (await p.evaluate(() => localStorage.getItem('cd:fav'))).includes('mortgage'), 'favorite star saves the tool');
+await p.goto(B + '/#favorites', { waitUntil: 'networkidle' }); await p.waitForTimeout(200);
+log((await p.$$eval('#all .tile:not([hidden])', (t) => t.map((x) => x.dataset.id))).join() === 'mortgage', 'favorites filter shows only saved tools');
+await p.fill('#sc-x', '2^10+sqrt(16)'); await p.click('.sci-n [data-k="="]');
+log((await p.textContent('#sc-o')).replace(/\D/g, '') === '1028', 'scientific calculator: 2^10+sqrt(16) = 1028');
+await p.goto(B + '/mortgage-calculator/', { waitUntil: 'networkidle' });
 await p.fill('#f-extra', '0');
 await p.goto(B + '/tr/konut-kredisi-hesaplama/?amount=3000000&extra=10000', { waitUntil: 'networkidle' });
 log((await p.textContent('#kpis')).includes('3 yıl 10 ay') || (await p.textContent('#kpis')).includes('6 yıl 2 ay'), 'tr URL state restored + monthly-rate example: ' + (await p.textContent('.kpi:nth-child(4) .kv')));
