@@ -90,6 +90,7 @@ const I = {
   grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
   heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>',
   star: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z"/></svg>',
+  copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>',
   chev: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>',
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
@@ -280,23 +281,24 @@ for (const id of LIVE) {
       : b.card ? `<fieldset class="mini"><legend>${esc(lab(b.card))}</legend>${b.rows.map(row).join('')}</fieldset>`
       : `<details class="grp"${b.closed ? '' : ' open'}><summary>${esc((s.g && s.g[b.g]) || s.group)}</summary>${b.rows.map(block).join('')}</details>`;
     const x = X[lang], n = N[lang];
-    const formHtml = `<form class="panel inputs" id="cd-form" novalidate><div class="ph"><h2>${I.gear}${esc(n.settings)}</h2></div>
+    const formHtml = `<form class="panel inputs" id="cd-form" novalidate><div class="ph"><h2>${img(ART[id] || 'coin', 'phi', false)}${esc(n.settings)}</h2></div>
 <div class="fields">${T.layout.map(block).join('\n')}</div>
 <div class="acts"><button class="btn pri" type="submit" id="b-calc">${esc(x.calc)}</button><button class="btn" type="button" id="b-reset">${I.reset}${esc(u.reset)}</button></div>
 </form>`;
+    const ib = (bid, icon, label, extra = '') => `<button class="ib" type="button" id="${bid}"${extra} aria-label="${esc(label)}" title="${esc(label)}">${icon}<span>${esc(label)}</span></button>`;
     const toolbar = `<div class="bar">
-<button class="btn" type="button" id="b-compare" aria-pressed="false">${I.ab}${esc(u.compare)}</button>
-<button class="btn" type="button" id="b-voice" hidden>${I.mic}${esc(u.voiceFill)}</button>
-<details class="pop" id="share"><summary class="btn">${I.share}${esc(u.share)}</summary><div class="menu">
+${ib('b-compare', I.ab, u.compare, ' aria-pressed="false"')}
+${ib('b-voice', I.mic, u.voiceFill, ' hidden')}
+<details class="pop" id="share"><summary class="ib" aria-label="${esc(u.share)}" title="${esc(u.share)}">${I.share}<span>${esc(u.share)}</span></summary><div class="menu">
 <button type="button" id="b-native" hidden>${I.share}${esc(u.share)}…</button>
 <a data-net="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-net="x" href="#" target="_blank" rel="noopener">X</a><a data-net="fb" href="#" target="_blank" rel="noopener">Facebook</a>
 <button type="button" id="b-copy">${esc(u.copyLink)}</button></div></details>
-<button class="btn" type="button" id="b-print">${I.print}${esc(u.print)}</button>
-<button class="btn" type="button" id="b-copyres">${esc(x.copy)}</button>
-<details class="pop" id="recent" hidden><summary class="btn">${I.clock}${esc(u.recent)}</summary><div class="menu"><ul class="recent" id="recent-list"></ul><button type="button" id="recent-clear">${esc(u.clearRecent)}</button></div></details>
+${ib('b-print', I.print, u.print)}
+${ib('b-copyres', I.copy, x.copy)}
+<details class="pop" id="recent" hidden><summary class="ib" aria-label="${esc(u.recent)}" title="${esc(u.recent)}">${I.clock}<span>${esc(u.recent)}</span></summary><div class="menu"><ul class="recent" id="recent-list"></ul><button type="button" id="recent-clear">${esc(u.clearRecent)}</button></div></details>
 </div>`;
-    const outHtml = `<section class="panel out" id="out" aria-labelledby="res-h"><div class="ph"><h2 id="res-h">${I.chart}${esc(n.results)}</h2><button class="btn" type="button" id="b-charts" aria-expanded="true" aria-controls="charts" hidden>${I.chart}<span>${esc(u.hideChart)}</span></button></div>
-<div class="kpis" id="kpis" aria-live="polite">${pre.kpis}</div>
+    const outHtml = `<section class="panel out" id="out" aria-labelledby="res-h"><div class="ph"><h2 id="res-h">${img('growth', 'phi', false)}${esc(n.results)}</h2><button class="btn" type="button" id="b-charts" aria-expanded="true" aria-controls="charts" hidden>${I.chart}<span>${esc(u.hideChart)}</span></button></div>
+<div class="kpis" id="kpis" aria-live="polite" style="--i1:url(/img/${ART[id] || 'coin'}.webp)">${pre.kpis}</div>
 <p class="note" id="res-note"${pre.note ? '' : ' hidden'}>${pre.note}</p>
 <div class="tabs" id="ch-tabs" role="tablist" data-l='${JSON.stringify({ line: x.line, hbars: x.bar, donut: x.pie, diagram: x.draw })}'></div>
 <div class="charts" id="charts">${pre.charts}</div>
@@ -316,8 +318,9 @@ ${toolbar}
     const related = liveOf(cat).filter((r) => r !== id);
     const relHtml = `<section class="sec related"><div class="sec-h"><h2>${esc(n.related)}</h2><a class="btn" href="${url(lang, `cat-${cat.id}`)}">${esc(t.cats[cat.id])} ${I.arrow}</a></div><div class="tiles sm">${related.map((r) => tile(lang, r)).join('')}</div></section>`;
     const crumbs = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li><a href="${url(lang, `cat-${cat.id}`)}">${esc(t.cats[cat.id])}</a></li><li aria-current="page">${esc(t.tools[id])}</li></ol>`;
-    const thead = `<div class="thead"><div class="thead-t"><h1 id="h1">${esc(doc.meta.h1)}</h1><p class="lead">${esc(doc.meta.lead)}</p></div><div class="thead-a">${img(ART[id] || 'coin', 'art', false).replace('<img', '<img fetchpriority="high"')}${starBtn(lang, id, 'star big')}</div></div>`;
-    const html = `${crumbs}${thead}
+    const h1w = esc(doc.meta.h1).split(' '), h1h = h1w.length > 1 ? `${h1w.slice(0, -1).join(' ')} <span class="accent">${h1w[h1w.length - 1]}</span>` : h1w[0];
+    const thead = `<div class="thead"><div class="thead-t">${crumbs}<div class="thead-h">${img(ART[id] || 'coin', 'tic', false)}<div><h1 id="h1">${h1h}</h1><p class="lead">${esc(doc.meta.lead)}</p></div></div></div><div class="thead-a">${img(ART[id] || 'coin', 'art', false).replace('<img', '<img fetchpriority="high"')}${starBtn(lang, id, 'star big')}</div></div>`;
+    const html = `${thead}
 <div class="tool">${formHtml}${outHtml}</div>${cmpHtml}${content}${relHtml}<p class="disclaimer">${esc(u.disclaimer)}</p>`;
     const p = url(lang, id);
     const jsonld = [
