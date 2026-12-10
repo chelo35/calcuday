@@ -1,15 +1,24 @@
 ---
-title: Über CalcuDay & Kontakt
-description: Wer hinter CalcuDay steht, wie die Rechner funktionieren und wie Sie uns erreichen.
+title: Über CalcuDay – wer die kostenlosen Rechner entwickelt und warum
+description: CalcuDay ist eine unabhängige Rechner-Website von Çelebi Şahin. So entstehen, prüfen und aktualisieren wir die Rechner, und so finanziert sich die Seite.
 h1: Über CalcuDay
 ---
-CalcuDay ist eine unabhängige Sammlung von Rechnern für Finanzen, Energie, Bau, KI und Alltagswissenschaft. Jedes Werkzeug läuft vollständig in Ihrem Browser: kein Konto, kein Upload und kein Server, der rechnet. Deshalb erscheinen Ergebnisse sofort, und die Seiten funktionieren auch offline.
+CalcuDay ist eine unabhängige Website mit kostenlosen Rechnern für private Finanzen, KI- und Technikkosten, Energie, Bau, Mathematik und Küche. Gegründet und betrieben wird sie von **Çelebi Şahin**, einem Entwickler aus der Türkei. Die Seite erscheint auf Deutsch, Englisch, Französisch, Spanisch, Portugiesisch und Türkisch.
+
+## Warum es CalcuDay gibt
+Viele Alltagsentscheidungen hängen an wenigen Zahlen: Was kostet ein Kredit wirklich, wann rechnet sich eine Photovoltaikanlage, wie viele Sack Beton braucht eine Bodenplatte, was kostet eine KI-Funktion im Monat? Viele Online-Rechner verstecken ihre Formel, verlangen zuerst eine E-Mail-Adresse oder verschwinden hinter Pop-ups. CalcuDay macht es bewusst anders: offene Rechenwege, sofortige Ergebnisse, keine Anmeldung.
 
 ## So entstehen unsere Rechner
-Jeder Rechner nennt seine Formel, zeigt ein Beispiel mit echten Zahlen und erklärt die Grenzen der Schätzung. Vor der Veröffentlichung prüfen wir die Ergebnisse per Handrechnung und aktualisieren die Werkzeuge, wenn sich Regeln oder Preise ändern.
+- Jeder Rechner erklärt seine Methode, zeigt ein durchgerechnetes Beispiel mit echten Zahlen und nennt die Grenzen der Schätzung.
+- Vor der Veröffentlichung vergleichen wir die Ergebnisse mit Handrechnungen und mit veröffentlichten Referenzwerten wie Normen, Steuertabellen oder offiziellen Preislisten.
+- Sätze, Preise und Feiertagskalender, die sich ändern, sind auf der Seite datiert und werden überprüft, sobald sich die Quelle ändert.
+- Die deutsche Fassung ist für Leserinnen und Leser in Deutschland, Österreich und der Schweiz geschrieben, mit Euro, Quadratmetern und passenden Beispielen, nicht als wörtliche Übersetzung.
+
+## Ihre Daten bleiben bei Ihnen
+Alle Berechnungen laufen in Ihrem Browser. Ihre Eingaben werden an keinen Server gesendet, und ein Konto brauchen Sie nicht. Einzelheiten stehen in der [Datenschutzerklärung](/de/datenschutz/).
+
+## Wie sich die Seite finanziert
+CalcuDay ist kostenlos. Um Hosting und Weiterentwicklung zu bezahlen, kann die Seite Werbung von Google AdSense anzeigen. Werbung beeinflusst niemals ein Rechenergebnis, und wir nehmen kein Geld für Produktempfehlungen.
 
 ## Kontakt
-Fehler, falsche Zahl oder fehlende Funktion entdeckt? Schreiben Sie an [{email}](mailto:{email}). Wir lesen jede Nachricht und antworten meist innerhalb weniger Werktage.
-
-## Impressum
-Verantwortlich für den Inhalt: CalcuDay, E-Mail: [{email}](mailto:{email}).
+Falsche Zahl entdeckt oder eine Funktion vermisst? Nutzen Sie die [Kontaktseite](/de/kontakt/) oder schreiben Sie an [{email}](mailto:{email}). Bitte beachten Sie auch den [Haftungsausschluss](/de/haftungsausschluss/): Ergebnisse sind Schätzungen zur Planung, keine fachliche Beratung.

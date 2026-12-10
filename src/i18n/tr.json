@@ -16,7 +16,7 @@
     "invalid": "Lütfen işaretli değerleri kontrol edin.",
     "disclaimer": "Sonuçlar planlama amaçlı tahminlerdir; finansal, hukuki veya mühendislik tavsiyesi değildir.",
     "ad": "Reklam", "footerTag": "Tamamen tarayıcınızda çalışan ücretsiz hesaplayıcılar. Girdiğiniz hiçbir veri cihazınızdan çıkmaz.",
-    "about": "Hakkımızda ve iletişim", "privacy": "Gizlilik ve koşullar", "contact": "İletişim",
+    "about": "Hakkımızda", "privacy": "Gizlilik politikası", "contact": "İletişim", "terms": "Kullanım koşulları", "legalDisclaimer": "Sorumluluk reddi",
     "notFoundTitle": "Sayfa bulunamadı", "notFoundText": "Bu sayfa yok ya da taşındı. Yukarıdaki aramayı kullanın veya ana sayfaya dönün.", "backHome": "Ana sayfaya dön",
     "offline": "Çevrimdışısınız. Daha önce açtığınız araçlar çalışmaya devam eder.", "skip": "İçeriğe geç"
   },
@@ -33,7 +33,7 @@
     "statistics": "Standart Sapma & Güven Aralığı", "gpa": "Not Ortalaması & Final Hedefi", "workdays": "İki Tarih Arası İş Günü", "dough-hydration": "Ekmek & Pizza Hamuru Hidrasyon", "recipe-scaler": "Tarif & Porsiyon Ölçekleyici",
     "overtime-pay": "Fazla Mesai Ücreti Hesaplama", "loan-prepayment": "Kredi Erken Kapama & Ara Ödeme", "savings-goal": "Birikim Hedefi Hesaplama", "yeast-converter": "Maya Dönüştürücü: Yaş, Kuru, İnstant", "time-duration": "Saat Hesaplama & Mesai Süresi", "brick-wall": "Tuğla & Bims Hesaplama (Harç Dahil)", "plaster-screed": "Sıva & Şap Hesaplama", "slope-converter": "Eğim Hesaplama: Derece, Yüzde, Oran"
   },
-  "slugs": { "mortgage": "konut-kredisi-hesaplama", "about": "hakkimizda", "privacy": "gizlilik" },
+  "slugs": { "mortgage": "konut-kredisi-hesaplama", "about": "hakkimizda", "privacy": "gizlilik", "contact": "iletisim", "terms": "kullanim-kosullari", "disclaimer": "sorumluluk-reddi" },
   "home": {
     "badges": ["%100 tarayıcıda", "Çevrimdışı çalışır", "6 dil"],
     "title": "CalcuDay – Ücretsiz Mühendislik, Finans ve Yapay Zekâ Hesaplayıcıları",

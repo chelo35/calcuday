@@ -1,0 +1,14 @@
+# Common legal-page aliases → canonical pages (301)
+/contact-us/ /contact/ 301
+/contact-us /contact/ 301
+/privacy-policy/ /privacy/ 301
+/privacy-policy /privacy/ 301
+/terms-of-use/ /terms/ 301
+/terms-of-use /terms/ 301
+/terms-of-service/ /terms/ 301
+/terms-of-service /terms/ 301
+/about-us/ /about/ 301
+/about-us /about/ 301
+/tr/gizlilik-politikasi/ /tr/gizlilik/ 301
+/tr/hakkinda/ /tr/hakkimizda/ 301
+/tr/kullanim-sartlari/ /tr/kullanim-kosullari/ 301

@@ -3,7 +3,7 @@
   "email": "contact@calcuday.com",
   "langs": ["en", "de", "fr", "es", "pt", "tr"],
   "defaultLang": "en",
-  "ads": { "enabled": false, "client": "", "slotLeft": "", "slotRight": "" },
+  "ads": { "enabled": false, "client": "ca-pub-7599292094538464", "slotLeft": "", "slotRight": "" },
   "categories": [
     { "id": "finance", "icon": "coins", "tools": ["mortgage", "rent-vs-buy", "compound-interest", "debt-payoff", "salary-net", "inflation", "overtime-pay", "loan-prepayment", "savings-goal"] },
     { "id": "ai", "icon": "chip", "tools": ["llm-token-cost", "gpu-vram", "video-bitrate", "saas-metrics"] },

@@ -16,7 +16,7 @@
     "invalid": "Please check the highlighted values.",
     "disclaimer": "Results are estimates for planning only and are not financial, legal or engineering advice.",
     "ad": "Advertisement", "footerTag": "Free calculators that run 100% in your browser. Nothing you type leaves your device.",
-    "about": "About & contact", "privacy": "Privacy & terms", "contact": "Contact",
+    "about": "About", "privacy": "Privacy policy", "contact": "Contact", "terms": "Terms of use", "legalDisclaimer": "Disclaimer",
     "notFoundTitle": "Page not found", "notFoundText": "This page doesn’t exist or has moved. Try the search above or go back home.", "backHome": "Back to home",
     "offline": "You are offline. Calculators you opened before still work.", "skip": "Skip to content"
   },
@@ -33,7 +33,7 @@
     "statistics": "Standard Deviation & Confidence Interval", "gpa": "GPA & Final Grade Target Calculator", "workdays": "Business Days Between Two Dates", "dough-hydration": "Bread & Pizza Dough Hydration Calculator", "recipe-scaler": "Recipe & Serving Scaler",
     "overtime-pay": "Overtime Pay Calculator", "loan-prepayment": "Loan Early Repayment & Penalty Calculator", "savings-goal": "Savings Goal Calculator", "yeast-converter": "Yeast Converter: Fresh, Dry & Instant", "time-duration": "Hours Calculator & Timesheet", "brick-wall": "Brick & Block Calculator with Mortar", "plaster-screed": "Plaster, Render & Screed Calculator", "slope-converter": "Slope Calculator: Degrees, Percent & Ratio"
   },
-  "slugs": { "mortgage": "mortgage-calculator", "about": "about", "privacy": "privacy" },
+  "slugs": { "mortgage": "mortgage-calculator", "about": "about", "privacy": "privacy", "contact": "contact", "terms": "terms", "disclaimer": "disclaimer" },
   "home": {
     "badges": ["Runs 100% in your browser", "Works offline", "6 languages"],
     "title": "CalcuDay – Free Engineering, Finance & AI Calculators",

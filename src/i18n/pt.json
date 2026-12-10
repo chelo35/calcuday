@@ -16,7 +16,7 @@
     "invalid": "Confira os valores destacados.",
     "disclaimer": "Os resultados são estimativas para planejamento e não substituem orientação financeira, jurídica ou de engenharia.",
     "ad": "Publicidade", "footerTag": "Calculadoras gratuitas que rodam 100% no seu navegador. Nada do que você digita sai do seu aparelho.",
-    "about": "Sobre e contato", "privacy": "Privacidade e termos", "contact": "Contato",
+    "about": "Sobre", "privacy": "Política de privacidade", "contact": "Contato", "terms": "Termos de uso", "legalDisclaimer": "Isenção de responsabilidade",
     "notFoundTitle": "Página não encontrada", "notFoundText": "Esta página não existe ou mudou de endereço. Use a busca acima ou volte ao início.", "backHome": "Voltar ao início",
     "offline": "Você está offline. As calculadoras abertas antes continuam funcionando.", "skip": "Pular para o conteúdo"
   },
@@ -33,7 +33,7 @@
     "statistics": "Desvio padrão e intervalo de confiança", "gpa": "Média de notas e nota necessária na prova final", "workdays": "Dias úteis entre duas datas", "dough-hydration": "Hidratação de massa de pão e pizza", "recipe-scaler": "Ajustar receita e porções",
     "overtime-pay": "Calculadora de horas extras", "loan-prepayment": "Simulador de amortização antecipada", "savings-goal": "Calculadora de meta de poupança", "yeast-converter": "Conversor de fermento fresco e seco", "time-duration": "Calculadora de horas trabalhadas", "brick-wall": "Calculadora de tijolos e blocos com argamassa", "plaster-screed": "Calculadora de reboco e contrapiso", "slope-converter": "Calculadora de inclinação: graus e porcentagem"
   },
-  "slugs": { "mortgage": "simulador-financiamento-imobiliario", "about": "sobre", "privacy": "privacidade" },
+  "slugs": { "mortgage": "simulador-financiamento-imobiliario", "about": "sobre", "privacy": "privacidade", "contact": "contato", "terms": "termos-de-uso", "disclaimer": "isencao-de-responsabilidade" },
   "home": {
     "badges": ["100% no navegador", "Funciona offline", "6 idiomas"],
     "title": "CalcuDay – Calculadoras grátis de engenharia, finanças e IA",

@@ -16,7 +16,7 @@
     "invalid": "Veuillez vérifier les valeurs signalées.",
     "disclaimer": "Les résultats sont des estimations à titre indicatif et ne constituent pas un conseil financier, juridique ou technique.",
     "ad": "Publicité", "footerTag": "Des calculateurs gratuits qui tournent à 100 % dans votre navigateur. Rien de ce que vous saisissez ne quitte votre appareil.",
-    "about": "À propos & contact", "privacy": "Confidentialité & conditions", "contact": "Contact",
+    "about": "À propos", "privacy": "Politique de confidentialité", "contact": "Contact", "terms": "Conditions d’utilisation", "legalDisclaimer": "Avertissement",
     "notFoundTitle": "Page introuvable", "notFoundText": "Cette page n’existe pas ou a été déplacée. Utilisez la recherche ci-dessus ou revenez à l’accueil.", "backHome": "Retour à l’accueil",
     "offline": "Vous êtes hors ligne. Les calculateurs déjà ouverts fonctionnent toujours.", "skip": "Aller au contenu"
   },
@@ -33,7 +33,7 @@
     "statistics": "Écart type & intervalle de confiance", "gpa": "Moyenne & note visée à l’examen", "workdays": "Jours ouvrés entre deux dates", "dough-hydration": "Hydratation de pâte à pain & pizza", "recipe-scaler": "Adapter une recette aux portions",
     "overtime-pay": "Calcul des heures supplémentaires", "loan-prepayment": "Simulateur de remboursement anticipé", "savings-goal": "Calculateur d'objectif d'épargne", "yeast-converter": "Convertisseur de levure fraîche et sèche", "time-duration": "Calcul d'heures de travail", "brick-wall": "Calcul briques et parpaings avec mortier", "plaster-screed": "Calcul enduit, mortier et chape", "slope-converter": "Calcul de pente : degrés, % et ratio"
   },
-  "slugs": { "mortgage": "simulateur-pret-immobilier", "about": "a-propos", "privacy": "confidentialite" },
+  "slugs": { "mortgage": "simulateur-pret-immobilier", "about": "a-propos", "privacy": "confidentialite", "contact": "contact", "terms": "conditions-utilisation", "disclaimer": "avertissement" },
   "home": {
     "badges": ["100 % dans le navigateur", "Fonctionne hors ligne", "6 langues"],
     "title": "CalcuDay – Calculateurs gratuits : ingénierie, finance & IA",
