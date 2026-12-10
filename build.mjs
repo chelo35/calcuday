@@ -21,6 +21,7 @@ for (const l of site.langs) for (const c of site.categories) L[l].slugs[`cat-${c
 const APPCAT = { finance: 'FinanceApplication', ai: 'DeveloperApplication', energy: 'UtilitiesApplication', build: 'UtilitiesApplication', edu: 'EducationalApplication' };
 const LIVE = fs.readdirSync(path.join(SRC, 'tools')).filter((f) => f.endsWith('.js')).map((f) => f.slice(0, -3));
 const TOOLS = Object.fromEntries(LIVE.map((id) => [id, require(`./src/tools/${id}.js`)]));
+const LEGAL = ['about', 'contact', 'privacy', 'terms', 'disclaimer']; // trust pages, linked from every footer
 const catOf = (id) => site.categories.find((c) => c.tools.includes(id));
 const esc = Core.esc;
 
@@ -133,7 +134,8 @@ function head(lang, { title, description, path: p, alternates, jsonld = [], og =
 <script>(function(){try{var t=localStorage.getItem('cd:theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);if(t==='dark')document.querySelector('meta[name=theme-color]').content='#070B20'}catch(e){}})()</script>
 <link rel="stylesheet" href="/assets/styles.css?v=${V}">
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
-${site.ads.enabled && site.ads.client ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.ads.client}" crossorigin="anonymous"></script>` : ''}
+${site.ads.client ? `<meta name="google-adsense-account" content="${site.ads.client}">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.ads.client}" crossorigin="anonymous"></script>` : ''}
 </head>`;
 }
 
@@ -199,7 +201,8 @@ ${site.categories.map((c) => `<a class="nc" href="${url(lang, `cat-${c.id}`)}"${
 </div></header>`;
 }
 
-const adRail = (side, lang) => `<aside class="ad-rail ad-${side}" aria-label="${esc(L[lang].ui.ad)}"${site.ads.enabled ? '' : ' hidden'}><div>${site.ads.enabled ? `<span class="ad-label">${esc(L[lang].ui.ad)}</span><ins class="adsbygoogle" style="display:block;width:160px;height:600px" data-ad-client="${site.ads.client}" data-ad-slot="${side === 'l' ? site.ads.slotLeft : site.ads.slotRight}"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script>` : ''}</div></aside>`;
+// Manual 160x600 rails only when ads.enabled; until then nothing is rendered (Auto ads places ads after approval)
+const adRail = (side, lang) => !site.ads.enabled ? '' : `<aside class="ad-rail ad-${side}" aria-label="${esc(L[lang].ui.ad)}"${site.ads.enabled ? '' : ' hidden'}><div>${site.ads.enabled ? `<span class="ad-label">${esc(L[lang].ui.ad)}</span><ins class="adsbygoogle" style="display:block;width:160px;height:600px" data-ad-client="${site.ads.client}" data-ad-slot="${side === 'l' ? site.ads.slotLeft : site.ads.slotRight}"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({})</script>` : ''}</div></aside>`;
 
 function footer(lang) {
   const t = L[lang], u = t.ui, n = N[lang];
@@ -207,7 +210,7 @@ function footer(lang) {
 <div><a class="brand" href="${base(lang)}">${I.logo}<span>CalcuDay</span></a><p>${esc(u.footerTag)}</p></div>
 <nav aria-label="${esc(n.allTools)}"><h4>${esc(n.allTools)}</h4><a href="${base(lang)}#all">${esc(n.allCalcs)}</a>${POP.slice(0, 4).map((id) => `<a href="${url(lang, id)}">${esc(t.tools[id])}</a>`).join('')}<a href="${base(lang)}#favorites">${esc(n.favs)}</a></nav>
 <nav aria-label="${esc(u.categories)}"><h4>${esc(u.categories)}</h4>${site.categories.map((c) => `<a href="${url(lang, `cat-${c.id}`)}">${esc(t.cats[c.id])}</a>`).join('')}</nav>
-<nav aria-label="CalcuDay"><h4>CalcuDay</h4><a href="${url(lang, 'about')}">${esc(u.about)}</a><a href="${url(lang, 'privacy')}">${esc(u.privacy)}</a><a href="mailto:${site.email}">${site.email}</a></nav>
+<nav aria-label="CalcuDay"><h4>CalcuDay</h4>${LEGAL.map((k) => `<a href="${url(lang, k)}">${esc(k === 'disclaimer' ? u.legalDisclaimer : u[k])}</a>`).join('')}<!--email_off--><a href="mailto:${site.email}">${site.email}</a><!--email_on--></nav>
 </div><div class="wrap"><p class="disclaimer">© ${new Date().getFullYear()} CalcuDay · ${esc(u.disclaimer)}</p></div></footer>
 <nav class="mbar" aria-label="${esc(n.more)}">
 <a href="${base(lang)}">${I.home}<span>${esc(u.home)}</span></a>
@@ -393,11 +396,11 @@ for (const c of site.categories) {
 }
 
 // ---------- legal ----------
-for (const key of ['about', 'privacy']) {
+for (const key of LEGAL) {
   const alternates = altFor(key);
   for (const lang of site.langs) {
     const doc = loadDoc(lang, key);
-    const html = `<article class="card prose" style="padding:24px"><h1>${esc(doc.meta.h1)}</h1>${md(doc.body.replace(/\{email\}/g, site.email))}</article>`;
+    const html = `<!--email_off--><article class="card prose" style="padding:24px"><h1>${esc(doc.meta.h1)}</h1>${md(doc.body.replace(/\{email\}/g, site.email))}</article><!--email_on-->`;
     write(url(lang, key), page(lang, { title: doc.meta.title, description: doc.meta.description, path: url(lang, key), alternates, jsonld: [orgLd] }, html));
     pages.push({ alternates, pri: '0.3' });
   }

@@ -13,6 +13,9 @@ const urls = walk(DIST).map((u) => u.replace('//', '/')).concat(['/does-not-exis
 const VPS = { mobile: { width: 390, height: 844 }, desktop: { width: 1440, height: 900 } };
 const srv = await serve(4173); const B = 'http://localhost:4173';
 const browser = await chromium.launch();
+// Tests run offline: answer third-party ad requests (AdSense loader) with an empty script so they never hit the network.
+const _newContext = browser.newContext.bind(browser);
+browser.newContext = async (o) => { const c = await _newContext(o); await c.route(/googlesyndication\.com|doubleclick\.net|fundingchoicesmessages\.google\.com/, (r) => r.fulfill({ status: 200, contentType: 'application/javascript', body: '' })); return c; };
 let fails = 0; const log = (ok, msg) => { if (!ok) fails++; console.log(`${ok ? '✓' : '✗'} ${msg}`); };
 for (const [vn, vp] of Object.entries(VPS)) {
   const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 1 });

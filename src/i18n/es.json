@@ -16,7 +16,7 @@
     "invalid": "Revisa los valores marcados.",
     "disclaimer": "Los resultados son estimaciones orientativas y no constituyen asesoramiento financiero, legal ni técnico.",
     "ad": "Publicidad", "footerTag": "Calculadoras gratuitas que funcionan al 100 % en tu navegador. Nada de lo que escribes sale de tu dispositivo.",
-    "about": "Quiénes somos y contacto", "privacy": "Privacidad y condiciones", "contact": "Contacto",
+    "about": "Quiénes somos", "privacy": "Política de privacidad", "contact": "Contacto", "terms": "Términos de uso", "legalDisclaimer": "Descargo de responsabilidad",
     "notFoundTitle": "Página no encontrada", "notFoundText": "Esta página no existe o se ha movido. Usa el buscador de arriba o vuelve al inicio.", "backHome": "Volver al inicio",
     "offline": "Estás sin conexión. Las calculadoras que ya abriste siguen funcionando.", "skip": "Saltar al contenido"
   },
@@ -33,7 +33,7 @@
     "statistics": "Desviación estándar e intervalo de confianza", "gpa": "Nota media y nota necesaria en el final", "workdays": "Días laborables entre dos fechas", "dough-hydration": "Hidratación de masa de pan y pizza", "recipe-scaler": "Escalar recetas y raciones",
     "overtime-pay": "Calculadora de horas extra", "loan-prepayment": "Calculadora de amortización anticipada", "savings-goal": "Calculadora de meta de ahorro", "yeast-converter": "Conversor de levadura fresca y seca", "time-duration": "Calculadora de horas trabajadas", "brick-wall": "Calculadora de ladrillos y bloques con mortero", "plaster-screed": "Calculadora de enfoscado, mortero y solera", "slope-converter": "Calculadora de pendiente: grados y porcentaje"
   },
-  "slugs": { "mortgage": "calculadora-hipoteca", "about": "quienes-somos", "privacy": "privacidad" },
+  "slugs": { "mortgage": "calculadora-hipoteca", "about": "quienes-somos", "privacy": "privacidad", "contact": "contacto", "terms": "terminos-de-uso", "disclaimer": "descargo-de-responsabilidad" },
   "home": {
     "badges": ["100 % en tu navegador", "Funciona sin conexión", "6 idiomas"],
     "title": "CalcuDay – Calculadoras gratis de ingeniería, finanzas e IA",

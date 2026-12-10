@@ -16,7 +16,7 @@
     "invalid": "Bitte prüfen Sie die markierten Werte.",
     "disclaimer": "Alle Ergebnisse sind Schätzungen zur Planung und keine Finanz-, Rechts- oder Ingenieurberatung.",
     "ad": "Anzeige", "footerTag": "Kostenlose Rechner, die zu 100 % im Browser laufen. Ihre Eingaben verlassen nie Ihr Gerät.",
-    "about": "Über uns & Kontakt", "privacy": "Datenschutz & Nutzung", "contact": "Kontakt",
+    "about": "Über uns", "privacy": "Datenschutz", "contact": "Kontakt", "terms": "Nutzungsbedingungen", "legalDisclaimer": "Haftungsausschluss",
     "notFoundTitle": "Seite nicht gefunden", "notFoundText": "Diese Seite gibt es nicht oder sie wurde verschoben. Nutzen Sie die Suche oben oder gehen Sie zur Startseite.", "backHome": "Zur Startseite",
     "offline": "Sie sind offline. Bereits geöffnete Rechner funktionieren weiter.", "skip": "Zum Inhalt springen"
   },
@@ -33,7 +33,7 @@
     "statistics": "Standardabweichung & Konfidenzintervall", "gpa": "Notendurchschnitt & Zielnote", "workdays": "Arbeitstage zwischen zwei Daten", "dough-hydration": "Brot- & Pizzateig Hydration", "recipe-scaler": "Rezept & Portionen umrechnen",
     "overtime-pay": "Überstunden-Rechner mit Zuschlägen", "loan-prepayment": "Sondertilgung & Vorfälligkeitsentschädigung", "savings-goal": "Sparziel-Rechner", "yeast-converter": "Hefe-Umrechner: Frisch- & Trockenhefe", "time-duration": "Stundenrechner & Arbeitszeit", "brick-wall": "Mauerstein- & Ziegelrechner mit Mörtel", "plaster-screed": "Putz- & Estrich-Rechner", "slope-converter": "Gefälle-Rechner: Grad, Prozent & Verhältnis"
   },
-  "slugs": { "mortgage": "tilgungsrechner-sondertilgung", "about": "ueber-uns", "privacy": "datenschutz" },
+  "slugs": { "mortgage": "tilgungsrechner-sondertilgung", "about": "ueber-uns", "privacy": "datenschutz", "contact": "kontakt", "terms": "nutzungsbedingungen", "disclaimer": "haftungsausschluss" },
   "home": {
     "badges": ["100 % im Browser", "Funktioniert offline", "6 Sprachen"],
     "title": "CalcuDay – Kostenlose Rechner für Technik, Finanzen & KI",
