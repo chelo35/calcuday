@@ -135,6 +135,8 @@ function head(lang, { title, description, path: p, alternates, jsonld = [], og =
 <link rel="stylesheet" href="/assets/styles.css?v=${V}">
 ${home ? '<link rel="preload" as="image" href="/img/robot.webp" fetchpriority="high">' : ''}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
+${site.ga4 ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${site.ga4}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${site.ga4}');</script>` : ''}
 ${site.ads.client ? `<meta name="google-adsense-account" content="${site.ads.client}">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.ads.client}" crossorigin="anonymous"></script>` : ''}
 </head>`;
