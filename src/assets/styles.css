@@ -171,7 +171,7 @@ h3{font-size:1.05rem;margin:0 0 6px}
 .benefits{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;padding:0;margin:0;font-size:.85rem;font-weight:600}
 .benefits li{display:flex;align-items:center;gap:5px}
 .benefits svg{width:15px;height:15px;color:var(--blue)}
-.robot{width:100%;height:auto;max-height:380px;object-fit:contain;animation:float 5s ease-in-out infinite}
+.robot{width:100%;height:auto;max-height:380px;aspect-ratio:720/480;object-fit:contain;animation:float 5s ease-in-out infinite;will-change:transform}
 @keyframes float{50%{transform:translateY(-8px)}}
 .why{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .why .card{padding:20px}
@@ -426,7 +426,7 @@ article.prose{max-width:860px}
   body{padding-bottom:70px}
   main{padding-top:12px}
   .hero{display:flex;flex-direction:column-reverse;text-align:center;min-height:0;padding:0}
-  .hero .robot{max-height:220px;width:auto;max-width:100%;margin:0 auto -4px}
+  .hero .robot{height:220px;max-height:220px;width:auto;aspect-ratio:720/480;max-width:100%;margin:0 auto -4px}
   .hero h1{font-size:2.5rem}
   .hero .lead{margin:0 auto}
   .hero-s{margin:16px auto 12px}

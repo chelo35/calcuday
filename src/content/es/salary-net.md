@@ -1,6 +1,6 @@
 ---
-title: Calculadora de sueldo neto – bruto a neto, por hora y subida | CalcuDay
-description: Pasa tu sueldo bruto a neto al mes, a la semana, al día y por hora. Retención de IRPF y Seguridad Social editables, plantillas por país y efecto real de una subida.
+title: Calculadora Sueldo Neto: Bruto a Neto y Subida | CalcuDay
+description: Calcula tu sueldo bruto a neto al mes, semana y por hora. Plantilla España editable (IRPF y Seguridad Social) y efecto real de una subida salarial.
 h1: Calculadora de sueldo bruto a neto y subida salarial
 lead: Descubre cuánto te ingresan de verdad cada mes, cuánto vale tu hora de trabajo después de retenciones y qué parte de una subida acaba en tu bolsillo.
 ---

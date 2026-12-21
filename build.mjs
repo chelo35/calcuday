@@ -114,7 +114,7 @@ const I = {
 };
 
 // ---------- layout ----------
-function head(lang, { title, description, path: p, alternates, jsonld = [], og = `/og/${lang}.png` }) {
+function head(lang, { title, description, path: p, alternates, jsonld = [], og = `/og/${lang}.png`, home = false }) {
   const t = L[lang];
   const alt = alternates ? site.langs.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(alternates[l])}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${abs(alternates[site.defaultLang])}">` : '';
   return `<!doctype html>
@@ -133,6 +133,7 @@ function head(lang, { title, description, path: p, alternates, jsonld = [], og =
 <link rel="manifest" href="/manifest.webmanifest">
 <script>(function(){try{var t=localStorage.getItem('cd:theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);if(t==='dark')document.querySelector('meta[name=theme-color]').content='#070B20'}catch(e){}})()</script>
 <link rel="stylesheet" href="/assets/styles.css?v=${V}">
+${home ? '<link rel="preload" as="image" href="/img/robot.webp" fetchpriority="high">' : ''}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 ${site.ads.client ? `<meta name="google-adsense-account" content="${site.ads.client}">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.ads.client}" crossorigin="anonymous"></script>` : ''}
