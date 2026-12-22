@@ -1,6 +1,6 @@
 ---
-title: Calculadora de média ponderada (CR) e nota da prova final | CalcuDay
-description: Calcule sua média ponderada por créditos (coeficiente de rendimento) e quanto precisa tirar na prova final para passar ou atingir a média desejada, em escala de 0 a 10, 0 a 100 ou GPA.
+title: Calculadora de Média Ponderada e Prova Final | CalcuDay
+description: Calcule sua média ponderada online (CR) e quanto você precisa tirar na prova final para passar. Pesos em créditos ou %, escalas 0–10, 0–100 e GPA.
 h1: Média ponderada e nota necessária na prova final
 lead: Como está meu CR e quanto preciso tirar na final? Informe suas disciplinas com os créditos e a média parcial da matéria para ver as duas respostas de uma vez.
 ---
@@ -41,3 +41,6 @@ Funciona. Escolha a escala 0 a 100 e digite as notas como estão.
 
 ### E se a nota necessária for maior que 10?
 Com essa prova não dá mais para chegar à meta. Foque em passar e verifique a recuperação.
+
+### Como calcular a média ponderada por porcentagem?
+Use a porcentagem como peso no campo de créditos (por exemplo, 20, 30 e 50 em vez de 0,2, 0,3 e 0,5). A fórmula divide pela soma total dos pesos, então o resultado é exatamente o mesmo.
