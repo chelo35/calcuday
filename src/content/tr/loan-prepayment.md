@@ -1,6 +1,6 @@
 ---
-title: Kredi Erken Kapama ve Ara Ödeme Hesaplama – Faiz Kazancı | CalcuDay
-description: Konut, taşıt ya da ihtiyaç kredisine ara ödeme yaptığınızda ne kadar faiz kazanacağınızı, erken ödeme ücretini, vadenin ne kadar kısalacağını ve paranın yatırımda daha çok kazandırıp kazandırmayacağını hesaplayın.
+title: Kredi Erken Kapama & Ara Ödeme Hesaplama | CalcuDay
+description: Konut, taşıt ve ihtiyaç kredisinde ara ödeme veya erken kapama faiz kazancını, vade kısaltma etkisini ve yatırım karşılaştırmasını hemen hesaplayın.
 h1: Kredi Erken Kapama ve Ara Ödeme Hesaplama
 lead: Krediye yapılan ara ödeme, kredi faizi kadar risksiz bir getiri sağlar. Banka ücret alabilir, para yatırımda da değerlendirilebilir. Bu araç üç rakamı yan yana koyar.
 ---
@@ -44,3 +44,6 @@ Evet. Banka ara ödemeden sonra güncel ödeme planını vermek zorundadır. Pla
 
 ### Taşıt kredisinde de geçerli mi?
 Hesap aynıdır. Taşıt ve ihtiyaç kredilerinde erken ödeme ücreti alınmadığı için ücret türünü “Ücret yok” yapın.
+
+### Kredi erken kapama hesaplaması nasıl yapılır?
+Kalan anaparanızdan ödeyeceğiniz ara tutarı düşün; vade kısaltma seçeneğinde eski taksitle yeni anapara eritilir, taksit düşürmede ise kalan vade üzerinden yeni taksit hesaplanır. Aradaki faiz farkından varsa erken ödeme ücretini çıkardığınızda net kazancınız ortaya çıkar.

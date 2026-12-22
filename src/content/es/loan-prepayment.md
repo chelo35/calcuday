@@ -1,6 +1,6 @@
 ---
-title: Calculadora de amortización anticipada – ahorro de intereses y comisión | CalcuDay
-description: Calcula cuánto ahorras en intereses al amortizar parte de tu hipoteca o préstamo, reduciendo plazo o cuota, descontando la comisión por amortización anticipada, y compáralo con invertir ese dinero.
+title: Calculadora Amortización Anticipada Hipoteca | CalcuDay
+description: Calcula cuánto ahorras al amortizar tu hipoteca o préstamo: elige cuota o plazo, resta la comisión y compara amortizar frente a invertir ese dinero.
 h1: Calculadora de amortización anticipada
 lead: Amortizar deuda rinde justo el interés del préstamo, sin riesgo. Pero puede haber comisión y ese dinero también se podría invertir. Aquí ves las tres cifras juntas.
 ---
@@ -38,3 +38,6 @@ Cuando la rentabilidad neta de impuestos supera el interés real del préstamo.
 
 ### ¿Se puede amortizar cualquier importe?
 Depende del contrato. Algunos bancos piden un mínimo por cada amortización parcial.
+
+### ¿Conviene más amortizar hipoteca o invertir el dinero?
+Compara el tipo de interés de tu hipoteca con la rentabilidad neta de impuestos que esperas obtener al invertir. Amortizar ofrece una rentabilidad garantizada igual al interés del préstamo (menos comisiones), por lo que suele compensar si tu tipo es más alto que una inversión segura.
