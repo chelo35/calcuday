@@ -1,6 +1,6 @@
 ---
-title: Video Bitrate & Storage Calculator – File Size, Upload Time | CalcuDay
-description: Turn a video or podcast bitrate into file size per minute and hour, upload time, storage needed over months and monthly delivery traffic. YouTube, streaming, ProRes and MP3 presets.
+title: Video Bitrate & File Size Calculator (4K/1080p) | CalcuDay
+description: Calculate video file size per minute or hour from bitrate, upload time, and storage for 4K, 1080p, H.264, H.265, streaming & ProRes. Free & instant.
 h1: Video & Podcast Bitrate Storage Calculator
 lead: Bitrate decides everything that follows: how big each file is, how long the upload takes, how fast your drive or cloud bucket fills and how much traffic your audience pulls.
 ---
@@ -46,3 +46,6 @@ Divide the file size by its length, or check the encoder settings. Media players
 
 ### Does the upload time include slow-downs?
 No. It assumes your full line speed. Wi-Fi, other devices and server limits often add 10–30%.
+
+### How big is 1 minute or 1 hour of 4K video?
+At a typical YouTube 4K bitrate of 45 Mbps, 1 minute of video is roughly 340 MB and 1 hour is about 20.5 GB (including audio and container overhead). High-efficiency H.265 or AV1 cuts that roughly in half.
