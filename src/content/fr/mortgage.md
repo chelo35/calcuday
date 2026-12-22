@@ -1,6 +1,6 @@
 ---
-title: Simulateur de prêt immobilier et remboursement anticipé | CalcuDay
-description: Calculez votre mensualité, le coût total des intérêts et l’économie réalisée grâce à un remboursement anticipé, partiel ou mensuel. Gratuit, sans inscription.
+title: Simulateur Prêt Immobilier Gratuit (Mensualité) | CalcuDay
+description: Simulation de prêt immobilier gratuite et sans inscription : mensualité, coût total des intérêts et économie en cas de remboursement anticipé rapide.
 h1: Simulateur de prêt immobilier et remboursement anticipé
 lead: Mensualité, coût du crédit et capital restant dû en un coup d’œil, avec la réponse chiffrée à la question : rembourser plus tôt, est-ce rentable ?
 ---
@@ -44,3 +44,6 @@ Avec cette méthode, vous remboursez chaque mois la même part de capital, plus 
 
 ### Pourquoi le tableau de ma banque diffère-t-il légèrement ?
 Les banques appliquent leurs propres règles d’arrondi, une première échéance parfois décalée et, selon les cas, un calcul des intérêts au jour près. Quelques euros d’écart sont donc normaux.
+
+### Comment comparer deux offres de prêt immobilier gratuitement ?
+Saisissez la première offre, cliquez sur « Comparer A et B », puis changez le taux ou la durée pour la deuxième banque. Le simulateur affiche aussitôt l’écart de mensualité et le coût total des intérêts côte à côte, sans inscription.

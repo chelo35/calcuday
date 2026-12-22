@@ -1,6 +1,6 @@
 ---
-title: Recipe Scaler – Change Servings or Pan Size | CalcuDay
-description: Scale a recipe to more or fewer servings or to a different round or rectangular pan, and get every ingredient rounded to cups, tablespoons, teaspoons or grams you can actually measure.
+title: Recipe Scaler & Resize Calculator (Free Online) | CalcuDay
+description: Scale recipes up or down for more servings or a different cake pan size online. Converts ingredients to real cups, tbsp, tsp or grams automatically.
 h1: Recipe & Serving Size Scaler
 lead: Multiplying 1¼ cups by 1.5 at the stove is how pancakes go wrong. Enter the recipe once, choose the new serving count or pan, and read off amounts you can measure.
 ---
@@ -43,3 +43,6 @@ Yes, set the new servings to 1. Very small amounts round to ¼ tsp, so measure p
 
 ### Is the weight total exact?
 It is an estimate: grams count as they are, liquids and spoon or cup measures as water, and pieces like eggs are left out.
+
+### How do I scale up a cake recipe for a larger round pan?
+Switch to round pan mode and enter the old and new diameters (for example, 8 in to 10 in). The calculator uses the area ratio (10² ÷ 8² = 1.56) so your batter keeps the same depth and bakes evenly.

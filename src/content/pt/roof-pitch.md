@@ -1,6 +1,6 @@
 ---
-title: Calculadora de inclinação de telhado, área e telhas | CalcuDay
-description: Converta a inclinação do telhado entre graus e porcentagem, calcule a área real, a altura da cumeeira e o comprimento da água, e estime telhas, manta e cumeeiras.
+title: Calculadora de Inclinação de Telhado em % e m² | CalcuDay
+description: Calcule a inclinação de telhado (1, 2 ou 4 águas), área real, cumeeira e quantidade de telhas online em graus ou porcentagem. Fibrocimento e colonial.
 h1: Inclinação, área e material do telhado
 lead: Telhado inclinado é sempre maior que a planta da casa. Informe a planta e a inclinação e receba a área real e a lista de material para telhado de uma, duas ou quatro águas.
 ---
@@ -45,3 +45,6 @@ Sim. O beiral também é coberto, então soma nas quantidades.
 
 ### Telhado de quatro águas tem mais área?
 Com a mesma inclinação e o mesmo beiral, não: a área é igual. Mudam os espigões, a cumeeira e os cortes.
+
+### Qual a diferença no cálculo de telhado de 1, 2 e 4 águas?
+No telhado de uma água, o desnível da cumeeira é calculado sobre toda a largura; no de duas ou quatro águas, sobre a metade da largura. A área total de cobertura depende apenas da planta com beiral dividida pelo cosseno do ângulo.
