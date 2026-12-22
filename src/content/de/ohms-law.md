@@ -1,6 +1,6 @@
 ---
-title: Ohmsches Gesetz Rechner – Spannung, Strom, Widerstand, Leistung | CalcuDay
-description: Zwei beliebige Größen aus Spannung, Stromstärke, Widerstand und Leistung eingeben und die anderen beiden berechnen. Mit mA-, kΩ- und kW-Anzeige, Schaltskizze und Formelrad.
+title: Ohmsches Gesetz Rechner Online: URI & Watt | CalcuDay
+description: Spannung (V), Strom (A), Widerstand (Ω) und Leistung (W) nach dem ohmschen Gesetz online berechnen. Zwei Werte eingeben – sofort alle 12 Formeln.
 h1: Ohmsches Gesetz, Leistung & Widerstand berechnen
 lead: Vier Größen, zwei Gleichungen: Geben Sie zwei Werte vor und der Rechner liefert den Rest. Dazu sehen Sie, wie viel Strom dieselbe Leistung bei anderen Spannungen bräuchte.
 ---
@@ -42,3 +42,6 @@ Zwei Größen beschreiben den Stromkreis vollständig. Ein dritter Wert wäre en
 
 ### Was ist das Formelrad?
 Eine Übersicht aller zwölf Umstellungen von U, I, R und P. Sie finden sie als Tabelle unter den Diagrammen.
+
+### Wie berechne ich Watt (Leistung) mit dem ohmschen Gesetz?
+Die elektrische Leistung P in Watt ergibt sich aus Spannung mal Strom (P = U × I). Kennen Sie den Widerstand R, gelten ebenso P = I² × R oder P = U² ÷ R.

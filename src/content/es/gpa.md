@@ -1,6 +1,6 @@
 ---
-title: Calculadora de nota media ponderada y nota del examen final | CalcuDay
-description: Calcula tu nota media ponderada por créditos (sobre 10, 20, 100 o GPA) y la nota que necesitas en el examen final para aprobar o llegar a tu objetivo.
+title: Calculadora Nota Media Ponderada & Examen Final | CalcuDay
+description: Calcula tu nota media ponderada por créditos o porcentaje y la nota exacta que necesitas en el examen final para aprobar. Escalas 10, 20, 100 y GPA.
 h1: Nota media ponderada y nota que necesitas en el final
 lead: ¿Cómo va mi media y cuánto tengo que sacar en el final? Introduce tus asignaturas con sus créditos y tu nota de evaluación continua para saberlo al momento.
 ---
@@ -41,3 +41,6 @@ Sí, elige la escala sobre 100 y escribe las notas tal cual.
 
 ### ¿Qué hago si necesito más de un 10?
 Con ese examen ya no llegas al objetivo. Céntrate en aprobar y consulta la convocatoria extraordinaria.
+
+### ¿Cómo calcular la nota media ponderada por porcentaje?
+Introduce el porcentaje de cada prueba o asignatura en la casilla de créditos (por ejemplo, 20, 30 y 50). La fórmula divide entre la suma de los pesos, así que funciona igual para créditos ECTS que para porcentajes.

@@ -1,6 +1,6 @@
 ---
-title: Calculadora de hidratación de masa para pan y pizza | CalcuDay
-description: Calcula harina, agua, sal, levadura, aceite y azúcar en porcentaje panadero para pizza napolitana, pan o focaccia, con levadura fresca, seca o masa madre.
+title: Calculadora de Hidratación de Masa y Pizza | CalcuDay
+description: Calcula el porcentaje de hidratación de masa para pizza napolitana, pan o focaccia. Harina, agua, sal y levadura fresca, seca o masa madre exacta.
 h1: Hidratación de la masa y porcentaje panadero
 lead: En panadería todo se expresa como porcentaje de la harina, por eso la misma fórmula sirve para una pizza o para cuarenta. Indica cuánta masa necesitas y cómo de húmeda la quieres.
 ---
@@ -41,3 +41,6 @@ No, solo cuenta el agua. El aceite ablanda la miga pero no hidrata la harina igu
 
 ### ¿Cómo paso de levadura seca a fresca?
 Multiplica por tres. Un sobre de 5 g de levadura seca equivale a unos 15 g de fresca.
+
+### ¿Cómo calcular el porcentaje de hidratación de una masa de pizza?
+Divide el peso del agua entre el peso de la harina y multiplica por 100. Por ejemplo, 630 g de agua con 1.000 g de harina equivalen a un 63 % de hidratación.
