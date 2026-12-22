@@ -1,6 +1,6 @@
 ---
-title: Sondertilgung Rechner – Zinsersparnis & Vorfälligkeitsentschädigung | CalcuDay
-description: Berechnen Sie, wie viel Zinsen eine Sondertilgung oder vorzeitige Kreditrückzahlung spart, abzüglich Vorfälligkeitsentschädigung, mit kürzerer Laufzeit oder niedrigerer Rate und im Vergleich zur Geldanlage.
+title: Sondertilgung Rechner: Zinsen & Laufzeit | CalcuDay
+description: Zinsersparnis durch Sondertilgung (Baufinanzierung oder Ratenkredit) berechnen – inkl. Vorfälligkeitsentschädigung und Vergleich zur Geldanlage.
 h1: Sondertilgung & Vorfälligkeitsentschädigung
 lead: Eine Sondertilgung bringt eine sichere Rendite in Höhe des Kreditzinses. Kostet sie eine Entschädigung oder bringt eine Anlage mehr? Der Rechner stellt alle drei Zahlen nebeneinander.
 ---
@@ -41,3 +41,6 @@ Bei selbst genutztem Wohneigentum sind die Zinsen nicht absetzbar, die Ersparnis
 
 ### Wie erfahre ich die genaue Entschädigung?
 Die Bank muss sie auf Anfrage berechnen und offenlegen. Vergleichen Sie das Angebot mit dem Ergebnis hier; große Abweichungen lohnen eine Prüfung durch die Verbraucherzentrale.
+
+### Wie hoch ist die Vorfälligkeitsentschädigung bei Immobilienkrediten?
+Sie richtet sich nach dem Zinsverlust der Bank und der Restlaufzeit. Bei Verbraucherkrediten liegt die Obergrenze gesetzlich bei 1 % (bzw. 0,5 % unter 12 Monaten Restlaufzeit). Nach 10 Jahren Zinsbindung ist die Kündigung kostenfrei möglich.

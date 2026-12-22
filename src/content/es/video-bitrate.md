@@ -1,6 +1,6 @@
 ---
-title: Calculadora de bitrate de vídeo y almacenamiento – tamaño y tiempo de subida | CalcuDay
-description: Convierte el bitrate de un vídeo o pódcast en tamaño por minuto y por hora, tiempo de subida, almacenamiento a lo largo de los meses y tráfico mensual. Plantillas de YouTube, directos, ProRes y MP3.
+title: Calculadora Bitrate y Tamaño de Vídeo (4K) | CalcuDay
+description: Convierte el bitrate de un vídeo (4K, 1080p, ProRes) o pódcast en tamaño por minuto/hora, tiempo de subida y almacenamiento necesario. Gratis.
 h1: Bitrate de vídeo y pódcast: almacenamiento
 lead: El bitrate lo decide todo: cuánto pesa cada archivo, cuánto tarda en subir, a qué ritmo se llena tu disco o tu almacenamiento en la nube y cuánto tráfico genera tu audiencia.
 ---
@@ -46,3 +46,6 @@ Divide el tamaño del archivo entre su duración o mira los ajustes del codifica
 
 ### ¿El tiempo de subida contempla cortes o bajadas de velocidad?
 No. Supone la velocidad completa de tu línea. El wifi, otros dispositivos y los límites del servidor suelen añadir un 10–30 %.
+
+### ¿Cuánto ocupa 1 minuto o 1 hora de vídeo en 4K?
+A un bitrate típico de YouTube de 45 Mbps en 4K, 1 minuto ocupa unos 340 MB y 1 hora alrededor de 20,5 GB (con audio y contenedor incluidos). En H.265 o AV1 el tamaño baja casi a la mitad.

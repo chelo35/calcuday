@@ -1,6 +1,6 @@
 ---
-title: Simulateur de remboursement anticipé – intérêts économisés et IRA | CalcuDay
-description: Calculez les intérêts économisés par un remboursement anticipé partiel de prêt immobilier ou de crédit, déduction faite des indemnités (IRA), en réduisant la durée ou la mensualité, et comparez avec un placement.
+title: Simulateur Remboursement Anticipé & IRA | CalcuDay
+description: Calculez les intérêts économisés et les IRA d’un remboursement anticipé partiel (prêt immobilier ou conso). Comparez durée réduite et placement.
 h1: Simulateur de remboursement anticipé
 lead: Rembourser par anticipation rapporte exactement le taux du prêt, sans risque. Mais la banque peut prendre des indemnités et l'argent pourrait être placé. Le simulateur compare les trois.
 ---
@@ -38,3 +38,6 @@ Elles sont limitées à 1 % du montant remboursé (0,5 % si moins d'un an reste)
 
 ### Quand le placement gagne-t-il ?
 Quand son rendement net d'impôt dépasse le taux réel du prêt, assurance comprise.
+
+### Comment sont calculées les IRA en cas de remboursement partiel ?
+En France, pour un prêt immobilier, les indemnités de remboursement anticipé sont plafonnées par la loi au plus bas entre 6 mois d'intérêts sur le capital remboursé et 3 % du capital restant dû avant le remboursement.
