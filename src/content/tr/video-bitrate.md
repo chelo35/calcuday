@@ -1,6 +1,6 @@
 ---
-title: Video Bitrate ve Depolama Hesaplama – Dosya Boyutu, Yükleme Süresi | CalcuDay
-description: Video ya da podcast bit hızını dakika ve saat başına dosya boyutuna, yükleme süresine, aylar içindeki depolama ihtiyacına ve aylık trafiğe çevirin. YouTube, canlı yayın, ProRes ve MP3 şablonları.
+title: Video Boyutu ve Bitrate Hesaplama (4K/1080p) | CalcuDay
+description: Video bitrate değerinden dakika/saat başına dosya boyutunu (4K, 1080p, ProRes), yükleme süresini ve depolama ihtiyacını saniyeler içinde hesaplayın.
 h1: Video & Podcast Bitrate Depolama Hesaplayıcı
 lead: Bit hızı her şeyi belirler: dosyaların ne kadar büyük olacağını, yüklemenin ne kadar süreceğini, diskin ya da bulut alanının ne hızla dolacağını ve izleyicilerin ne kadar trafik çekeceğini.
 ---
@@ -46,3 +46,6 @@ Dosya boyutunu süreye bölün ya da kodlayıcı ayarlarına bakın. VLC gibi oy
 
 ### Yükleme süresine yavaşlamalar dahil mi?
 Hayır. Hattın tam hızını varsayar. Wi-Fi, diğer cihazlar ve sunucu sınırları çoğu zaman %10–30 ekler.
+
+### 1 dakika veya 1 saat 4K video kaç MB / GB yer kaplar?
+Tipik bir YouTube 4K bit hızı olan 45 Mbps’de 1 dakikalık video yaklaşık 340 MB, 1 saatlik video ise yaklaşık 20,5 GB (ses ve kapsayıcı dahil) yer tutar. H.265 veya AV1 kullanırsanız bu boyut yaklaşık yarıya iner.

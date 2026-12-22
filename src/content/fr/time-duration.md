@@ -1,6 +1,6 @@
 ---
-title: Calcul d'heures de travail – durée entre deux heures et feuille d'heures | CalcuDay
-description: Calculez la durée entre deux heures, totalisez une semaine de travail avec pauses et horaires de nuit, convertissez en heures centièmes et calculez les heures supplémentaires et le salaire.
+title: Calcul Heures de Travail avec Pause (Semaine) | CalcuDay
+description: Calculez vos heures de travail par jour et semaine avec pause déduite, heures centièmes, heures sup. (35 h) et salaire brut estimé. Gratuit.
 h1: Calcul d'heures de travail
 lead: Combien d'heures de 8 h 30 à 18 h, pause déjeuner déduite ? Saisissez un horaire par ligne et obtenez le total en heures et minutes, en centièmes, les heures supplémentaires et la paie.
 ---
@@ -38,3 +38,6 @@ Oui. Si la fin est avant le début, l'outil considère que la plage passe minuit
 
 ### Peut-on coller des horaires depuis un tableur ?
 Oui, tant que chaque ligne contient une heure de début et une heure de fin.
+
+### Comment calculer ses heures de travail par semaine avec pause ?
+Saisissez une ligne par jour (par exemple « Lun 08:30 - 17:30 ») et indiquez la durée de votre pause non payée. L'outil additionne automatiquement la semaine, déduit les pauses et convertit le total en heures centièmes.
