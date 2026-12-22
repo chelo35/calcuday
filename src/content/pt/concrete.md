@@ -1,6 +1,6 @@
 ---
-title: Calculadora de concreto – m³, sacos e custo do concreto usinado | CalcuDay
-description: Calcule os metros cúbicos de concreto para laje, pilares redondos e escada, com margem de perda, quantidade de sacos de concreto pronto e comparação com o caminhão betoneira.
+title: Calculadora de Concreto por m³: Laje e Sacos | CalcuDay
+description: Calcule o concreto por m³ para laje, piso, pilares e escada online. Veja quantos sacos de concreto pronto vai usar e compare com concreto usinado.
 h1: Calculadora de volume de concreto e sacos
 lead: Faltar concreto no meio da concretagem deixa uma junta fria; sobrar é dinheiro jogado fora. Informe cada peça da obra uma vez e veja o volume, os sacos e a forma mais barata de comprar.
 ---
@@ -45,3 +45,6 @@ A NBR 6118 pede no mínimo 20 MPa para concreto armado; em residências o mais c
 
 ### O que é a laje da rampa da escada?
 É a placa inclinada que sustenta os degraus. A espessura é medida perpendicular à inclinação, normalmente entre 10 e 15 cm.
+
+### Como calcular m³ de concreto para laje ou piso?
+Multiplique comprimento × largura × espessura em metros (por exemplo, 5 × 4 × 0,10 m = 2,0 m³) e some de 5% a 10% de margem de perda para compensar irregularidades e sobras na betoneira.

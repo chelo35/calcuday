@@ -1,6 +1,6 @@
 ---
-title: Calculadora de horas extra – cuánto se paga la hora extra | CalcuDay
-description: Calcula el precio de tu hora a partir del sueldo mensual o anual y lo que cobras por horas extra, festivos y nocturnidad, con una estimación neta tras IRPF y cotizaciones.
+title: Calculadora de Horas Extras 2026 (España) | CalcuDay
+description: Calcula cuánto se paga la hora extra, festivos y nocturnidad en 2026. Estimación bruta y neta tras IRPF a partir de tu sueldo mensual o anual.
 h1: Calculadora de horas extra
 lead: Las horas extra se pagan por hora, pero el sueldo suele figurar al mes o al año. Introduce el salario, las horas adicionales y los coeficientes de tu convenio y verás lo que valen.
 ---
@@ -38,3 +38,6 @@ No tienen un tipo especial. Al subir la nómina del mes la retención puede aume
 
 ### ¿Es obligatorio hacer horas extra?
 Solo si se pactó en contrato o convenio, y siempre dentro del límite anual.
+
+### ¿Cuántas horas extras se pueden hacer al año en España?
+El máximo legal es de 80 horas extra al año (sin contar las compensadas con descanso ni las de fuerza mayor). En contratos a tiempo parcial se rigen por el límite de horas complementarias.

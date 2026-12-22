@@ -1,6 +1,6 @@
 ---
-title: Calculadora de energia solar – retorno do investimento | CalcuDay
-description: Em quantos anos o sistema fotovoltaico se paga? Calcule a economia em 25 anos e a TIR com consumo simultâneo, créditos de energia injetada, perda de geração e reajuste da tarifa.
+title: Calculadora de Energia Solar: Payback & Retorno | CalcuDay
+description: Calcule o payback da energia solar residencial online, economia em 25 anos e TIR considerando consumo simultâneo, Lei 14.300 e reajuste da tarifa.
 h1: Calculadora de retorno da energia solar
 lead: Painéis no telhado são um investimento de décadas. Veja em que ano o sistema se paga e quanto ele rende até o fim da vida útil.
 ---
@@ -44,3 +44,6 @@ Quem instalou depois de 2023 paga, de forma escalonada, parte da distribuição 
 
 ### Vale financiar?
 Se a parcela for menor que a economia mensal, o sistema se paga sozinho. Inclua os juros no custo instalado para ver o efeito.
+
+### Qual o payback médio da energia solar residencial no Brasil?
+A maioria dos sistemas residenciais no Brasil se paga entre 3,5 e 5,5 anos, variando conforme a tarifa local, a irradiação solar da cidade e a parcela de energia consumida durante o dia.
