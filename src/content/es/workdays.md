@@ -1,6 +1,6 @@
 ---
-title: Calculadora de días hábiles entre dos fechas | CalcuDay
-description: Cuenta los días hábiles entre dos fechas o calcula el vencimiento tras N días hábiles, descontando fines de semana, festivos nacionales de España, vacaciones y horas de trabajo.
+title: Calculadora de Días Hábiles y Laborables 2026 | CalcuDay
+description: Calcula días hábiles y laborables entre dos fechas en 2026 (España) o el vencimiento tras N días, descontando festivos nacionales y vacaciones.
 h1: Días hábiles entre dos fechas
 lead: Plazos de entrega, de un contrato o de un proyecto: un festivo en mitad del calendario cambia la cuenta. Introduce dos fechas y obtén los días laborables exactos.
 ---
@@ -42,3 +42,6 @@ Aquí no se traslada. Si tu comunidad lo pasa al lunes, añádelo como día libr
 
 ### ¿Agosto es hábil a efectos judiciales?
 No para la mayoría de actuaciones judiciales, aunque sí para los plazos administrativos y laborales. Resta los días si lo necesitas.
+
+### ¿Qué diferencia hay entre días hábiles y laborables en España?
+Para trámites administrativos (Ley 39/2015), los días hábiles excluyen sábados, domingos y festivos. En cambio, los días laborables sí incluyen los sábados salvo que tu convenio fije descanso de lunes a viernes.

@@ -1,6 +1,6 @@
 ---
-title: Loan Early Repayment Calculator – Interest Saved vs Prepayment Penalty | CalcuDay
-description: See how much interest a lump-sum prepayment saves on a mortgage, car or personal loan, net of any prepayment penalty, whether to shorten the term or lower the payment, and whether investing the money would earn more.
+title: Early Loan Payoff & Lump-Sum Repayment Calc | CalcuDay
+description: Calculate interest saved from a one-time lump-sum loan prepayment after any penalty. Compare shortening the term vs investing the cash. Free & instant.
 h1: Loan Early Repayment & Penalty Calculator
 lead: Paying down a loan early is a guaranteed return, but some lenders charge a penalty and the cash could also be invested. This calculator puts the three numbers side by side.
 ---
@@ -39,3 +39,6 @@ Most don't. Some loans made before 2014 or non-qualified mortgages do, typically
 
 ### Does prepaying lower my tax deduction?
 If you deduct mortgage interest, less interest means a smaller deduction, so the after-tax saving is somewhat lower.
+
+### Should I make a one-time lump-sum payment or invest the money?
+Compare the loan's interest rate against your expected after-tax investment return. Prepaying gives a guaranteed return equal to the interest rate (minus any penalty), so it usually wins when the loan rate is higher than a safe investment yield.

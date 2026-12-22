@@ -1,6 +1,6 @@
 ---
-title: Photovoltaik-Rechner – Amortisation & Rendite der PV-Anlage | CalcuDay
-description: Wann hat sich Ihre PV-Anlage bezahlt gemacht? Amortisationsjahr, Gewinn nach 25 Jahren und IRR mit Eigenverbrauch, Einspeisevergütung, Degradation und Strompreisanstieg.
+title: Photovoltaik-Rechner: Amortisation & Rendite | CalcuDay
+description: Amortisationszeit Ihrer PV-Anlage online berechnen: 25-Jahres-Gewinn & IRR mit Eigenverbrauch, Speicher, Einspeisevergütung und Strompreisanstieg.
 h1: Photovoltaik-Rechner: Amortisation und Rendite
 lead: Eine Solaranlage auf dem Dach ist eine Investition über Jahrzehnte. Der Rechner zeigt, ab welchem Jahr sie Geld verdient und wie stark der Eigenverbrauch das Ergebnis beeinflusst.
 ---
@@ -44,3 +44,6 @@ Für private Anlagen bis 30 kWp gilt seit 2023 der Nullsteuersatz. Geben Sie als
 
 ### Was passiert nach 20 Jahren Einspeisevergütung?
 Danach gilt ein niedrigerer Marktwert. Wer vorsichtig rechnet, setzt die Vergütung von Anfang an etwas niedriger an.
+
+### Lohnt sich ein Stromspeicher für die Amortisation der PV-Anlage?
+Ein Speicher hebt den Eigenverbrauch deutlich, erhöht aber die Anschaffungskosten. Tragen Sie die Mehrkosten beim Kaufpreis und den höheren Eigenverbrauchsanteil ein, um beide Varianten direkt zu vergleichen.
