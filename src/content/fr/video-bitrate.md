@@ -1,6 +1,6 @@
 ---
-title: Calculateur de débit vidéo et de stockage – taille de fichier, temps d’envoi | CalcuDay
-description: Convertissez le débit d’une vidéo ou d’un podcast en taille par minute et par heure, temps d’envoi, stockage sur plusieurs mois et trafic mensuel. Préréglages YouTube, live, ProRes et MP3.
+title: Calcul Débit Vidéo & Taille de Fichier (4K) | CalcuDay
+description: Calculez la taille d’un fichier vidéo (4K, 1080p, ProRes) ou podcast à partir du débit (bitrate), le temps d’envoi et le stockage nécessaire. Gratuit.
 h1: Débit vidéo & podcast : calcul du stockage
 lead: Le débit (bitrate) commande tout le reste : poids de chaque fichier, durée de l’envoi, vitesse à laquelle se remplit votre disque ou votre stockage cloud et volume de trafic consommé par votre audience.
 ---
@@ -46,3 +46,6 @@ Divisez la taille du fichier par sa durée, ou regardez les réglages de l’enc
 
 ### Le temps d’envoi tient-il compte des ralentissements ?
 Non, il suppose la pleine vitesse de la ligne. Le Wi-Fi, les autres appareils et les limites du serveur ajoutent souvent 10 à 30 %.
+
+### Quel est le poids d’une minute ou d’une heure de vidéo 4K ?
+À un débit YouTube typique de 45 Mb/s en 4K, une minute pèse environ 340 Mo et une heure près de 20,5 Go (audio et conteneur compris). En H.265 ou AV1, comptez presque la moitié.

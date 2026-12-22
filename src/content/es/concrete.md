@@ -1,6 +1,6 @@
 ---
-title: Calculadora de hormigón – m³, sacos y precio del hormigón preparado | CalcuDay
-description: Calcula los metros cúbicos de hormigón de una losa, pilares redondos y una escalera, con margen de desperdicio, número de sacos de hormigón seco y comparación con el camión hormigonera.
+title: Calculadora de Hormigón m³ y Sacos Preparado | CalcuDay
+description: Calcula cuántos m³ de hormigón y sacos de hormigón preparado (25 o 40 kg) necesitas para losa, pilares o escalera, y compáralo con camión hormigonera.
 h1: Calculadora de volumen de hormigón y sacos
 lead: Si pides de menos, te quedas a mitad de hormigonado; si pides de más, pagas por tirarlo. Mide cada elemento una vez y obtén el volumen, los sacos y la opción más barata.
 ---
@@ -44,3 +44,6 @@ Para soleras y escaleras de vivienda suele usarse HA-25. La dirección de obra o
 
 ### ¿Qué es la losa de la zanca?
 Es la losa inclinada que sostiene los peldaños. Su espesor se mide perpendicular a la pendiente, normalmente 12–15 cm.
+
+### ¿Cuántos sacos de hormigón preparado de 25 kg necesito por m³?
+Un saco de 25 kg rinde unos 12 litros de hormigón fresco, por lo que para 1 m³ completo hacen falta alrededor de 84 sacos (o 53 sacos si son de 40 kg), más un 5–10 % de margen.

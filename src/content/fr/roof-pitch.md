@@ -1,6 +1,6 @@
 ---
-title: Calcul de pente de toit, surface de toiture et nombre de tuiles | CalcuDay
-description: Convertissez la pente de toit entre degrés et pourcentage, calculez la surface réelle de toiture, la hauteur au faîtage, la longueur des chevrons et le nombre de tuiles, d’écrans et de faîtières.
+title: Calcul Pente & Surface Toiture (2/4 Pans, %) | CalcuDay
+description: Calculez la pente (en degrés ou %), la surface réelle de toiture en ligne (monopente, 2 ou 4 pans), chevrons et nombre de tuiles en quelques secondes.
 h1: Pente, surface et matériaux de toiture
 lead: Un toit en pente est toujours plus grand que la surface qu’il couvre. Entrez l’emprise du bâtiment et la pente pour obtenir la vraie surface et la liste des matériaux, en deux pans, quatre pans ou monopente.
 ---
@@ -45,3 +45,6 @@ Oui, il est couvert lui aussi et entre donc dans les quantités.
 
 ### Un toit quatre pans est-il plus grand qu’un deux pans ?
 Pas à pente et débord identiques : la surface est la même. Ce sont les arêtiers, le faîtage et les coupes qui changent.
+
+### Comment calculer la surface d’une toiture en ligne avec la pente ?
+Multipliez la longueur par la largeur (en ajoutant les débords de toit) pour obtenir la surface au sol, puis divisez par le cosinus de l’angle de pente. À 35°, une emprise de 99 m² donne 120,9 m² de toiture réelle.
