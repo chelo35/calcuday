@@ -442,3 +442,7 @@ fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'reports', 'build.json'), JSON.stringify({ version: V, pages: pageMap.size * site.langs.length, tools: report }, null, 2));
 console.log(`Built ${pageMap.size * site.langs.length} pages (+404s) · assets v${V}`);
 report.forEach((r) => console.log(`  ${r.lang}/${r.id}: ${r.words} words`));
+
+// Pages without their own Markdown file (home pages, categories, mortgage pages) get their published SEO text here.
+import { applySeoOverrides } from './scripts/apply-seo-overrides.mjs';
+applySeoOverrides(path.join(ROOT, 'dist'), path.join(ROOT, 'seo-overrides.json'));
