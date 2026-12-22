@@ -1,6 +1,6 @@
 ---
-title: Elektrik Tüketimi Hesaplama – Ev Aletleri kWh ve Aylık Fatura | CalcuDay
-description: Ev aletlerinizin watt değerini ve günlük kullanım süresini girin; aylık kWh tüketimini, aylık ve yıllık maliyetini ve faturayı en çok kabartan cihazı görün.
+title: Elektrik Tüketimi ve Fatura Hesaplama 2026 kWh | CalcuDay
+description: 2026 elektrik faturası ve kWh tüketimini hesaplayın. Klima, buzdolabı ve tüm ev aletlerinin watt değerinden günlük, aylık ve yıllık maliyeti görün.
 h1: Ev Aletleri Elektrik Tüketimi ve Aylık Fatura Hesaplama
 lead: Elektrik faturası yalnızca toplamı gösterir. Hangi cihazın ne kadar tükettiğini görün, tasarrufa nereden başlayacağınızı bilin.
 ---
@@ -45,3 +45,6 @@ Girdiğiniz saatler kadar doğrudur. Bir hafta prize takılı bir enerji ölçer
 
 ### Elektrikli şofben veya ısıtıcıyı nasıl eklerim?
 Listedeki kartlardan birine adını, gücünü (örneğin 2.000 W) ve günlük çalışma süresini yazın. Termostatlı cihazlarda gerçek çalışma süresi açık kalma süresinden kısadır; yarısını girmek iyi bir başlangıçtır.
+
+### Klima elektrik tüketimi nasıl hesaplanır?
+Klimanın çektiği ortalama elektrik gücünü (etiketteki BTU değeri değil, watt cinsinden tüketim; örneğin 1.000 W) günlük çalışma saatiyle çarpıp 1.000'e bölün. İnverter klimalar oda soğuyunca düşük güçte çalıştığı için gerçek tüketim etiket değerinin %50–70'i civarında olabilir.

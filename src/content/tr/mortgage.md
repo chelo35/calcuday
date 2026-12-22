@@ -1,6 +1,6 @@
 ---
-title: Konut Kredisi Hesaplama – Erken Ödeme ve Ara Ödeme Simülatörü | CalcuDay
-description: Konut kredisi aylık taksitini, toplam faizi ve ara ödeme ya da erken kapamayla ne kadar tasarruf edeceğinizi aylık faiz oranıyla hesaplayın. Ücretsiz.
+title: Konut Kredisi Hesaplama 2026: Faiz & Ara Ödeme | CalcuDay
+description: 2026 konut kredisi aylık taksitini kendi faiz oranınızı girerek hesaplayın. Ara ödeme, erken kapama tasarrufu ve iki banka karşılaştırması. Ücretsiz.
 h1: Konut Kredisi Hesaplama ve Erken Ödeme Simülatörü
 lead: Aylık taksidi, vade sonunda ödeyeceğiniz toplam faizi ve yapacağınız ara ödemenin krediyi kaç ay kısaltacağını tek ekranda görün.
 ---
@@ -46,3 +46,6 @@ Bankalar yuvarlama kurallarını, ilk taksit tarihine göre gün hesabını ve m
 
 ### Para birimi olarak döviz seçebilir miyim?
 Evet, para birimi listesinden seçim yapabilirsiniz. Ancak Türkiye'de bireylere döviz cinsinden ya da dövize endeksli konut kredisi kullandırılması yasaktır; bu seçenek yurt dışındaki krediler içindir.
+
+### Faiz oranı girerek iki bankayı nasıl karşılaştırırım?
+İlk bankanın aylık faiz oranını ve vadesini girin, ardından “A ile B'yi karşılaştır” düğmesiyle ikinci bankanın oranını ekleyin. Araç, iki teklifin aylık taksit ve toplam faiz farkını yan yana anında gösterir.

@@ -1,6 +1,6 @@
 ---
-title: Calculadora de salário líquido – bruto para líquido, por hora e aumento | CalcuDay
-description: Converta salário bruto em líquido por mês, semana, dia e hora. Alíquotas de INSS e IR editáveis, modelos por país e o efeito real de um aumento no seu bolso.
+title: Calculadora de Salário Líquido 2026/2027 CLT | CalcuDay
+description: Calcule salário líquido 2026/2027 a partir do bruto (CLT ou PJ). Descontos editáveis de INSS e IR, valor da hora e impacto real de aumento no bolso.
 h1: Calculadora de salário líquido, valor da hora e aumento
 lead: Veja quanto realmente cai na conta, quanto vale sua hora de trabalho depois dos descontos e quanto de um aumento sobra no fim do mês.
 ---
@@ -44,3 +44,6 @@ Sim. Informe o imposto do seu regime (Simples, lucro presumido) como alíquota d
 
 ### Como comparar CLT e PJ?
 Faça a CLT no cenário A, ative «Comparar A e B» e monte o PJ no B. Lembre de somar 13º, férias e FGTS da CLT à comparação.
+
+### Como incluir hora extra no cálculo do salário líquido?
+Some o valor bruto estimado das horas extras do mês ao campo de salário bruto. Como o INSS e o IR incidem sobre o total bruto, a calculadora já mostra quanto realmente sobra no líquido depois dos descontos.
