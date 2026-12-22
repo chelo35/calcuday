@@ -1,6 +1,6 @@
 ---
-title: Savings Goal Calculator – How Much to Save Each Month | CalcuDay
-description: Find the monthly amount you need to save to reach a goal by a set date, counting what you already have, interest, inflation and deposits that rise each year, with a year-by-year plan.
+title: Savings Goal Calculator (With or No Interest) | CalcuDay
+description: Calculate how much to save per month to hit any goal with or without interest, inflation, and yearly raises. Free year-by-year plan, no sign-up required.
 h1: Savings Goal Calculator
 lead: A house deposit, a car, a year off. Pick the target and the date, and the calculator tells you what to put aside every month, and how much of the goal interest will cover.
 ---
@@ -39,3 +39,6 @@ Use today's savings or money market rate for short goals. For ten years or more,
 
 ### Is tax counted?
 No. Enter the return after tax if your interest is taxed, or the full return in a tax-free account.
+
+### How much do I need to save per month for $10,000 in 1 year?
+With no interest, divide $10,000 by 12 to get about **$834 a month** (roughly $192 a week). With a **4.5 %** annual return and deposits at the start of each month, the required amount drops to about **$814 a month**.
