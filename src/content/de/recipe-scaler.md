@@ -1,6 +1,6 @@
 ---
-title: Rezept umrechnen – Portionen & Backform-Größe | CalcuDay
-description: Rezepte auf mehr oder weniger Portionen oder eine andere Springform oder Backform umrechnen. Jede Zutat wird auf messbare Gramm, Milliliter, Ess- oder Teelöffel gerundet.
+title: Rezept umrechnen: Portionen, Springform & Blech | CalcuDay
+description: Rezepte auf mehr Portionen, Springform (z. B. 26 auf 20 cm) oder Backblech umrechnen – jede Zutat sofort in Gramm, Milliliter, EL und TL gerundet.
 h1: Rezept-Umrechner für Portionen und Backformen
 lead: Aus vier Portionen sechs machen oder den Kuchen statt in der 26er- in der 20er-Springform backen? Rezept einmal eingeben und die neuen Mengen ablesen.
 ---
@@ -43,3 +43,6 @@ Wählen Sie die eckige Form und tragen Sie die Blechmaße ein, etwa 40 × 30 cm.
 
 ### Wie genau ist das Gesamtgewicht?
 Es ist eine Schätzung. Flüssigkeiten und Löffel zählen wie Wasser, Stückzutaten wie Eier bleiben außen vor.
+
+### Mit welchem Faktor rechne ich von 26 auf 28 cm um?
+28² ÷ 26² ergibt rund 1,16 – Sie brauchen also etwa 16 % mehr Teig für dieselbe Höhe. Umgekehrt von 26 auf 24 cm ist der Faktor 0,85, von 26 auf 20 cm genau 0,59.

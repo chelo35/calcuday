@@ -1,6 +1,6 @@
 ---
-title: Gross to Net Salary Calculator with Hourly Wage & Raise | CalcuDay
-description: Turn a gross salary into take-home pay per month, week, day and hour. Editable tax and social security rates, country templates and the real net effect of a raise.
+title: Gross to Net Salary Calculator (After Tax) | CalcuDay
+description: Convert gross salary to net take-home pay per year, month, week & hour after tax. Editable rates, country templates & real raise impact. Free & instant.
 h1: Gross to Net Salary & Raise Calculator
 lead: Work out what actually lands in your account, what you earn per hour after deductions, and how much of a pay rise you really keep.
 ---
@@ -44,3 +44,6 @@ Yes. Enter your expected self-employment tax as the social rate and your estimat
 
 ### Does it handle bonuses?
 Add the yearly bonus to the gross salary. Withholding on bonuses can differ, but the year-end tax is based on total income.
+
+### How do I calculate take-home pay after tax from an annual salary?
+Enter your yearly gross pay, subtract social security and your tax-free allowance, then apply your average income tax rate to the remaining taxable amount. Divide the net annual figure by 12 for monthly pay or by 2,080 for a 40-hour workweek hourly rate.

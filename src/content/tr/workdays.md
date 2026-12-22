@@ -1,6 +1,6 @@
 ---
-title: İş Günü Hesaplama – İki Tarih Arası Kaç İş Günü Var? | CalcuDay
-description: İki tarih arasındaki iş günlerini sayın ya da N iş günü sonraki teslim tarihini bulun; hafta sonları, Türkiye'deki resmi tatiller, Ramazan ve Kurban Bayramı ile yıllık izin düşülür.
+title: İş Günü Hesaplama 2026/2027 – İki Tarih Arası | CalcuDay
+description: 2026 ve 2027 için iki tarih arası iş günü ve çalışma günü sayın. Hafta sonu, resmi tatil, Ramazan ve Kurban Bayramı ile yıllık izin otomatik düşülür.
 h1: İki Tarih Arası İş Günü Hesaplayıcı
 lead: Teslim süresi, ihbar süresi ya da proje planı: araya giren bir bayram hesabı bir haftalık kaydırabilir. İki tarih girin, iş günlerini ve çalışma saatlerini anında görün.
 ---
@@ -45,3 +45,6 @@ Diyanet resmi takvimi her yıl yayımlar. 2028 için tarihleri ek izin günü ol
 
 ### Yıllık izin süresini nasıl hesaba katarım?
 Ek izin alanına kullanacağınız gün sayısını yazın. İki tarih arası modunda iş günü sayısından düşülür, teslim modunda ise teslim tarihi o kadar iş günü ileri kayar.
+
+### İş günü ile takvim günü arasındaki fark nedir?
+Takvim günü hafta sonu ve resmi tatiller dahil tüm günleri sayar. İş günü (çalışma günü) ise hafta sonları, hafta içine denk gelen resmi tatiller ve eklediğiniz izinler düşüldükten sonra kalan gün sayısıdır.
