@@ -1,6 +1,6 @@
 ---
-title: Ohm’s Law Calculator – Volts, Amps, Ohms & Watts | CalcuDay
-description: Enter any two of voltage, current, resistance and power to calculate the other two. Results use mA, kΩ and kW automatically, with a circuit sketch and all twelve formulas.
+title: Ohm’s Law Calculator: Volts, Amps, Watts & Ohms | CalcuDay
+description: Calculate voltage, current (amps), resistance (ohms) and power (watts) from any two values. Free Ohm’s law tool with circuit sketch, examples and formulas.
 h1: Ohm’s Law, Power & Resistance Calculator
 lead: Four quantities, two equations. Give the calculator any two values and it finds the rest, then shows how much current the same power would need at other voltages.
 ---
@@ -42,3 +42,6 @@ Two values define the circuit completely. A third would either repeat informatio
 
 ### What is a typical resistance of the human body?
 Roughly 1,000 Ω hand to hand with wet skin. At 230 V that would mean a dangerous 230 mA, which is why residual-current devices trip at 30 mA.
+
+### How do you calculate amps from watts and volts?
+Divide power in watts by voltage in volts: **I = P ÷ V**. For example, a **1,200 W** heater on a **120 V** circuit draws **10 A** (1,200 ÷ 120 = 10). On a **230 V** supply, the same 1,200 W draws about **5.2 A**.
