@@ -1,6 +1,6 @@
 ---
-title: Wire Size Calculator – AWG, mm² & Voltage Drop | CalcuDay
-description: Find the copper or aluminum wire gauge a circuit needs from its current, length and allowed voltage drop. Shows AWG and mm² side by side, ampacity, losses and nearby sizes.
+title: Wire Size & Voltage Drop Calculator (NEC/DC) | CalcuDay
+description: Calculate copper or aluminum wire size (AWG & mm²) and voltage drop for AC, 3-phase, DC & 12V circuits using NEC ampacity limits. Free & instant.
 h1: Wire Size & Voltage Drop Calculator
 lead: A wire must do two jobs: carry the current without overheating and deliver enough voltage at the far end. Long runs are usually decided by voltage drop, not ampacity.
 ---
@@ -48,3 +48,6 @@ Yes. Choose DC and enter the array voltage and current. Low voltages need much t
 
 ### Does this replace the electrical code?
 No. Installation method, ambient temperature and bundling change ampacity. Check local code or an electrician for the final choice.
+
+### How do I size wire for 12V DC circuits?
+Select DC, enter 12 V, your load current and the one-way distance from battery to device, and keep voltage drop at 2–3%. Because current is higher at low voltage, 12V runs need thicker AWG gauge than 120V circuits of the same wattage.

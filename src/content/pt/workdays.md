@@ -1,6 +1,6 @@
 ---
-title: Calculadora de dias úteis entre datas | CalcuDay
-description: Conte os dias úteis entre duas datas ou descubra o prazo final depois de N dias úteis, descontando fins de semana, feriados nacionais do Brasil, folgas e horas de trabalho.
+title: Calculadora de Dias Úteis 2026/2027 e Corridos | CalcuDay
+description: Conte dias úteis e corridos entre duas datas ou calcule o prazo final a partir de uma data, descontando fins de semana e feriados nacionais do Brasil.
 h1: Dias úteis entre duas datas
 lead: Prazo de entrega, de boleto ou de projeto: um feriado no meio do caminho muda a conta. Informe duas datas e veja quantos dias e horas de trabalho existem entre elas.
 ---
@@ -42,3 +42,6 @@ Nacionalmente são pontos facultativos. Muitos estados e cidades os tornam feria
 
 ### Sábado é dia útil?
 Para bancos e boletos, não. Para algumas relações de trabalho, sim; ajuste o fim de semana conforme o caso.
+
+### Como calcular o prazo final a partir de uma data?
+Mude o modo para "prazo final", digite a data inicial e o número de dias úteis. A calculadora pula fins de semana, feriados nacionais do Brasil e as folgas informadas para mostrar a data exata de vencimento.

@@ -1,6 +1,6 @@
 ---
-title: Calculadora de frigorías y BTU para aire acondicionado | CalcuDay
-description: Calcula cuántas frigorías o BTU necesita una habitación según metros cuadrados, altura del techo, orientación, aislamiento y personas, junto con la potencia de calefacción en vatios.
+title: Calculadora de Frigorías por m² y BTU (Aire) | CalcuDay
+description: Calcula las frigorías por m² o m³, BTU y kW que necesita tu aire acondicionado según techo, sol y aislamiento. Equivalencia a vatios y consumo real.
 h1: Calculadora de frigorías y BTU para aire acondicionado
 lead: Un aparato pequeño no enfría la habitación en pleno agosto; uno demasiado grande arranca y para sin parar y deja el ambiente húmedo. Calcula la potencia justa para tu estancia.
 ---
@@ -44,3 +44,6 @@ El rendimiento estacional en frío: cuántos kWh de frío obtienes por cada kWh 
 
 ### ¿Necesito permiso para la unidad exterior?
 En comunidades de vecinos suele hacer falta autorización si se coloca en fachada. Consúltalo antes de instalar.
+
+### ¿Cómo pasar de frigorías a BTU, kW o vatios?
+Multiplica las frigorías por 3,97 para obtener BTU/h, por 1,163 para vatios (W) o divide entre 860 para pasar a kW térmicos. Por ejemplo, un equipo de 3.000 frigorías equivale a unos 11.900 BTU/h o 3,5 kW.
