@@ -1,6 +1,6 @@
 ---
-title: Calculadora de raciones – adaptar recetas y moldes | CalcuDay
-description: Adapta una receta a más o menos raciones o a otro molde o sartén, con todas las cantidades redondeadas a gramos, mililitros, cucharadas o tazas que se pueden medir.
+title: Calculadora de recetas: raciones y moldes gratis | CalcuDay
+description: Calcula raciones, porciones e ingredientes para más o menos personas o adapta una receta a otro molde. Gratis, online y sin regla de tres manual.
 h1: Adaptar una receta a más raciones
 lead: La receta es para cuatro y en casa sois seis. Escríbela una vez, elige las nuevas raciones o el nuevo molde y lee las cantidades listas para medir.
 ---
@@ -41,3 +41,6 @@ Sí, pon 1 en raciones nuevas. Las cantidades mínimas se redondean a ¼ de cuch
 
 ### ¿El peso total es exacto?
 Es aproximado: los líquidos y las cucharadas cuentan como agua, y huevos o piezas no se pesan.
+
+### ¿Cómo hacer la regla de tres para recetas?
+Divide las raciones nuevas entre las originales para obtener el factor (por ejemplo, 6 ÷ 4 = 1,5) y multiplica cada ingrediente por ese número. Si cambias de molde redondo o rectangular, la calculadora aplica la relación de áreas automáticamente para que la masa mantenga la altura.
