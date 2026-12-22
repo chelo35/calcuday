@@ -1,6 +1,6 @@
 ---
-title: Tarif Porsiyon Hesaplama – Kişi Sayısına ve Kalıba Göre | CalcuDay
-description: Tarifi daha fazla ya da daha az kişiye veya farklı bir yuvarlak ya da dikdörtgen kalıba göre ölçekleyin; miktarlar su bardağı, kaşık, gram ve litreye yuvarlanır.
+title: Tarif & Porsiyon Hesaplama: Kişi ve Kek Kalıbı | CalcuDay
+description: Yemek ve kek tariflerini kişi sayısına, 26 cm kelepçeli kalıba veya borcama göre ölçekleyin. Su bardağı, yemek kaşığı, gram ve litreye anında çevirin.
 h1: Tarif ve Porsiyon Ölçekleyici
 lead: Tarif dört kişilik, sofrada altı kişi var. Tarifi bir kez girin, yeni kişi sayısını ya da kalıbı seçin, ölçmeye hazır miktarları okuyun.
 ---
@@ -41,3 +41,6 @@ Hayır. Türk mutfağındaki su bardağı yaklaşık 200 ml, Amerikan tariflerin
 
 ### Toplam ağırlık kesin mi?
 Yaklaşıktır: sıvılar, bardak ve kaşık ölçüleri su gibi sayılır, adetle verilen malzemeler tartıya girmez.
+
+### Kek kalıbı ölçüsü nasıl alınır ve borcama nasıl çevrilir?
+Yuvarlak veya kelepçeli kalıpta içten içe çapı, dikdörtgen borcamda ise iç en ve boyu cetvelle ölçün. Yuvarlak kalıptan farklı boyuta ya da borcama geçerken yeni kalıbın alanını eskisinin alanına bölün; araç bu katsayıyı tüm malzemelere otomatik uygular.

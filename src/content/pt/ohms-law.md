@@ -1,6 +1,6 @@
 ---
-title: Calculadora lei de Ohm – tensão, corrente, resistência e potência | CalcuDay
-description: Digite duas grandezas entre tensão, corrente, resistência e potência e obtenha as outras duas, com prefixos mA, kΩ e kW, desenho do circuito e as 12 fórmulas.
+title: Calculadora Lei de Ohm Online: Tensão & Potência | CalcuDay
+description: Calcule tensão (V), corrente (A), resistência (Ω) e potência (W) pela Lei de Ohm online. Basta informar dois valores para ver as 12 fórmulas na hora.
 h1: Lei de Ohm, potência e resistência
 lead: São quatro grandezas ligadas por duas equações. Basta conhecer duas para descobrir o resto, e ainda ver quanta corrente a mesma potência exigiria em outras tensões.
 ---
@@ -42,3 +42,6 @@ Duas grandezas definem o circuito por inteiro; uma terceira seria repetida ou co
 
 ### O que é a roda da lei de Ohm?
 Um resumo das doze formas de isolar U, I, R e P. Ela está na tabela abaixo dos gráficos.
+
+### Qual é a fórmula da potência na Lei de Ohm?
+A potência elétrica em watts é calculada por P = U × I (tensão vezes corrente). Também pode ser escrita como P = R × I² ou P = U² ÷ R quando você conhece a resistência.

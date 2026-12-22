@@ -1,6 +1,6 @@
 ---
-title: Slope Calculator – Convert Degrees, Percent Grade & Ratio | CalcuDay
-description: Convert any slope between degrees, percent grade, per mille, ratio 1:x, roof pitch x/12 and rise over run, and get the rise and sloped length for a horizontal distance, with a drawing and common reference slopes.
+title: Slope Calculator: Degrees to Percent & Ratio | CalcuDay
+description: Convert slope percentage to degrees, ratio 1:x, gradient & roof pitch x/12. Calculate rise over run and sloped length with visual diagram. Instant.
 h1: Slope Calculator: Degrees, Percent & Ratio
 lead: Ramps are specified as 1:12, roads as percent, roofs as 4/12 and angles in degrees. Enter the slope the way you have it and read it in every other notation.
 ---
@@ -39,3 +39,6 @@ One unit up for every 20 units across: a 5 % grade, or 2.86°.
 
 ### Is a 4/12 roof pitch steep?
 No. 4/12 is 18.4°, a low-to-medium pitch. Above about 9/12 (36.9°) roofers need extra safety gear.
+
+### How do I convert degrees to slope percentage?
+Multiply the tangent of the angle in degrees by 100. For example, a 10° slope is tan(10°) × 100 ≈ 17.6%, while a 45° angle equals a 100% grade.
