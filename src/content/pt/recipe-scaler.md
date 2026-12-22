@@ -1,6 +1,6 @@
 ---
-title: Calculadora de porções – aumentar ou reduzir receitas | CalcuDay
-description: Ajuste qualquer receita para mais ou menos porções ou para outra forma redonda ou retangular, com quantidades arredondadas para xícaras, colheres, gramas e mililitros.
+title: Dobrar, Multiplicar ou Dividir Receita (Porções) | CalcuDay
+description: Calcule como dobrar, multiplicar ou dividir uma receita pela metade (ou ajustar forma redonda/retangular) em xícaras, colheres e gramas. Grátis e sem login.
 h1: Ajustar receita para mais ou menos porções
 lead: A receita rende 8 e você precisa servir 12? Digite a receita uma vez, escolha as novas porções ou a nova forma e leia as quantidades prontas para medir.
 ---
@@ -41,3 +41,6 @@ Pode. Coloque 1 em novas porções. Quantidades muito pequenas são arredondadas
 
 ### O peso total é exato?
 É uma estimativa: líquidos, xícaras e colheres contam como água, e itens por unidade não são pesados.
+
+### Ao dobrar uma receita de bolo, precisa dobrar o fermento?
+Nem sempre. Em bolos maiores, dobrar o fermento pode fazer a massa crescer rápido demais e murchar no meio. Uma regra prática é começar com cerca de 1,5× a 1,75× do fermento original e ajustar sal e especiarias provando a massa antes de assar.
