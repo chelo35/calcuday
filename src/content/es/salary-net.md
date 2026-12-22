@@ -1,5 +1,5 @@
 ---
-title: Calculadora Sueldo Neto 2026 España (12/14 Pagas)|CalcuDay
+title: Calculadora Sueldo Neto 2026 España: 12/14 Pagas | CalcuDay
 description: Calcula tu sueldo bruto a neto en España (2026): mensual, anual y por hora en 12 o 14 pagas. Incluye ejemplo de 30.000 €, IRPF editable y subida salarial.
 h1: Calculadora de sueldo bruto a neto y subida salarial
 lead: Descubre cuánto te ingresan de verdad cada mes, cuánto vale tu hora de trabajo después de retenciones y qué parte de una subida acaba en tu bolsillo.
