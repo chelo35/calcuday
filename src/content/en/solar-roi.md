@@ -1,6 +1,6 @@
 ---
-title: Solar Panel ROI Calculator – Payback Period & 25-Year Savings | CalcuDay
-description: Estimate how many years rooftop solar takes to pay for itself, the 25-year net gain and the internal rate of return, with self-use, export rates, degradation and rising tariffs.
+title: Solar Panel ROI & Payback Period Calculator | CalcuDay
+description: Calculate rooftop solar payback period, 25-year savings, and IRR from system cost, self-use & export rates. Model battery storage & rising tariffs.
 h1: Rooftop Solar Panel ROI Calculator
 lead: Solar panels are a long-term investment. See the year your system breaks even, how much it earns over its lifetime and how the answer changes with self-consumption and export rates.
 ---
@@ -48,3 +48,6 @@ Anything above the interest you would earn on savings is attractive. Many system
 
 ### Does this include net metering?
 Yes. With full net metering, set the export rate equal to your electricity rate.
+
+### What is the average payback period for solar panels?
+Most residential rooftop systems break even in 7 to 12 years depending on local electricity prices, sun yield, incentives, and how much power you consume directly during the day.

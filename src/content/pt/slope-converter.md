@@ -1,6 +1,6 @@
 ---
-title: Calculadora de inclinação – graus em porcentagem e vice-versa | CalcuDay
-description: Converta uma inclinação entre graus, porcentagem, por mil, razão 1:x e altura sobre comprimento, e descubra o desnível e o comprimento inclinado para uma distância horizontal, com desenho.
+title: Calculadora de Inclinação de Telhado: Graus & % | CalcuDay
+description: Converta inclinação e declividade entre graus, porcentagem (%), razão 1:x e por mil online. Calcule desnível e caibro para telhados e rampas.
 h1: Calculadora de inclinação: graus e porcentagem
 lead: Telhados são especificados em porcentagem, rampas em 1 : 12 e ângulos em graus. Digite a inclinação como você a conhece e leia em todas as outras formas.
 ---
@@ -41,3 +41,6 @@ Multiplique a meia largura do telhado pela inclinação. Com 4 m e 30 %, a altur
 
 ### O que é inclinação em por mil?
 Um milímetro de desnível por metro de comprimento. É usada em calhas e ferrovias: 10 ‰ equivalem a 1 %.
+
+### Qual a inclinação ideal para telhado em porcentagem e graus?
+Telhas cerâmicas costumam pedir de 30% a 35% (16,7° a 19,3°), telhas de fibrocimento de 10% a 15% (5,7° a 8,5%) e telhas metálicas a partir de 5% (2,9°). Confirme sempre a especificação do fabricante da telha.

@@ -1,6 +1,6 @@
 ---
-title: AC BTU Calculator – Room Air Conditioner Size & Heating Load | CalcuDay
-description: Find the BTU/h a room needs from its floor area, ceiling height, sun exposure, insulation and occupants. Also shows the heating load in watts and the seasonal cooling bill.
+title: AC BTU Calculator by Room Size (ft² & m²) | CalcuDay
+description: Calculate the exact AC BTU needed for any room size (sq ft or m²) using ceiling height, sun, insulation & occupants. Includes heating load & bill.
 h1: Room AC BTU & Heating Load Calculator
 lead: A unit that is too small runs all afternoon without keeping up; one that is too big cycles on and off and leaves the air clammy. Size it from the room itself, not from a guess at the store.
 ---
@@ -48,3 +48,6 @@ Heaters and heat pumps are usually rated in watts or kilowatts. The calculator a
 
 ### Does a ceiling fan reduce the size I need?
 No, but it lets you set the thermostat about 4 °F higher and feel just as cool, which cuts running costs.
+
+### How do I calculate BTU for a room size in square meters (m²)?
+Switch units to metric and enter the area in m² and ceiling height in meters. As a quick rule of thumb, multiply m² by roughly 215 BTU/h (or 600 BTU/h for hot, sunny rooms with standard 2.4–2.6 m ceilings).
