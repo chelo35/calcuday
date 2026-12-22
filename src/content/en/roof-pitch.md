@@ -1,6 +1,6 @@
 ---
-title: Roof Pitch Calculator – Angle, Roof Area & Shingle Bundles | CalcuDay
-description: Convert roof pitch between x/12, degrees and percent, get the true roof area from the footprint, ridge height and rafter length, and estimate shingle bundles, underlayment and ridge caps.
+title: Roof Pitch & Area Calculator (Degrees & x/12) | CalcuDay
+description: Calculate roof area with pitch and overhang in sq ft or m², convert x/12 to degrees, and estimate shingle bundles, rafters & ridge caps. Instant.
 h1: Roof Pitch, Area & Materials Calculator
 lead: A sloped roof is always bigger than the floor it covers. Enter the building footprint and the pitch to get the true roof area and a material list for gable, hip or shed roofs.
 ---
@@ -49,3 +49,6 @@ Yes. Overhangs are covered too, so they belong in the material count.
 
 ### Why don’t hip and gable roofs differ in area?
 At the same pitch and overhang they cover the same footprint at the same slope. Hips change the edge lengths and cuts, not the surface.
+
+### How do you calculate roof area with pitch and overhang?
+Add twice the overhang to both building length and width to get the plan area, then divide by the cosine of the roof angle. On a 6/12 roof (26.6°), multiply the plan area by roughly 1.118.

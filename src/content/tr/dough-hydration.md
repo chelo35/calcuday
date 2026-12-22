@@ -1,6 +1,6 @@
 ---
-title: Hamur Hidrasyonu Hesaplama – Pizza ve Ekmek Fırıncı Yüzdesi | CalcuDay
-description: Napoli pizzası, baget ya da focaccia için un, su, tuz, maya, yağ ve şeker miktarını fırıncı yüzdesiyle hesaplayın; instant, aktif kuru, yaş maya veya ekşi mayayla.
+title: Hamur Hidrasyon Hesaplama: Pizza & Ekşi Maya | CalcuDay
+description: Pizza, ekmek ve focaccia için fırıncı yüzdesiyle un, su, tuz ve ekşi maya hidrasyonu hesaplayın. Instant, kuru ve yaş maya dönüşümü tek ekranda.
 h1: Pizza ve Ekmek Hamuru Hidrasyon Hesaplayıcı
 lead: Fırıncılar tarifi undan yüzde olarak yazar; böylece aynı formül tek bir pizza için de kırk pizza için de işler. Ne kadar hamur istediğinizi ve ne kadar sulu olacağını söyleyin.
 ---
@@ -44,3 +44,6 @@ Hayır, yalnızca su sayılır. Yağ içi yumuşatır ama unu su gibi nemlendirm
 
 ### Beze ağırlığını nasıl seçerim?
 28–30 cm'lik ev tipi bir pizza için 230–260 g yeterlidir. Daha ince bir taban istiyorsanız aynı ağırlığı daha geniş açın; kalın kenar için 280 g'a kadar çıkabilirsiniz.
+
+### Ekşi maya hidrasyonu hamura nasıl dahil edilir?
+%100 hidrasyonlu (bire bir un-su) ekşi maya kullandığınızda, maya ağırlığının yarısı un, yarısı su olarak toplam hidrasyona eklenir. Ekşi maya bölümüne oranı girerek ana un ve su miktarını otomatik dengeleyebilirsiniz.

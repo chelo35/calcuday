@@ -1,6 +1,6 @@
 ---
-title: Convertir une recette selon le nombre de personnes ou le moule | CalcuDay
-description: Adaptez une recette à plus ou moins de personnes, ou à un moule rond ou rectangulaire d'une autre taille, avec des quantités arrondies en grammes, cuillères ou tasses.
+title: Convertir une Recette: Personnes & Moule | CalcuDay
+description: Conversion de recette selon le nombre de personnes ou la taille du moule (rond ou rectangulaire). Quantités arrondies en grammes, cl et cuillères.
 h1: Adapter une recette au nombre de personnes
 lead: Une recette pour quatre et six invités à table ? Saisissez la recette une fois et lisez les nouvelles quantités, arrondies à ce que l'on peut vraiment mesurer.
 ---
@@ -41,3 +41,6 @@ Calculez la surface de chacun (π × r² pour le rond, L × l pour le rectangle)
 
 ### Le poids total est-il exact ?
 C'est une estimation : les liquides et les cuillères comptent comme de l'eau, les œufs et pièces ne sont pas pesés.
+
+### Comment faire la conversion d'une recette pour plus de personnes ?
+Divisez le nombre d'invités souhaité par celui de la recette d'origine (par exemple 6 ÷ 4 = 1,5), puis multipliez chaque ingrédient par ce coefficient. L'outil arrondit aussitôt les résultats en mesures pratiques de cuisine.
