@@ -1,7 +1,7 @@
 ---
-title: Calcul BTU climatisation – puissance de clim et besoin de chauffage | CalcuDay
-description: Quelle puissance de climatiseur pour une pièce ? Calcul en BTU/h et en kW selon la surface, la hauteur sous plafond, l’ensoleillement, l’isolation et les occupants, avec le besoin de chauffage.
-h1: Calculateur BTU : quelle clim pour votre pièce ?
+title: Calcul BTU Climatisation & Chauffage (m²) | CalcuDay
+description: Calculez les BTU et kW nécessaires pour votre climatisation selon la surface en m², la hauteur sous plafond, l’ensoleillement et l’isolation.
+h1: Choisissez la bonne climatisation pour votre espace
 lead: Une clim sous-dimensionnée tourne sans fin pendant la canicule, une clim trop puissante s’arrête et redémarre sans cesse. Calculez la bonne puissance à partir des caractéristiques réelles de la pièce.
 ---
 ## how | Mode d’emploi
@@ -44,3 +44,9 @@ C’est le rendement saisonnier en froid. Un SEER de 6 signifie 6 kWh de froid p
 
 ### Faut-il une autorisation pour l’unité extérieure ?
 En copropriété, l’accord de l’assemblée générale est souvent requis, et une déclaration en mairie peut s’imposer si la façade change.
+
+### Qu'est-ce que le BTU en climatisation ?
+Le BTU (British Thermal Unit) est une unité de mesure de la puissance de climatisation nécessaire pour refroidir un espace
+
+### Comment calculer les besoins de chauffage ?
+Les besoins de chauffage dépendent de facteurs tels que l'isolation, la surface et la hauteur de la pièce, ainsi que du nombre d'occupants
