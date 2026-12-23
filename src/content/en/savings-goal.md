@@ -1,5 +1,5 @@
 ---
-title: Savings Goal Calculator (With or No Interest) | CalcuDay
+title: Savings Goal Calculator: How Much to Save | CalcuDay
 description: Calculate how much to save per month to hit any goal with or without interest, inflation, and yearly raises. Free year-by-year plan, no sign-up required.
 h1: Savings Goal Calculator
 lead: A house deposit, a car, a year off. Pick the target and the date, and the calculator tells you what to put aside every month, and how much of the goal interest will cover.
@@ -25,10 +25,24 @@ You pay in $39,201 and start with $5,000; returns add the last **$5,799**, about
 
 Want the goal to keep its buying power? Choose "in today's money" with 2.7 % inflation and the target becomes $57,125.
 
+### Monthly and weekly savings targets (starting from $0)
+Estimated end-of-month deposits with no interest vs. a **4.5 %** yearly return (compounded monthly):
+
+| Goal | Timeline | Monthly (0 %) | Weekly (0 %) | Monthly (4.5 %) | Weekly (4.5 %) |
+| --- | --- | --- | --- | --- | --- |
+| $10,000 | 1 year | $833 | $192 | $817 | $188 |
+| $10,000 | 2 years | $417 | $96 | $399 | $92 |
+| $25,000 | 3 years | $694 | $160 | $651 | $150 |
+| $50,000 | 5 years | $833 | $192 | $746 | $172 |
+| $100,000 | 10 years | $833 | $192 | $665 | $153 |
+
 ## tips | Tips
 - For goals under three years, use a cash-like return. Stock markets can be down 20 % in exactly the year you need the money.
 - Automate the transfer on payday. A deposit at the start of the month earns one month more interest than one at the end.
 - If the monthly amount is out of reach, test a longer date or a 3 % yearly raise in step with your salary.
+- To see how ongoing deposits keep growing past a single target, try the [compound interest calculator](/compound-interest-calculator/).
+- Planning a long-term financial goal such as tuition or retirement? Check future buying power with the [inflation calculator](/inflation-calculator/).
+- If high-interest loans are slowing your savings down, compare avalanche vs. snowball payoff plans in the [debt payoff calculator](/debt-payoff-calculator/).
 
 ## faq | FAQ
 ### Should I include inflation?
@@ -42,3 +56,12 @@ No. Enter the return after tax if your interest is taxed, or the full return in 
 
 ### How much do I need to save per month for $10,000 in 1 year?
 With no interest, divide $10,000 by 12 to get about **$834 a month** (roughly $192 a week). With a **4.5 %** annual return and deposits at the start of each month, the required amount drops to about **$814 a month**.
+
+### Can I calculate my savings needs on a weekly basis?
+Yes. Multiply your required monthly deposit by 12 and divide by 52 to get a rough weekly target — for example, **$653 a month** equals about **$151 a week** (see the table above for quick weekly benchmarks).
+
+### Does the calculator account for increasing my deposits over time?
+Yes. Open the extra options to set a yearly deposit raise (for example, 3 % per year in step with your salary) and lower what you need to save during year one.
+
+### Can I factor in an initial amount I have already saved?
+Yes. Enter your starting balance in the current savings field; it compounds over the full timeline and directly reduces the monthly and weekly deposits you still need to make.
