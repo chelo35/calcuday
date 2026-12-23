@@ -27,6 +27,20 @@ En ajoutant **150 € par mois** dès le départ, avec réduction de la durée, 
 
 Autre scénario : un **versement unique de 20 000 € au 60e mois**, cette fois avec réduction de la mensualité. L’échéance passe à **1 110,96 €** et l’économie d’intérêts est d’environ **7 347 €**. Moins spectaculaire, mais le budget mensuel respire.
 
+### Tableau de référence : mensualités et intérêts à 3,3 % (hors assurance)
+| Capital emprunté | Mensualité (20 ans) | Intérêts (20 ans) | Mensualité (25 ans) | Intérêts (25 ans) |
+| --- | --- | --- | --- | --- |
+| 150 000 € | 854,60 € | 55 105 € | 734,94 € | 70 483 € |
+| 200 000 € | 1 139,47 € | 73 473 € | 979,92 € | 93 977 € |
+| 250 000 € | 1 424,34 € | 91 841 € | 1 224,90 € | 117 471 € |
+| 300 000 € | 1 709,21 € | 110 209 € | 1 469,88 € | 140 965 € |
+| 400 000 € | 2 278,94 € | 146 946 € | 1 959,85 € | 187 954 € |
+
+### Outils associés pour votre projet immobilier
+- Vous hésitez encore entre acheter ou continuer à louer ? Testez le comparateur [louer ou acheter](/fr/louer-ou-acheter-simulateur/).
+- Pour analyser un remboursement anticipé ponctuel face aux placements et aux IRA, ouvrez le [simulateur de remboursement anticipé](/fr/simulateur-remboursement-anticipe/).
+- Pour organiser le remboursement de plusieurs crédits ou dettes, utilisez l’outil [plan de remboursement des dettes](/fr/plan-remboursement-dettes/).
+
 ## tips | Trois conseils avant de rembourser par anticipation
 - Vérifiez les indemnités de remboursement anticipé (IRA). Elles sont plafonnées par la loi à six mois d’intérêts ou 3 % du capital remboursé, et souvent négociables lors de la signature.
 - Pensez à l’assurance emprunteur : si elle est calculée sur le capital restant dû, un remboursement anticipé réduit aussi son coût.
@@ -47,3 +61,12 @@ Les banques appliquent leurs propres règles d’arrondi, une première échéan
 
 ### Comment comparer deux offres de prêt immobilier gratuitement ?
 Saisissez la première offre, cliquez sur « Comparer A et B », puis changez le taux ou la durée pour la deuxième banque. Le simulateur affiche aussitôt l’écart de mensualité et le coût total des intérêts côte à côte, sans inscription.
+
+### Est-ce que le remboursement anticipé réduit aussi l’assurance emprunteur ?
+Oui, lorsque l’assurance emprunteur est calculée sur le capital restant dû, un remboursement anticipé abaisse également le coût des primes restantes.
+
+### Quel est le plafond légal des indemnités de remboursement anticipé (IRA) ?
+En France, les indemnités de remboursement anticipé sont plafonnées par la loi à **six mois d’intérêts** sur le capital remboursé au taux moyen du prêt, sans pouvoir dépasser **3 % du capital restant dû**.
+
+### Comment faire une simulation de remboursement anticipé partiel ?
+Entrez votre montant emprunté, taux et durée, puis ouvrez la section « Remboursement anticipé ». Dans l’exemple de **250 000 € à 3,3 % sur 25 ans**, ajouter **150 €/mois** fait économiser **20 410 €** d’intérêts et raccourcit le prêt de **3 ans et 11 mois**.
