@@ -31,6 +31,23 @@ No total são **4,14 m³** líquidos e **4,43 m³** com 7 % de perda. Em concret
 
 Se preferir virar o concreto na obra, conte com **31 sacos de cimento de 50 kg**, 3,3 t de areia, 5,1 t de brita e 775 litros de água.
 
+### Tabela de referência: sacos de concreto, cimento, areia, brita e usinado
+Valores para o traço de referência (~**25 MPa**: 350 kg de cimento, 750 kg de areia, 1.150 kg de brita e 175 L de água por m³) e concreto usinado estimado em **R$ 550/m³**.
+
+| Volume | Concreto pronto (25 kg) | Cimento (50 kg) | Areia | Brita | Água | Usinado (R$ 550/m³) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0,5 m³ | 42 sacos | 4 sacos | 0,38 t | 0,57 t | 88 L | R$ 275 |
+| 1,0 m³ | 84 sacos | 7 sacos | 0,75 t | 1,15 t | 175 L | R$ 550 |
+| 2,0 m³ | 168 sacos | 14 sacos | 1,50 t | 2,30 t | 350 L | R$ 1.100 |
+| 3,0 m³ | 252 sacos | 21 sacos | 2,25 t | 3,45 t | 525 L | R$ 1.650 |
+| 4,43 m³ | 373 sacos | 32 sacos | 3,32 t | 5,09 t | 775 L | R$ 2.437 |
+| 5,0 m³ | 420 sacos | 35 sacos | 3,75 t | 5,75 t | 875 L | R$ 2.750 |
+
+### Calculadoras relacionadas para sua obra
+- Vai concretar degraus? Calcule espelho, piso e inclinação na [calculadora de escada](/pt/calculadora-escada/).
+- Precisa estimar a quantidade de reboco e contrapiso? Use a [calculadora de reboco e contrapiso](/pt/calculadora-reboco-contrapiso/).
+- Para medir inclinação e área real da cobertura, acesse a [calculadora de inclinação de telhado](/pt/calculadora-inclinacao-telhado/).
+
 ## tips | Dicas
 - Acima de 1 m³ o caminhão quase sempre sai mais barato. Pergunte pela taxa de carga mínima e pela bomba.
 - Confira a espessura em vários pontos: 2 cm a mais em 20 m² viram 0,4 m³ extras.
@@ -48,3 +65,15 @@ A NBR 6118 pede no mínimo 20 MPa para concreto armado; em residências o mais c
 
 ### Como calcular m³ de concreto para laje ou piso?
 Multiplique comprimento × largura × espessura em metros (por exemplo, 5 × 4 × 0,10 m = 2,0 m³) e some de 5% a 10% de margem de perda para compensar irregularidades e sobras na betoneira.
+
+### Quantos sacos de cimento vão em 1 m³ de concreto?
+No traço de referência (~25 MPa), **1 m³** usa cerca de **350 kg de cimento**, o que equivale a **7 sacos de 50 kg**. Esse valor varia conforme o traço e a resistência exigidos no projeto estrutural.
+
+### Quanto de areia, brita e água vai em 1 m³ de concreto?
+Para cada metro cúbico no traço de referência, conte com **750 kg de areia**, **1.150 kg de brita** e **175 litros de água**. Ajuste a água aos poucos caso a areia esteja úmida.
+
+### Quanto custa 1 metro cúbico de concreto usinado?
+No exemplo acima usamos **R$ 550/m³** como referência. O preço real do concreto usinado muda conforme cidade, resistência (MPa), taxa de bomba e carga mínima do caminhão — peça sempre orçamento local.
+
+### Concreto pronto em saco ou usinado: qual compensa mais?
+Até cerca de **0,5 a 1 m³**, o concreto pronto ensacado é prático para sapatas pequenas e reparos. Acima de **1 m³**, o concreto usinado costuma sair bem mais barato e evita juntas frias na concretagem.
