@@ -378,7 +378,11 @@ for (const lang of site.langs) {
 ${directory(lang)}
 <section class="sec" aria-labelledby="why-h"><div class="sec-h"><h2 id="why-h">${esc(n.featH)}</h2></div><div class="why">${h.why.map((w) => `<div class="card"><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></div>`).join('')}</div></section>
 <section class="sec faq-h" aria-labelledby="faq-h"><div class="sec-h"><h2 id="faq-h">${esc(n.faqH)}</h2></div>${n.faq.map(([q, a]) => `<details class="card"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
-  const jsonld = [orgLd, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'CalcuDay', url: abs(base(lang)), inLanguage: lang, description: h.description }];
+  const jsonld = [
+    orgLd,
+    { '@context': 'https://schema.org', '@type': 'WebSite', name: 'CalcuDay', url: abs(base(lang)), inLanguage: lang, description: h.description },
+    ...(n.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: n.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])
+  ];
   write(base(lang), page(lang, { title: h.title, description: h.description, path: base(lang), alternates, jsonld, home: true, bodyClass: 'home' }, main, `<script src="/assets/sci.js?v=${V}" defer></script>`));
   pages.push({ alternates, pri: '1.0' });
 }
