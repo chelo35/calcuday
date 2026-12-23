@@ -1,5 +1,5 @@
 ---
-title: AC BTU Calculator by Room Size (ft² & m²) | CalcuDay
+title: AC BTU Calculator: Air Conditioning Size | CalcuDay
 description: Calculate the exact AC BTU needed for any room size (sq ft or m²) using ceiling height, sun, insulation & occupants. Includes heating load & bill.
 h1: Room AC BTU & Heating Load Calculator
 lead: A unit that is too small runs all afternoon without keeping up; one that is too big cycles on and off and leaves the air clammy. Size it from the room itself, not from a guess at the store.
@@ -31,6 +31,25 @@ Running the AC **8 hours a day for 120 days** with a COP of 4 at $0.18 per kWh u
 
 If the bedroom faces west and four people use it as a family room, the load rises to **6,040 BTU/h** and an **8,000 BTU/h** unit is the better fit.
 
+### AC BTU calculator chart by room size (8 ft ceiling, average conditions)
+Baseline cooling load at **20 BTU/h per ft²** (standard rooms, normal sun, two occupants). Add extra capacity for tall ceilings, kitchens, or very sunny rooms. For whole-house central AC sizing, add the loads of all conditioned rooms or confirm with a Manual J load calculation.
+
+| Room size (ft² / m²) | Baseline load | kW | Tons | Recommended AC unit |
+| --- | --- | --- | --- | --- |
+| 100 ft² (9 m²) | 2,000 BTU/h | 0.6 kW | 0.17 ton | 5,000 BTU |
+| 150 ft² (14 m²) | 3,000 BTU/h | 0.9 kW | 0.25 ton | 5,000 BTU |
+| 220 ft² (20 m²) | 4,400 BTU/h | 1.3 kW | 0.37 ton | 5,000 BTU |
+| 300 ft² (28 m²) | 6,000 BTU/h | 1.8 kW | 0.50 ton | 6,000 BTU |
+| 400 ft² (37 m²) | 8,000 BTU/h | 2.3 kW | 0.67 ton | 8,000 BTU |
+| 500 ft² (46 m²) | 10,000 BTU/h | 2.9 kW | 0.83 ton | 10,000 BTU |
+| 700 ft² (65 m²) | 14,000 BTU/h | 4.1 kW | 1.17 ton | 14,000 BTU |
+| 1,000 ft² (93 m²) | 20,000 BTU/h | 5.9 kW | 1.67 ton | 24,000 BTU |
+
+### Related cooling, wiring, and energy tools
+- Running a dedicated circuit for a larger AC or mini-split? Check cable sizing in the [wire size & voltage drop calculator](/wire-size-voltage-drop-calculator/).
+- Want to compare monthly electricity bills across appliances? Use the [appliance electricity cost calculator](/appliance-electricity-cost-calculator/).
+- Thinking of offsetting summer cooling loads with rooftop PV? Try the [solar panel ROI & payback calculator](/solar-panel-roi-payback-calculator/).
+
 ## tips | Sizing tips
 - Round up to the next size, not two sizes. Oversized units short-cycle and dehumidify poorly.
 - Close blinds on sunny windows. Cutting solar gain is cheaper than buying a larger unit.
@@ -50,4 +69,13 @@ Heaters and heat pumps are usually rated in watts or kilowatts. The calculator a
 No, but it lets you set the thermostat about 4 °F higher and feel just as cool, which cuts running costs.
 
 ### How do I calculate BTU for a room size in square meters (m²)?
-Switch units to metric and enter the area in m² and ceiling height in meters. As a quick rule of thumb, multiply m² by roughly 215 BTU/h (or 600 BTU/h for hot, sunny rooms with standard 2.4–2.6 m ceilings).
+Switch units to metric and enter the area in m² and ceiling height in meters. As a quick rule of thumb, multiply m² by roughly **215 BTU/h** for an average room (or **270–320 BTU/h per m²** for hot, sunny rooms with standard 2.4–2.6 m ceilings).
+
+### How much does a kitchen add to the cooling load?
+Adding a kitchen to the conditioned space adds **4,000 BTU/h** to account for heat from cooking appliances.
+
+### How many BTUs are in one ton of cooling?
+One ton of air conditioning equals **12,000 BTU/h** (about **3.52 kW**). For example, a 24,000 BTU/h unit is a 2-ton system.
+
+### How do sun exposure, insulation, and climate affect AC sizing?
+A shaded room lowers the baseline load by **10%**, while a very sunny room adds **10%**. Poor insulation and a hot summer climate each add **15%** to the required cooling load.
