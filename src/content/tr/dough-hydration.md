@@ -27,10 +27,23 @@ yaş maya        = instant maya × 3
 
 Mayayı ekşi mayayla değiştirmek isterseniz (%20, %100 hidrasyonlu): 543 g un, 320 g su, 121 g ekşi maya ve 17 g tuz.
 
+### 1.000 g hamur için hidrasyon ve pizza hamuru su oranı tablosu
+Aşağıdaki tablo **1.000 g toplam hamur** için (%2,8 tuz, %0,2 instant maya) fırıncı yüzdesiyle hesaplanmış un ve su miktarlarını gösterir:
+
+| Hidrasyon | Hamur Türü | Un (g) | Su (g) | Tuz (g) | Instant Maya (g) |
+| --- | --- | --- | --- | --- | --- |
+| %58 | Napoli pizzası (taş fırın) | 621 g | 360 g | 17,4 g | 1,2 g |
+| %63 | Napoli pizzası (ev fırını) | 602 g | 380 g | 16,9 g | 1,2 g |
+| %65 | New York usulü pizza | 595 g | 387 g | 16,7 g | 1,2 g |
+| %70 | Klasik köy ekmeği | 578 g | 405 g | 16,2 g | 1,2 g |
+| %75 | Ekşi mayalı artisan ekmek | 562 g | 421 g | 15,7 g | 1,1 g |
+| %80 | Roma tepsi pizzası / Focaccia | 546 g | 437 g | 15,3 g | 1,1 g |
+
 ## tips | İpuçları
 - Tam buğday ve yüksek proteinli un daha fazla su çeker; hidrasyonu 3–5 puan artırarak başlayın.
-- Tuz ve mayayı 0,1 g hassasiyetli bir terazide tartın. Bir paket yaş maya genelde 42 g'dır.
+- Tuz ve mayayı 0,1 g hassasiyetli bir terazide tartın. Bir paket yaş maya genelde 42 g'dır; yaş, kuru ve instant maya arasında hızlı çevrim için [maya dönüştürücü](/tr/maya-donusturucu/) aracını kullanabilirsiniz.
 - %75'in üzerindeki hamurlarda yoğurmak yerine katlama yapın ve tezgâhı iyice unlayın.
+- Hamur dışındaki sos, peynir veya diğer tarif malzemelerini tepsiye göre ölçeklemek için [tarif porsiyon hesaplama](/tr/tarif-porsiyon-hesaplama/) sayfasına geçebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Pizza hamurunun hidrasyonu ne olmalı?
@@ -47,3 +60,12 @@ Hayır, yalnızca su sayılır. Yağ içi yumuşatır ama unu su gibi nemlendirm
 
 ### Ekşi maya hidrasyonu hamura nasıl dahil edilir?
 %100 hidrasyonlu (bire bir un-su) ekşi maya kullandığınızda, maya ağırlığının yarısı un, yarısı su olarak toplam hidrasyona eklenir. Ekşi maya bölümüne oranı girerek ana un ve su miktarını otomatik dengeleyebilirsiniz.
+
+### Tam buğday unu kullanırken hidrasyon (su oranı) nasıl ayarlanmalı?
+Tam buğday ve kepekli unlar beyaz una göre daha fazla su tutar. Tarifinizde tam buğday oranını artırdığınızda, toplam hidrasyonu genellikle 3–5 puan yukarı çekmek (örneğin %63 yerine %66–68) ve hamuru yoğurmadan önce 20–30 dakika otoliz (dinlendirme) yapmak daha yumuşak bir doku sağlar.
+
+### Yüksek hidrasyonlu hamurları nasıl yoğurmalıyım?
+%75 ve üzeri hidrasyonlu hamurlar elde yoğun yapışma yaptığı için klasik yoğurma yerine ıslak elle **germe-katlama (stretch & fold)** veya bobin katlama yöntemiyle gluten geliştirilir. Hamuru 25–30 dakika aralıklarla 3–4 tur katlayarak şekil vermek çok daha kolaydır.
+
+### Pizza hamuru su oranı ve 1 kg hamur hesabı nasıl yapılır?
+Pizza hamurunda su oranı, undan yüzde olarak hesaplanır (fırıncı yüzdesi). 1.000 g hamurda %63 hidrasyon, %2,8 tuz ve %0,2 maya için toplam oran %166 olur; `1.000 ÷ 1,66 = 602 g` un ve bunun %63'ü olan `380 g` su elde edilir. Yukarıdaki tablo %58'den %80'e kadar hazır 1 kg oranlarını verir.
