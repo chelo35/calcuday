@@ -1,5 +1,5 @@
 ---
-title: Calcul Pente & Surface Toiture (2/4 Pans, %) | CalcuDay
+title: Calcul surface toiture avec pente (2/4 pans) | CalcuDay
 description: Calculez la pente (en degrés ou %), la surface réelle de toiture en ligne (monopente, 2 ou 4 pans), chevrons et nombre de tuiles en quelques secondes.
 h1: Pente, surface et matériaux de toiture
 lead: Un toit en pente est toujours plus grand que la surface qu’il couvre. Entrez l’emprise du bâtiment et la pente pour obtenir la vraie surface et la liste des matériaux, en deux pans, quatre pans ou monopente.
@@ -31,10 +31,24 @@ Avec **50 cm** de débord, l’emprise devient 11 × 9 m, soit 99 m². À **35°
 
 Le faîtage culmine à **3,15 m** au-dessus de l’égout, chaque chevron mesure **5,49 m**, et 11 m de faîtage demandent 33 faîtières.
 
+### Tableau des pentes de toiture (emprise 99 m², 12 tuiles/m² + 10 % de casse)
+Ce tableau permet de convertir une pente de toit en degrés ou pourcentage et d’estimer immédiatement la surface réelle en m² :
+
+| Pente (°) | Pente (%) | Coefficient (1/cos α) | Surface toiture (m²) | Tuiles estimées |
+| --- | --- | --- | --- | --- |
+| 15° | 26,8 % | 1,035 | 102,5 m² | 1 353 |
+| 20° | 36,4 % | 1,064 | 105,4 m² | 1 391 |
+| 25° | 46,6 % | 1,103 | 109,2 m² | 1 442 |
+| 30° | 57,7 % | 1,155 | 114,3 m² | 1 509 |
+| 35° | 70,0 % | 1,221 | 120,9 m² | 1 596 |
+| 40° | 83,9 % | 1,305 | 129,2 m² | 1 706 |
+| 45° | 100,0 % | 1,414 | 140,0 m² | 1 849 |
+
 ## tips | Conseils
-- Respectez la pente minimale indiquée par le fabricant de tuiles, qui dépend aussi de votre zone climatique.
+- Respectez la pente minimale indiquée par le fabricant de tuiles, qui dépend aussi de votre zone climatique. Pour convertir rapidement un angle, utilisez le [calculateur de pente en degrés et pourcentage](/fr/calcul-pente-degres-pourcentage/).
 - Lucarnes, noues et cheminées augmentent les coupes : passez à 15 % de casse.
 - Le nombre de tuiles au m² varie de 10 à 22 selon le modèle. Vérifiez-le sur la fiche technique.
+- Pour vos autres travaux de gros œuvre, accédez au [calcul de béton en volume et sacs](/fr/calcul-beton-volume-sacs/) ou au [calcul d’escalier](/fr/calcul-escalier/).
 
 ## faq | Questions fréquentes
 ### Comment passer des degrés au pourcentage ?
@@ -48,3 +62,12 @@ Pas à pente et débord identiques : la surface est la même. Ce sont les arêti
 
 ### Comment calculer la surface d’une toiture en ligne avec la pente ?
 Multipliez la longueur par la largeur (en ajoutant les débords de toit) pour obtenir la surface au sol, puis divisez par le cosinus de l’angle de pente. À 35°, une emprise de 99 m² donne 120,9 m² de toiture réelle.
+
+### Comment calculer la longueur des chevrons ?
+Pour un toit à deux ou quatre pans, divisez la demi-largeur (débord compris) par le cosinus de l’angle de pente. Sur une largeur de 9 m (demi-largeur 4,5 m) avec une pente de 35°, chaque chevron mesure `4,5 ÷ cos 35°` = **5,49 m**.
+
+### Comment calculer la hauteur du faîtage ?
+Multipliez la demi-largeur par la tangente de l’angle de pente (pour un toit monopente, utilisez la largeur entière). Avec 4,5 m de demi-largeur à 35°, la hauteur au faîtage atteint `4,5 × tan 35°` = **3,15 m** au-dessus de l’égout.
+
+### Combien de tuiles faut-il pour une toiture de 100 m² ?
+Tout dépend du modèle choisi (de 10 à 22 tuiles au m²). Avec un format courant de **12 tuiles/m²** et **10 % de marge de casse**, prévoyez `100 × 12 × 1,10` = **1 320 tuiles**. Pensez aussi à ajouter les faîtières et les tuiles de rive selon la géométrie du toit.
