@@ -1,7 +1,7 @@
 ---
 title: Calculadora de Inclinação de Telhado em % e m² | CalcuDay
 description: Calcule a inclinação de telhado (1, 2 ou 4 águas), área real, cumeeira e quantidade de telhas online em graus ou porcentagem. Fibrocimento e colonial.
-h1: Inclinação, área e material do telhado
+h1: Cálculo de inclinação e área do telhado
 lead: Telhado inclinado é sempre maior que a planta da casa. Informe a planta e a inclinação e receba a área real e a lista de material para telhado de uma, duas ou quatro águas.
 ---
 ## how | Como usar
@@ -31,6 +31,23 @@ A 12 telhas por m² e 10 % de perda são **1.509 telhas** e **dois rolos** de ma
 
 A cumeeira fica **2,60 m** acima do beiral e cada água mede **5,20 m**. São 2 m de cumeeira, quatro espigões de 6,87 m e 40 m de beiral para as calhas.
 
+### Tabela comparativa: inclinação, área real e telhas (planta 11 × 9 m = 99 m²)
+Considerando **meia largura de 4,5 m** (2 ou 4 águas), **12 telhas/m²** e **10% de perda**:
+
+| Inclinação (%) | Ângulo (°) | Área real | Altura da cumeeira | Comprimento da água | Telhas (+10%) |
+| --- | --- | --- | --- | --- | --- |
+| 10% (fibrocimento mín.) | 5,7° | 99,5 m² | 0,45 m | 4,52 m | 1.314 |
+| 15% (fibrocimento) | 8,5° | 100,1 m² | 0,67 m | 4,55 m | 1.322 |
+| 30% (colonial/romana) | 16,7° | 103,4 m² | 1,35 m | 4,70 m | 1.365 |
+| 35% (cerâmica) | 19,3° | 104,9 m² | 1,58 m | 4,77 m | 1.385 |
+| 40% (cerâmica íngreme) | 21,8° | 106,6 m² | 1,80 m | 4,85 m | 1.408 |
+| 57,7% (30° exemplo) | 30,0° | 114,3 m² | 2,60 m | 5,20 m | 1.509 |
+
+### Calculadoras de obra e energia relacionadas
+- Precisa calcular o volume de concreto para lajes, pilares ou sapatas? Use a [calculadora de concreto por m³](/pt/calculadora-concreto-sacos/).
+- Vai projetar uma escada de acesso? Dimensione degraus e inclinação na [calculadora de escada](/pt/calculadora-escada/).
+- Pensando em aproveitar o telhado para geração solar? Simule o payback na [calculadora de energia solar](/pt/calculadora-energia-solar-retorno/).
+
 ## tips | Dicas
 - Respeite a inclinação mínima da telha escolhida; a colonial costuma pedir mais que a romana ou a de concreto.
 - Água-furtada, rincões e chaminés aumentam os cortes: use 15 % de perda.
@@ -48,3 +65,12 @@ Com a mesma inclinação e o mesmo beiral, não: a área é igual. Mudam os espi
 
 ### Qual a diferença no cálculo de telhado de 1, 2 e 4 águas?
 No telhado de uma água, o desnível da cumeeira é calculado sobre toda a largura; no de duas ou quatro águas, sobre a metade da largura. A área total de cobertura depende apenas da planta com beiral dividida pelo cosseno do ângulo.
+
+### Quanto de perda devo considerar para telhados com chaminés?
+Em telhados simples, **10%** de perda costuma bastar. Já quando há água-furtada, rincões ou chaminés — que exigem mais recortes — recomenda-se usar **15%** de perda.
+
+### Como calcular a altura da cumeeira do telhado?
+Em telhados de duas ou quatro águas, multiplique a **meia largura** da planta (com beiral) pela tangente do ângulo (`meia largura × tan α`). Em telhado de uma água, use a largura inteira.
+
+### Qual a média de telhas por metro quadrado?
+Varia conforme o modelo escolhido, normalmente de **10 a 17 telhas por m²** (ou mais em modelos menores). Confira sempre o rendimento exato no catálogo do fabricante antes da compra.
