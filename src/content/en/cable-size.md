@@ -31,10 +31,24 @@ A shop outlet **75 ft** from the panel draws **15 A** at **120 V**. Ampacity alo
 
 At **50 ft** the same load passes with 12 AWG at 2.4%. Distance, not current, changes the answer.
 
+### Copper wire size & voltage drop chart (AWG, mm² & ampacity)
+Reference drop for a **15 A, 120 V** single-phase copper cable run at ~70 °C (`k = 2`, `ρ = 0.0209 Ω·mm²/m`, NEC 75 °C ampacity):
+
+| Wire gauge (AWG) | Area (mm²) | Max current (NEC 75 °C) | Drop at 50 ft (15.2 m) | Drop at 75 ft (22.9 m) |
+| --- | --- | --- | --- | --- |
+| 14 AWG | 2.08 mm² | 15 A | 3.83 % | 5.74 % |
+| 12 AWG | 3.31 mm² | 20 A | 2.41 % | 3.61 % |
+| 10 AWG | 5.26 mm² | 30 A | 1.51 % | 2.27 % |
+| 8 AWG | 8.37 mm² | 50 A | 0.95 % | 1.43 % |
+| 6 AWG | 13.3 mm² | 65 A | 0.60 % | 0.90 % |
+
 ## tips | Tips
 - Measure the real cable route, including runs up and down walls, not the straight-line distance.
 - Motors and compressors pull several times their running current at start. Size long feeds to them conservatively.
 - For aluminum, use connectors and breakers rated AL/CU and the correct torque.
+- Need to convert load watts into amps first? Use the [Ohm’s law calculator](/ohms-law-calculator/).
+- Sizing rooftop DC array wiring or inverter feeds? Estimate full payback with the [solar panel ROI calculator](/solar-panel-roi-payback-calculator/).
+- Checking monthly kWh cost for a heater, EV or workshop tool on this circuit? Try the [appliance electricity cost calculator](/appliance-electricity-cost-calculator/).
 
 ## faq | Wire size questions
 ### What voltage drop is acceptable?
@@ -51,3 +65,12 @@ No. Installation method, ambient temperature and bundling change ampacity. Check
 
 ### How do I size wire for 12V DC circuits?
 Select DC, enter 12 V, your load current and the one-way distance from battery to device, and keep voltage drop at 2–3%. Because current is higher at low voltage, 12V runs need thicker AWG gauge than 120V circuits of the same wattage.
+
+### How much heat is lost in the cable?
+Cable power loss (turned into heat) equals **I² × R**, where **R** is the total resistance of all conductors in the run. Oversizing the wire reduces both voltage drop and wasted energy.
+
+### What conductor materials can I calculate for?
+The cable sizing calculator supports both **copper** and **aluminum** conductors, switching between their real resistivities (`0.0209` vs. `0.0339 Ω·mm²/m` at operating temperature).
+
+### Does the calculator account for conductor temperature?
+Yes. Voltage drop is computed from conductor resistance at an operating temperature of roughly **70 °C** rather than cold 20 °C values, giving a more realistic margin under load.
