@@ -27,6 +27,22 @@ Yeni miktarlar: **2,25 su bardağı mercimek**, 1,5 soğan, 1,5 havuç, **3 yeme
 
 Kek tarifini **24 cm**'lik kalıp yerine **28 cm**'lik kalıpta pişirecekseniz katsayı 1,17 değil **1,36**'dır, çünkü hamuru dolduran şey alandır.
 
+### Kek kalıbı dönüştürücü ve borcam tablosu (26 cm kelepçeli kalıp bazlı)
+| Hedef kalıp / tepsi | Taban alanı | Katsayı (26 cm'e göre) | Malzeme uyarlaması |
+| --- | --- | --- | --- |
+| Yuvarlak 20 cm | 314 cm² | 0,59 | %41 daha az hamur |
+| Yuvarlak 22 cm | 380 cm² | 0,72 | %28 daha az hamur |
+| Yuvarlak 24 cm | 452 cm² | 0,85 | %15 daha az hamur |
+| Yuvarlak 26 cm (baz) | 531 cm² | 1,00 | Orijinal tarif |
+| Yuvarlak 28 cm | 616 cm² | 1,16 | %16 daha fazla hamur |
+| Kare borcam 22 × 22 cm | 484 cm² | 0,91 | Yaklaşık 10'da 9'u |
+| Büyük borcam 26 × 38 cm | 988 cm² | 1,86 | Neredeyse 2 katı |
+| Fırın tepsisi 30 × 40 cm | 1.200 cm² | 2,26 | İki kattan biraz fazla |
+
+### İlgili mutfak hesaplayıcıları
+- Ekmek ve pizza hamurunda un-su oranını tam tutturmak için [hamur hidrasyon hesaplama](/tr/hamur-hidrasyon-hesaplama/) aracını kullanın.
+- Tarif yaş maya verirken elinizde instant veya kuru maya varsa [maya dönüştürücü](/tr/maya-donusturucu/) sayfasına geçin.
+
 ## tips | İpuçları
 - Çorbada su miktarını tam katsayıyla artırmak yerine biraz eksik koyup kıvamına göre tamamlayın; büyük tencerede buharlaşma oranı değişir.
 - Tuz, baharat ve kabartma tozunu katsayının biraz altında tutup tadına bakın.
@@ -44,3 +60,15 @@ Yaklaşıktır: sıvılar, bardak ve kaşık ölçüleri su gibi sayılır, adet
 
 ### Kek kalıbı ölçüsü nasıl alınır ve borcama nasıl çevrilir?
 Yuvarlak veya kelepçeli kalıpta içten içe çapı, dikdörtgen borcamda ise iç en ve boyu cetvelle ölçün. Yuvarlak kalıptan farklı boyuta ya da borcama geçerken yeni kalıbın alanını eskisinin alanına bölün; araç bu katsayıyı tüm malzemelere otomatik uygular.
+
+### 1 cup kaç su bardağı ve kaç ml eder?
+Amerikan tariflerindeki **1 cup = 240 ml**, klasik Türk su bardağı ise **200 ml**'dir. Yani **1 cup yaklaşık 1,2 su bardağı** (1 su bardağı + 2,5 yemek kaşığı kadar) eder.
+
+### 26 cm kek kalıbı ölçüsü 20 cm veya 24 cm kalıba nasıl çevrilir?
+Alan oranına göre 26 cm'den **24 cm**'ye geçerken malzemeleri **0,85** ile, **20 cm**'ye geçerken **0,59** ile çarpın. Aynı hamur yüksekliği için pişirme süresi büyük ölçüde benzer kalır.
+
+### Yarım yumurta gerektiğinde ne yapmalıyım?
+Orta boy (M) bir yumurta kabuksuz yaklaşık **50 g** gelir. Yarım yumurta (25 g) gerektiğinde bir yumurtayı kâsede çırpıp tartıyla yarısını alabilir ya da bir boy küçük yumurta tercih edebilirsiniz.
+
+### 4 kişilik yemek tarifi 6 veya 10 kişilik nasıl ölçeklenir?
+Yeni kişi sayısını eski kişi sayısına bölün: 4'ten **6 kişiye** geçerken tüm malzemeleri **1,5** ile, **10 kişiye** geçerken **2,5** ile çarpın. Tuz, baharat ve çorba suyunu katsayının biraz altında tutup tadına göre tamamlayın.
