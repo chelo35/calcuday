@@ -27,10 +27,20 @@ Ficam **4,5 cenouras**, **4,5 ovos**, **1,5 xícara de óleo**, **3 xícaras de 
 
 Vai assar numa forma maior? Passar de uma redonda de **24 cm** para uma de **28 cm** aumenta a área **1,36 vez**. Já a retangular de 30 × 20 para 35 × 25 cm dá fator 1,46.
 
+### Fator rápido para tamanho de forma redonda de bolo
+| Forma original | Nova forma | Fator de ajuste | Exemplo: 2 xícaras de farinha |
+| --- | --- | --- | --- |
+| 20 cm | 24 cm | 1,44× | 2,9 xícaras |
+| 20 cm | 25 cm | 1,56× | 3,1 xícaras |
+| 22 cm | 26 cm | 1,40× | 2,8 xícaras |
+| 24 cm | 28 cm | 1,36× | 2,7 xícaras |
+
 ## tips | Dicas
 - Com a massa na mesma altura, o tempo de forno muda pouco. Se ficar mais alta, abaixe a temperatura e asse por mais tempo.
 - Fermento em pó e sal: fique um pouco abaixo do fator e prove.
 - Meio ovo? Bata um ovo e use metade, cerca de 25 g.
+- Para ajustar receitas de pão ou pizza por porcentagem de farinha, use a [calculadora de hidratação de massa](/pt/calculadora-hidratacao-massa-pao-pizza/).
+- Vai trocar fermento biológico fresco por seco ou instantâneo ao multiplicar a receita? Confira no [conversor de fermento](/pt/conversor-fermento-fresco-seco/).
 
 ## faq | Perguntas frequentes
 ### Por que uma forma de 28 cm não é só 17 % maior que uma de 24?
@@ -44,3 +54,12 @@ Pode. Coloque 1 em novas porções. Quantidades muito pequenas são arredondadas
 
 ### Ao dobrar uma receita de bolo, precisa dobrar o fermento?
 Nem sempre. Em bolos maiores, dobrar o fermento pode fazer a massa crescer rápido demais e murchar no meio. Uma regra prática é começar com cerca de 1,5× a 1,75× do fermento original e ajustar sal e especiarias provando a massa antes de assar.
+
+### Qual é o fator de ajuste para formas retangulares?
+Para formas retangulares, multiplique comprimento × largura da nova forma e divida pela área (comprimento × largura) da forma original. Por exemplo, passar de 30 × 20 cm (600 cm²) para 35 × 25 cm (875 cm²) dá fator 1,46.
+
+### Como posso usar metade de um ovo na receita?
+Quebre e bata o ovo inteiro com um garfo em uma tigela; depois use metade do volume ou cerca de 25 g da mistura na receita.
+
+### Como calcular quantas porções saem de 1 kg de base em pó?
+Divida o peso total da base em gramas (1.000 g) pela quantidade de base usada por porção, somando o peso dos líquidos previstos no rótulo. Se uma receita rende 150 g por fatia e usa 1.000 g de mistura pronta já hidratada, o rendimento fica em torno de 6 a 7 porções.
