@@ -30,6 +30,22 @@ Mit 2 % Strompreisanstieg und 0,5 % Leistungsverlust pro Jahr hat sich die Anlag
 
 Steigt der Eigenverbrauch durch Wärmepumpe oder Wallbox auf 55 %, sinkt die Amortisation auf rund 7 Jahre.
 
+### Wann amortisiert sich eine PV-Anlage? Vergleich nach Eigenverbrauch (8 kWp, 12.000 €)
+Gleiche Annahmen wie im Beispiel (**950 kWh/kWp**, Arbeitspreis **0,36 €/kWh**, Einspeisevergütung **7,8 Ct/kWh**, Betriebskosten **150 €/Jahr**, Strompreisanstieg **2 %/Jahr**, Degradation **0,5 %/Jahr**):
+
+| Eigenverbrauch | Ersparnis Jahr 1 | Amortisationszeit | Nettogewinn (25 Jahre) | IRR / Jahr |
+| --- | --- | --- | --- | --- |
+| 25 % | 979 € | 11 J. 5 Mon. | 17.082 € | 7,8 % |
+| 35 % | 1.193 € | 9 J. 6 Mon. | 23.517 € | 10,1 % |
+| 50 % | 1.514 € | 7 J. 7 Mon. | 33.169 € | 13,3 % |
+| 65 % | 1.836 € | 6 J. 3 Mon. | 42.822 € | 16,2 % |
+| 80 % | 2.157 € | 5 J. 5 Mon. | 52.474 € | 19,1 % |
+
+### Passende Energie- und Kostenrechner
+- Laden Sie ein E-Auto über die Wallbox mit eigenem Solarstrom? Vergleichen Sie im [Elektroauto-vs-Benziner-Kostenrechner](/de/elektroauto-vs-benziner-kostenrechner/).
+- Prüfen Sie die größten Stromfresser im Haushalt mit dem [Stromverbrauch-Rechner für Geräte](/de/stromverbrauch-rechner-geraete/).
+- Planen Sie Kühlung oder Heizlast? Nutzen Sie den [Klimaanlage-BTU- und Heizlastrechner](/de/klimaanlage-btu-heizlast-rechner/).
+
 ## tips | Tipps für eine kürzere Amortisation
 - Holen Sie mindestens drei Angebote ein und vergleichen Sie den Preis pro kWp.
 - Planen Sie einen Wechselrichtertausch nach etwa 15 Jahren ein, zum Beispiel über höhere Betriebskosten.
@@ -47,3 +63,15 @@ Danach gilt ein niedrigerer Marktwert. Wer vorsichtig rechnet, setzt die Vergüt
 
 ### Lohnt sich ein Stromspeicher für die Amortisation der PV-Anlage?
 Ein Speicher hebt den Eigenverbrauch deutlich, erhöht aber die Anschaffungskosten. Tragen Sie die Mehrkosten beim Kaufpreis und den höheren Eigenverbrauchsanteil ein, um beide Varianten direkt zu vergleichen.
+
+### Wie beeinflusst der Eigenverbrauch die Rendite einer PV-Anlage?
+Jede selbst genutzte Kilowattstunde spart den vollen Strompreis (z. B. **0,36 €/kWh**), während jede eingespeiste nur die Vergütung (ca. **7,8 Cent**) bringt. Daher verkürzt ein höherer Eigenverbrauch die Amortisationszeit am stärksten.
+
+### Wie wirkt sich die Alterung der Solarmodule auf den Ertrag aus?
+Der Rechner simuliert jedes Jahr getrennt und zieht die jährliche Degradation (Standardwert **0,5 % pro Jahr**) vom Ertrag ab, damit die 25-Jahres-Prognose realistisch bleibt.
+
+### Wann amortisiert sich eine PV-Anlage in Deutschland?
+Ohne Speicher liegt die Amortisation im 8-kWp-Beispiel bei **35 % Eigenverbrauch** bei rund **9 Jahren und 6 Monaten**. Mit Wärmepumpe oder Wallbox (50–65 % Eigenverbrauch) verkürzt sie sich auf **6 bis 8 Jahre**.
+
+### Wie lautet die Formel für die Amortisation einer PV-Anlage?
+Die Amortisation ist das Jahr, in dem die kumulierte Jahresersparnis (**Eigenverbrauch × Strompreis + Einspeisung × Vergütung − Betriebskosten**) die Netto-Investition übersteigt. Im Gegensatz zu einer einfachen Excel-Tabelle berücksichtigt das Tool Strompreisanstieg, Degradation und IRR automatisch.
