@@ -143,10 +143,9 @@ function head(lang, { title, description, path: p, alternates, jsonld = [], og =
 <link rel="stylesheet" href="/assets/styles.css?v=${V}">
 ${home ? '<link rel="preload" as="image" href="/img/robot.webp" fetchpriority="high">' : ''}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
-${site.ga4 ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${site.ga4}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${site.ga4}');</script>` : ''}
-${site.ads.client ? `<meta name="google-adsense-account" content="${site.ads.client}">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.ads.client}" crossorigin="anonymous"></script>` : ''}
+${site.ga4 ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${site.ga4}');</script>` : ''}
+${site.ads.client ? `<meta name="google-adsense-account" content="${site.ads.client}">` : ''}
+${(site.ga4 || site.ads.client) ? `<script>(function(){var d=0;function go(){if(d)return;d=1;${site.ga4 ? `var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=${site.ga4}';document.head.appendChild(g);` : ''}${site.ads.client ? `var a=document.createElement('script');a.async=true;a.crossOrigin='anonymous';a.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.ads.client}';document.head.appendChild(a);` : ''}}['scroll','pointerdown','keydown'].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(go,1500)},{once:true});setTimeout(go,3000);})();</script>` : ''}
 </head>`;
 }
 
