@@ -64,7 +64,15 @@ function md(text) {
       while (i < lines.length && re.test(lines[i])) items.push(`<li>${inline(lines[i++].replace(re, ''))}</li>`);
       out.push(`<${tag}>${items.join('')}</${tag}>`); continue;
     }
-    const buf = []; while (i < lines.length && lines[i].trim() && !/^(#|```|\d+\.\s|[-*]\s)/.test(lines[i])) buf.push(lines[i++]);
+    if (ln.startsWith('|') && i + 1 < lines.length && /^\|[\s:|-]+\|/.test(lines[i + 1].trim())) {
+      const cells = (row) => row.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+      const head = cells(lines[i]); i += 2;
+      const bodyRows = [];
+      while (i < lines.length && lines[i].trim().startsWith('|')) bodyRows.push(cells(lines[i++]));
+      out.push(`<div class="scroll"><table><thead><tr>${head.map((c) => `<th scope="col">${inline(c)}</th>`).join('')}</tr></thead><tbody>${bodyRows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+      continue;
+    }
+    const buf = []; while (i < lines.length && lines[i].trim() && !/^(#|```|\||\d+\.\s|[-*]\s)/.test(lines[i])) buf.push(lines[i++]);
     out.push(`<p>${inline(buf.join(' '))}</p>`);
   }
   return out.join('\n');
