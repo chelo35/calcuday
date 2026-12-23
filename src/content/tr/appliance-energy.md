@@ -28,10 +28,26 @@ Hepsi birlikte ayda **201 kWh**, günde 6,7 kWh tüketiyor. kWh fiyatı **₺3,2
 
 Tek başına klima **120 kWh** ve **₺384** ile toplamın **%59,7**'sini oluşturuyor. Buzdolabı 32,4 kWh ile ikinci sırada. Sekiz LED ampulün toplam maliyeti ₺35'in altında. Her şey aynı anda açıkken ev **1.777 W** çekiyor.
 
+### Ev aletleri aylık kWh ve elektrik faturası tablosu (₺3,20 / kWh)
+30 günlük kullanım üzerinden örnek hesap (`kWh = watt × saat × 30 ÷ 1.000`):
+
+| Cihaz | Güç (W) | Günlük süre | Aylık tüketim | Aylık maliyet |
+| --- | --- | --- | --- | --- |
+| Klima | 1.000 W | 4 saat | 120,0 kWh | ₺384,00 |
+| Buzdolabı (ort.) | 45 W | 24 saat | 32,4 kWh | ₺103,68 |
+| Çamaşır makinesi | 500 W | 1 saat | 15,0 kWh | ₺48,00 |
+| Televizyon | 100 W | 4 saat | 12,0 kWh | ₺38,40 |
+| Dizüstü bilgisayar | 60 W | 6 saat | 10,8 kWh | ₺34,56 |
+| 8 × 9 W LED ampul | 72 W | 5 saat | 10,8 kWh | ₺34,56 |
+| **Toplam** | **1.777 W** | — | **201,0 kWh** | **₺643,20** |
+
 ## tips | Tasarruf ipuçları
 - Tablonun en üstündeki cihazdan başlayın; küçük bir ayar bile en çok orada fark eder.
 - Bekleme modundaki modem, uydu alıcısı ve oyun konsolunu prizli ölçerle kontrol edin.
 - Çok zamanlı tarifedeyseniz çamaşır ve bulaşık makinesini gece saatlerine kaydırın.
+- Odanıza uygun doğru kapasiteyi seçmek için [klima BTU hesaplama](/tr/klima-btu-hesaplama/) aracını kullanabilirsiniz.
+- Elektrik faturanızı çatı güneş enerjisiyle düşürmeyi düşünüyorsanız [güneş paneli geri dönüş hesaplama](/tr/gunes-paneli-geri-donus-hesaplama/) sayfasına göz atın.
+- Evde elektrikli araç şarjının benzinli araca göre farkını görmek için [elektrikli araç maliyet karşılaştırma](/tr/elektrikli-arac-benzinli-maliyet-karsilastirma/) aracını deneyin.
 
 ## faq | Sık sorulan sorular
 ### Buzdolabı neden sadece 45 W görünüyor?
@@ -48,3 +64,9 @@ Listedeki kartlardan birine adını, gücünü (örneğin 2.000 W) ve günlük �
 
 ### Klima elektrik tüketimi nasıl hesaplanır?
 Klimanın çektiği ortalama elektrik gücünü (etiketteki BTU değeri değil, watt cinsinden tüketim; örneğin 1.000 W) günlük çalışma saatiyle çarpıp 1.000'e bölün. İnverter klimalar oda soğuyunca düşük güçte çalıştığı için gerçek tüketim etiket değerinin %50–70'i civarında olabilir.
+
+### Anlık güç tüketimi (W) ne işe yarar?
+Listedeki tüm cihazların aynı anda çalıştığı andaki toplam gücü (örnekte **1.777 W**) gösterir. Bu değer sigorta, jeneratör veya güneş enerjisi inverteri seçerken güvenli kapasiteyi belirlemek için kullanılır.
+
+### kWh hesaplama nasıl yapılır (pratik örnek)?
+Cihazın watt değerini günlük çalışma saati ve gün sayısıyla çarpıp **1.000'e bölün**. Örneğin **1.000 W** bir cihaz günde **4 saat** çalışırsa ayda (30 günde) **120 kWh** elektrik tüketir.
