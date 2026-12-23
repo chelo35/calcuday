@@ -29,6 +29,22 @@ Avec **20 Mb/s en upload**, chaque envoi prend environ **13 minutes**. S’il ga
 
 En 4K à 45 Mb/s, chaque fichier passe à 6,9 Go et l’archive annuelle à 660 Go. À l’inverse, une heure de podcast audio à 128 kb/s ne pèse que 58 Mo.
 
+### Tableau de référence : débit vidéo, poids par minute/heure et temps d’envoi
+Valeurs décimales (`1 Go = 1 000 Mo`), enveloppe conteneur `+1 %` incluse :
+
+| Format / Préréglage | Débit vidéo + audio | Poids / 1 min | Poids / 1 h | Temps d’envoi (20 Mb/s) |
+| --- | --- | --- | --- | --- |
+| Podcast MP3 | 128 kb/s (audio seul) | 1,0 Mo | 58 Mo | 23 s |
+| 720p30 | 5 Mb/s + 192 kb/s | 39 Mo | 2,36 Go | 16 min |
+| 1080p30 | 12 Mb/s + 384 kb/s | 94 Mo | 5,63 Go | 38 min |
+| 1080p60 | 20 Mb/s + 384 kb/s | 154 Mo | 9,26 Go | 62 min |
+| 4K30 | 45 Mb/s + 384 kb/s | 344 Mo | 20,63 Go | 138 min |
+| ProRes 422 (1080p) | 147 Mb/s + 1 536 kb/s | 1 125 Mo | 67,51 Go | 450 min |
+
+### Outils IA & technologie associés
+- Estimez le budget API de vos modèles de langage avec le [calculateur de coût tokens LLM](/fr/calculateur-cout-tokens-llm-api/).
+- Dimensionnez la mémoire graphique nécessaire à l’inférence locale via le [calculateur VRAM GPU](/fr/calculateur-vram-gpu-llm/).
+
 ## tips | Conseils débit et stockage
 - Envoyez au débit recommandé par la plateforme ou légèrement au-dessus : elle réencode de toute façon, et un fichier énorme ne fait que ralentir l’envoi.
 - Archivez en H.265 ou AV1 : à qualité égale, ils demandent environ 30 à 50 % de débit en moins que le H.264.
@@ -49,3 +65,12 @@ Non, il suppose la pleine vitesse de la ligne. Le Wi-Fi, les autres appareils et
 
 ### Quel est le poids d’une minute ou d’une heure de vidéo 4K ?
 À un débit YouTube typique de 45 Mb/s en 4K, une minute pèse environ 340 Mo et une heure près de 20,5 Go (audio et conteneur compris). En H.265 ou AV1, comptez presque la moitié.
+
+### Quel débit utiliser pour un podcast audio ?
+Pour un podcast parlé, **96 à 128 kb/s en MP3** ou **64 kb/s en AAC mono** suffisent largement (environ **58 Mo par heure** à 128 kb/s). Pour la musique, privilégiez 192 à 320 kb/s.
+
+### Combien d’espace prend une heure de vidéo 1080p, 4K ou immersive ?
+En 1080p à 12 Mb/s, une heure pèse **5,63 Go** ; en 4K à 45 Mb/s, elle atteint **20,63 Go**. Une vidéo immersive ou à très haut débit peut dépasser ce seuil — saisissez son débit exact (en Mb/s) pour connaître le poids précis.
+
+### Comment calculer le temps d’envoi (upload) d’un fichier vidéo ?
+Utilisez la formule `temps (s) = taille (Go) × 8 000 ÷ débit montant (Mb/s)`. Par exemple, un fichier 4K d’une heure (**20,63 Go**) envoyé à **20 Mb/s** demande environ **138 minutes** (plus 10 à 30 % en cas de ralentissement Wi-Fi).
