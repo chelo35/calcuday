@@ -24,10 +24,22 @@ Yıllık %33 faiz ve 96 ay kalan vadeyle taksit 44.544 ₺. **300.000 ₺** ara 
 
 %2 erken ödeme ücreti **6.000 ₺**, ilk ayda karşılanır. Yıllık %35 getirili bir yatırım bile geride kalır, çünkü aylık %2,75 faizin yıllık bileşik maliyeti yaklaşık %38'dir.
 
+### Ara ödeme tutarına göre faiz kazancı ve vade kısalma tablosu
+**1.500.000 ₺** kalan anapara, yıllık **%33** faiz ve **96 ay** vade (sabit taksit 44.544 ₺) için vade kısaltma senaryosu:
+
+| Ara ödeme | Kısaltılan vade | Faiz kazancı | %2 erken ödeme ücreti | Net kazanç |
+| --- | --- | --- | --- | --- |
+| 100.000 ₺ | ≈ 22 ay erken | 896.589 ₺ | 2.000 ₺ | 894.589 ₺ |
+| 200.000 ₺ | ≈ 36 ay erken | 1.412.322 ₺ | 4.000 ₺ | 1.408.322 ₺ |
+| 300.000 ₺ | ≈ 46 ay erken | 1.759.088 ₺ | 6.000 ₺ | 1.753.088 ₺ |
+| 500.000 ₺ | ≈ 61 ay erken | 2.198.843 ₺ | 10.000 ₺ | 2.188.843 ₺ |
+
 ## tips | İpuçları
 - Konut kredilerinde kalan vade 36 aydan fazlaysa erken ödeme ücreti en çok %2, azsa %1'dir. İhtiyaç ve taşıt kredilerinde ücret alınmaz, kalan faiz düşülür.
 - Değişken faizli konut kredilerinde erken ödeme ücreti alınmaz.
 - Bankaya gitmeden önce erken kapama tutarını yazılı isteyin, faiz indirimi ve ücret ayrı ayrı görünür.
+- Birden fazla kart veya kredi borcunuzu çığ ve kartopu sırasıyla kapatmak için [Borç Kapatma Hesaplama](/tr/borc-kapatma-hesaplama/) aracını kullanabilirsiniz.
+- Yeni bir konut kredisinin aylık taksit ve toplam faiz tablosunu görmek için [Konut Kredisi Hesaplama](/tr/konut-kredisi-hesaplama/) sayfasına geçebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Vade mi kısalsın, taksit mi düşsün?
@@ -47,3 +59,6 @@ Hesap aynıdır. Taşıt ve ihtiyaç kredilerinde erken ödeme ücreti alınmad�
 
 ### Kredi erken kapama hesaplaması nasıl yapılır?
 Kalan anaparanızdan ödeyeceğiniz ara tutarı düşün; vade kısaltma seçeneğinde eski taksitle yeni anapara eritilir, taksit düşürmede ise kalan vade üzerinden yeni taksit hesaplanır. Aradaki faiz farkından varsa erken ödeme ücretini çıkardığınızda net kazancınız ortaya çıkar.
+
+### Konut kredisi erken ödeme ücreti ne kadardır?
+Sabit faizli konut kredilerinde kalan vade 36 ay veya daha azsa erken ödeme tazminatı en çok %1, 36 aydan uzunsa en çok %2 olarak uygulanabilir. Değişken faizli konut kredilerinde ve tüketici (ihtiyaç/taşıt) kredilerinde erken ödeme ücreti alınmaz.
