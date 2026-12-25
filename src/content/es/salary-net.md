@@ -27,8 +27,8 @@ Con la plantilla España (6,5 % de Seguridad Social, un 14 % de IRPF medio y un 
 
 Con 40 horas semanales, la hora sale a **11,97 € netos** frente a 14,42 € brutos. Una **subida del 5 %** son 125 € brutos al mes, pero unos **100 € netos**. Si cobras en 14 pagas, divide el neto anual entre 14 (unos **1.779 € netos** por paga).
 
-### Bruto a neto orientativo en España (12 y 14 pagas)
-Valores estimados con la misma plantilla editable (6,5 % Seguridad Social, mínimo personal 5.550 € y 14 % de IRPF medio):
+### Bruto a neto orientativo en España 2026 (12 y 14 pagas)
+Valores estimados para 2026 con la misma plantilla editable (6,5 % Seguridad Social, mínimo personal 5.550 € y 14 % de IRPF medio):
 
 | Sueldo bruto | Bruto anual | Neto (12 pagas) | Neto (14 pagas) | Neto / hora (40 h) | Retención total |
 | --- | --- | --- | --- | --- | --- |
@@ -65,3 +65,9 @@ Sí: indica tu sueldo bruto y tus horas semanales para obtener el importe neto p
 
 ### ¿Es posible personalizar los tipos de retención?
 Sí: puedes editar manualmente el porcentaje de Seguridad Social, el tipo medio de IRPF, el mínimo exento y otras deducciones para ajustarlo a tu nómina real.
+
+### ¿Cuánto son 30.000 euros brutos a netos en 12 y 14 pagas en España?
+Con la plantilla orientativa de 2026 (6,5 % de Seguridad Social, mínimo personal de 5.550 € y un IRPF medio del 14 %), un sueldo de **30.000 € brutos al año** equivale a **24.900 € netos anuales**. Eso supone unos **2.075 € netos al mes en 12 pagas** o **1.779 € netos por paga en 14 pagas** (cerca de 11,97 € netos por hora en una jornada de 40 horas semanales).
+
+### ¿Qué cambia en el IRPF según la comunidad autónoma (por ejemplo, Madrid)?
+El IRPF en España tiene un tramo estatal común y un tramo autonómico propio. Por eso, dos personas con el mismo bruto de 30.000 € pueden ver pequeñas diferencias en el neto mensual según residan en Madrid, Cataluña, Andalucía u otra comunidad autónoma; puedes reflejarlo ajustando el tipo medio de IRPF en la calculadora.
