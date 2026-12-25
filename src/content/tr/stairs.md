@@ -31,10 +31,22 @@ Eğim **32°** olur ve çok rahattır. Merdiven planda **4,20 m** yer kaplar, he
 
 Yer 3,60 m'ye sıkışıyorsa 15 rıhta inebilirsiniz: rıht 18,7 cm'ye çıkar ve yönetmelik sınırını aşar. Daha iyi çözüm 26 cm sabit basamaktır; açı 33,9°, boy 3,90 m olur. Gerçek bir dar alanda sahanlıklı ya da dönüşlü plan düşünün.
 
+### Kat Yüksekliğine Göre Merdiven Basamak Tablosu
+Maksimum 18 cm rıht ve **2R + B = 63 cm** Blondel kuralına göre tipik konut katları:
+
+| Kat Yüksekliği | Rıht Sayısı | Rıht (R) | Basamak (B) | Plandaki Boy | Eğim Açısı |
+| --- | --- | --- | --- | --- | --- |
+| 250 cm | 14 | 17,9 cm | 27,3 cm | 3,55 m | 33,2° |
+| 270 cm | 15 | 18,0 cm | 27,0 cm | 3,78 m | 33,7° |
+| 280 cm | 16 | 17,5 cm | 28,0 cm | 4,20 m | 32,0° |
+| 300 cm | 17 | 17,6 cm | 27,7 cm | 4,43 m | 32,5° |
+| 320 cm | 18 | 17,8 cm | 27,4 cm | 4,66 m | 32,9° |
+
 ## tips | İpuçları
 - Kaplama kalınlıklarını kat yüksekliğine ekleyin; yoksa ilk ya da son basamak farklı çıkar.
 - Merdivenin her noktasında en az 2,10 m serbest baş yüksekliği bırakın.
 - Dönüşlü merdivende önce düz kolu hesaplayın, balansmanlı basamakları sonra dağıtın.
+- Rampa ya da çatı açısıyla karşılaştırmak için [eğim hesaplama (derece / yüzde)](/tr/egim-hesaplama-derece-yuzde/), betonarme merdiven hacmi için [beton hesaplama](/tr/beton-hesaplama-torba/) aracını kullanabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Yönetmelik hangi ölçüleri istiyor?
@@ -45,3 +57,12 @@ Planlı Alanlar İmar Yönetmeliği konutlarda rıhtı en fazla 18 cm, basamak g
 
 ### Hangi açıdan sonra merdiven fazla diktir?
 Yaklaşık 40°'nin üzerinde merdiven seyyar merdivene benzemeye başlar.
+
+### 3 metre kat yüksekliğine kaç basamak sığar?
+Konutlarda en fazla 18 cm rıht sınırına göre `300 ÷ 18 = 16,67` → yukarı yuvarlanarak **17 rıht** (`17,6 cm`) ve **16 basılabilir basamak** gerekir. 27,7 cm basamak genişliğiyle düz merdiven planda **4,43 m** yer kaplar.
+
+### 2R + B (Blondel) kuralı ne işe yarar?
+İnsan adım ritmini korumak için iki rıht yüksekliği ile bir basamak genişliğinin toplamını **60–64 cm** arasında tutar (ideal 63 cm). Bu aralıkta merdiven ne yorucu kadar dik ne de adımı bozacak kadar sığ olur.
+
+### Sahanlık (ara dinlenme) ne zaman zorunludur?
+Uzun tek kollu merdivenlerde güvenlik ve konfor için genellikle 12–16 rıhttan sonra en az kol genişliği kadar (ör. konut içi 90–100 cm, ortak alan 120 cm) düz sahanlık bırakılması önerilir.

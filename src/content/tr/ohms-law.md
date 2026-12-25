@@ -28,10 +28,22 @@ Bir **12 V** aküye bağlanan **6 Ω**'luk ısıtıcı dirençten 12 ÷ 6 = **2 
 
 **5 V** ile **20 mA** çeken bir LED devresinde toplam direnç 250 Ω, harcanan güç 0,1 W'tır.
 
+### Gerilime Göre Akım ve Direnç Referans Tablosu
+Aynı gücün farklı gerilim seviyelerinde ne kadar akım çektiğini hızlıca karşılaştırın (saf omik yük, `cos φ = 1`):
+
+| Güç (W) | 5 V (Akım / Direnç) | 12 V (Akım / Direnç) | 230 V (Akım / Direnç) |
+| --- | --- | --- | --- |
+| 10 W | 2,00 A / 2,5 Ω | 0,83 A / 14,4 Ω | 0,04 A / 5.290 Ω |
+| 60 W | 12,00 A / 0,4 Ω | 5,00 A / 2,4 Ω | 0,26 A / 882 Ω |
+| 100 W | 20,00 A / 0,25 Ω | 8,33 A / 1,44 Ω | 0,43 A / 529 Ω |
+| 500 W | — | 41,67 A / 0,29 Ω | 2,17 A / 106 Ω |
+| 2.000 W | — | — | 8,70 A / 26,5 Ω |
+
 ## tips | İpuçları
 - Direnç sıcaklıkla değişir: soğuk bir flaman, yanarkenki değerinin çok altında ölçülür.
 - Direnç seçerken hesaplanan gücün en az iki katı anma gücü olan modeli alın.
 - LED'de önce ileri yön gerilimini düşün, ön direnci kalan gerilimle hesaplayın.
+- Çekilen akımı bulduktan sonra uygun iletken kesiti için [kablo kesiti ve gerilim düşümü hesaplama](/tr/kablo-kesiti-gerilim-dusumu-hesaplama/) aracına, aylık tüketim için [elektrik tüketimi ve fatura hesaplama](/tr/elektrik-tuketimi-fatura-hesaplama/) sayfasına geçin.
 
 ## faq | Sık sorulan sorular
 ### Ohm kanunu alternatif akımda geçerli mi?
@@ -42,3 +54,12 @@ Soba, su ısıtıcısı gibi saf omik yüklerde evet. Motorlarda ve elektronik c
 
 ### Ohm kanunu çarkı nedir?
 V, I, R ve P'nin on iki farklı çözüm biçiminin özetidir. Grafiklerin altındaki tabloda yer alır.
+
+### 230 V prizde 16 A sigorta kaç watt taşır?
+Saf omik yükte `230 V × 16 A` = **3.680 W**. Uzun süreli güvenli kullanım için sürekli yükün bu değerin yaklaşık %80'ini (**~2.900 W**) geçmemesi önerilir.
+
+### Watt'tan amper nasıl hesaplanır?
+Tek fazlı saf omik devrede `I = P ÷ V` formülü kullanılır; örneğin 1.500 W'lık bir ısıtıcı 230 V'ta `1.500 ÷ 230` = **6,52 A** çeker. Motorlu cihazlarda güç faktörünü (`cos φ`) de paydaya ekleyin.
+
+### Direnç arttıkça akım ve güç nasıl değişir?
+Gerilim sabitken direnç iki katına çıkarsa akım (`I = V ÷ R`) ve harcanan güç (`P = V² ÷ R`) yarıya düşer. Buna karşılık akım sabit tutuluyorsa direnç iki katına çıktığında ısı gücü (`P = I² × R`) de iki katına çıkar.
