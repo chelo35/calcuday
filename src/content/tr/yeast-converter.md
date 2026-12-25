@@ -26,10 +26,23 @@ Yarım kalıp, yani **21 g yaş maya**, **7 g instant maya** eder; 10 g'lık pak
 
 500 g una bu %1,4 (instant cinsinden) demek; bir iki saatte kabaran normal bir ekmek ya da pizza hamuru. Ekşi mayaya geçmek isterseniz yaklaşık **105 g** aktif ekşi maya gerekir.
 
+### Maya miktarı çevirme tablosu (gram, paket ve kalıp)
+Türkiye'de yaygın paket ve kalıp ölçülerinin dört maya türündeki karşılıkları ve 500 g un için yaklaşık instant yüzdesi:
+
+| Referans ölçü | Yaş maya | Aktif kuru | İnstant kuru | Ekşi maya (≈) | 500 g unda (%) |
+| --- | --- | --- | --- | --- | --- |
+| 1 kalıp yaş maya | 42,0 g | 17,5 g | 14,0 g | 210 g | %2,80 |
+| 1 paket kuru maya | 30,0 g | 12,5 g | 10,0 g | 150 g | %2,00 |
+| Yarım kalıp yaş maya | 21,0 g | 8,75 g | 7,0 g | 105 g | %1,40 |
+| Yarım paket instant | 15,0 g | 6,25 g | 5,0 g | 75 g | %1,00 |
+| 1 çay kaşığı kuru maya | 9,3 g | 3,9 g | 3,1 g | 47 g | %0,62 |
+
 ## tips | İpuçları
 - Aktif kuru mayayı önce ılık suda eritin. İnstant ve ufalanmış yaş maya doğrudan una karışabilir.
 - Mayayı yarıya indirip hamuru bir gece buzdolabında bekletmek daha lezzetli ekmek verir.
 - Tuzu yaş mayanın üzerine doğrudan dökmeyin, önce unla karıştırın.
+- Hamurun su oranını ve fırıncı yüzdesini ayarlamak için [Hamur Hidrasyon Hesaplama](/tr/hamur-hidrasyon-hesaplama/) aracını kullanabilirsiniz.
+- Tarifi farklı tepsi veya porsiyon sayısına göre ölçeklemek için [Tarif ve Porsiyon Ölçekleyici](/tr/tarif-porsiyon-hesaplama/) sayfasına geçebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### 1 paket kuru maya kaç gram yaş mayaya eşit?
