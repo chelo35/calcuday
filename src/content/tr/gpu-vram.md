@@ -1,6 +1,6 @@
 ---
 title: GPU VRAM Hesaplama – LLM Bulut Maliyeti | CalcuDay
-description: 7B veya 70B bir model FP16, FP8 ya da INT4’te ne kadar GPU belleği ister? Kaç A100/H100/H200 gerektiğini, aylık bulut maliyetini ve tahmini token hızını hesaplayın.
+description: 7B veya 70B modelin FP16, FP8 ve INT4 için GPU VRAM ihtiyacını, A100/H100/H200 sayısını, aylık bulut maliyetini ve token hızını hesaplayın.
 h1: Yapay Zekâ GPU VRAM & Bulut Sunucu Hesaplayıcı
 lead: Model boyutunu, hassasiyeti ve bağlam uzunluğunu seçin; bir dil modelinin ne kadar ekran kartı belleği istediğini, kaç GPU gerektiğini ve kiralamanın aylık maliyetini görün.
 ---
@@ -30,10 +30,23 @@ GPU-saati 3,49 $ ve ay boyunca kesintisiz çalışma (730 saat) ile fatura **5.0
 
 Aynı bağlamla 32 kullanıcıya aynı anda hizmet verilecekse her birinin ayrı KV önbelleği olur; ihtiyaç 248 GB’a, kart sayısı dörde çıkar.
 
+### Model boyutuna göre yaklaşık GPU VRAM tablosu (tek kullanıcı)
+Ağırlıklar ve %15 çıkarım/bağlam ek payı dahil yaklaşık bellek ihtiyacı (uzun bağlam veya çoklu kullanıcıda KV önbelleği ayrıca eklenir):
+
+| Model boyutu | FP16 (2 bayt/param) | FP8 (1 bayt/param) | INT4 (≈0,56 bayt) | Örnek tek kart (INT4) |
+| --- | --- | --- | --- | --- |
+| 7B | ≈ 16 GB | ≈ 8 GB | ≈ 5 GB | RTX 4060 / 4090 |
+| 8B | ≈ 18 GB | ≈ 9 GB | ≈ 5 – 6 GB | RTX 4060 / 4090 |
+| 14B | ≈ 32 GB | ≈ 16 GB | ≈ 9 GB | RTX 4090 (24 GB) |
+| 32B | ≈ 74 GB | ≈ 37 GB | ≈ 21 GB | RTX 4090 (24 GB) |
+| 70B | ≈ 157 – 161 GB | ≈ 81 GB | ≈ 45 – 46 GB | A100 / H100 (80 GB) |
+
 ## tips | Boyutlandırma ipuçları
 - Pay bırakın: çıkarım sunucuları istekleri gruplamak için bellek ayırır, %98 dolu bir kart uzun prompt’ları reddeder.
 - INT4’ten önce FP8’i deneyin. Belleği yarıya indirir, kalite kaybı çok azdır; INT4 küçük modellerde akıl yürütmeyi bozabilir.
 - Kullanıcı çoksa belleği KV önbelleği yer. FP8 önbellek, daha kısa bağlam veya paged attention, daha büyük kart almaktan çoğu zaman daha etkilidir.
+- Kendi sunucunuzu kurmak yerine API kullanmanın maliyetini kıyaslamak için [LLM Token ve API Maliyet Hesaplama](/tr/llm-token-api-maliyet-hesaplama/) aracını kullanabilirsiniz.
+- Yapay zekâ ürününüzde birim maliyetin kâr marjına etkisini görmek için [SaaS Churn, LTV ve Değerleme Hesaplama](/tr/saas-churn-ltv-degerleme-hesaplama/) sayfasına geçebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### 8B bir model oyuncu ekran kartında çalışır mı?
@@ -47,3 +60,9 @@ Genellikle sığar. LoRA temel modeli dondurup küçük adaptörler eğitir; 7B 
 
 ### Token hızı kesin mi?
 Hayır. Hesaplama, bağlantı ve yazılım kayıplarını yok sayan teorik bir tavandır. Gerçekte tek kullanıcı bu değerin genellikle %50–80’ini görür.
+
+### INT4 hassasiyetinde 70B model için ne kadar VRAM gerekir?
+70B parametre bir model INT4'e nicemlendiğinde 8.192 token bağlam ve %10 ek payla yaklaşık 46 GB GPU belleğine sığar. Bu sayede iki H100 yerine tek bir 80 GB'lık A100 veya H100 yeterli olur ve aylık bulut maliyeti yarıya iner.
+
+### FP16, FP8 ve INT4 hassasiyetleri arasındaki fark nedir?
+FP16 her parametre için 2 bayt, FP8 ise 1 bayt kullanarak belleği yarıya indirir ve kalite kaybı çok düşüktür. INT4 yaklaşık 0,56 bayt ile en düşük VRAM ihtiyacını sağlar; ancak özellikle küçük modellerde karmaşık akıl yürütme görevlerinde belirgin kalite düşüşü yaratabilir.
