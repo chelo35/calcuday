@@ -1,6 +1,6 @@
 ---
 title: Birikim Hedefi Hesaplama – Aylık Plan | CalcuDay
-description: Belirli bir tarihe kadar hedef tutara ulaşmak için ayda ne kadar biriktirmeniz gerektiğini mevcut birikim, faiz getirisi, enflasyon ve her yıl artan katkıyla hesaplayın; yıllık plan tablosu dahil.
+description: Belirli bir vadede hedef tutara ulaşmak için her ay ne kadar kenara ayırmanız gerektiğini enflasyon ve getiri dahil detaylıca planlayın.
 h1: Birikim Hedefi Hesaplama
 lead: Ev peşinatı, araba, düğün ya da yurt dışı eğitimi. Hedef tutarı ve tarihi girin; her ay ne kadar ayırmanız gerektiğini ve getirinin ne kadarını karşılayacağını görün.
 ---
@@ -25,10 +25,23 @@ Toplam yatırdığınız 547.592 ₺, getiriden gelen ise **452.408 ₺**. Getir
 
 Hedefi bugünkü fiyatla düşünüyorsanız “bugünkü parayla” seçin. %30 enflasyonla 1 milyon ₺'lik hedef 3 yıl sonra 2,2 milyon ₺ eder.
 
+### 3 yılda 1.000.000 ₺ için getiri oranı karşılaştırma tablosu
+**100.000 ₺** başlangıç birikimi ve sabit aylık katkıyla (ay sonu ödemeli, katkı artışı olmadan) farklı yıllık net getiri oranlarının aylık tutara etkisi:
+
+| Yıllık net getiri | Aylık sabit katkı | Toplam yatırılan (başlangıç dahil) | Getiriden gelen |
+| --- | --- | --- | --- |
+| %0 | 25.000 ₺ | 1.000.000 ₺ | 0 ₺ |
+| %20 | 17.396 ₺ | 726.241 ₺ | 273.759 ₺ |
+| %30 | 14.409 ₺ | 618.740 ₺ | 381.260 ₺ |
+| %40 | 11.831 ₺ | 525.916 ₺ | 474.084 ₺ |
+| %50 | 9.586 ₺ | 445.108 ₺ | 554.892 ₺ |
+
 ## tips | İpuçları
 - Yüksek enflasyonda nominal getiri yanıltıcıdır. Ev ya da araba gibi fiyatı artan hedeflerde mutlaka “bugünkü parayla” hesaplayın.
 - Mevduatta stopaj kesilir. Getiriyi net faiz oranıyla girin.
 - Maaş zamlarıyla birlikte katkıyı artırmak hedefi çok daha erişilebilir yapar.
+- Sabit bir başlangıç ve aylık yatırımın vade sonunda ne kadar büyüyeceğini görmek için [Bileşik Faiz Hesaplama](/tr/bilesik-faiz-hesaplama/) aracını kullanabilirsiniz.
+- Bugünkü 1.000.000 ₺ hedefin yıllar içindeki alım gücü kaybını hesaplamak için [Enflasyon Hesaplama](/tr/enflasyon-hesaplama/) sayfasına geçebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Enflasyonu hesaba katmalı mıyım?
@@ -45,3 +58,6 @@ Evet. Hedefi ve birikimi aynı birimde girin, getiri olarak altının ya da döv
 
 ### Hedefe erken ulaşırsam ne olur?
 Tablodaki yıllık bakiye hedefi geçtiği anda biriktirmeyi bırakabilir ya da süreyi kısaltıp yeniden hesaplayabilirsiniz.
+
+### Yıllık katkı artışı ilk yılki aylık tutarı nasıl etkiler?
+Maaş artışına paralel olarak aylık katkıyı her yıl yükseltmek, başlangıçtaki yükü belirgin biçimde hafifletir. Örneğin yukarıdaki %40 getirili 3 yıllık planda sabit ödemeyle ayda 11.831 ₺ gerekirken, yıllık %25 katkı artışıyla ilk yıl 9.783 ₺ yatırmak aynı hedefe ulaştırır.
