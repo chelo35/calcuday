@@ -1,7 +1,7 @@
 ---
-title: Ev Almak mı Kiralamak mı? 30 Yıl | CalcuDay
-description: Konut kredisiyle ev almak mı, kirada kalıp peşinatı ve farkı yatırmak mı? Kira artışı, ev değer artışı, masraflar ve yatırım getirisiyle yıl yıl karşılaştırın.
-h1: Ev Almak mı, Kirada Kalıp Yatırım Yapmak mı?
+title: Ev Satın Almak mı Kiralamak mı? (30 Yıl) | CalcuDay
+description: Ev almak mı yoksa kirada kalıp peşinatı yatırıma yönlendirmek mi mantıklı? Kira artışı, ev değeri ve yatırım getirisiyle 30 yıllık servet farkını hesaplayın.
+h1: Ev Almak mı Kiralamak mı?
 lead: “Kiraya verilen para çöpe gider” sözünü rakamlarla sınayın. Bu hesaplayıcıda kiracı da peşinatı ve aylık farkı yatırıma yönlendirir.
 ---
 ## how | Nasıl kullanılır?
@@ -26,10 +26,23 @@ kiracı serveti    = yatırımlar
 
 Ev fiyatları yılda %32 artarsa ev almak yaklaşık **6. yılda** öne geçer. 10 yılın sonunda ev sahibinin serveti yaklaşık **87,7 milyon ₺**, kiracınınki **76,8 milyon ₺** olur. Rakamlar yüksek enflasyon nedeniyle nominaldir; önemli olan iki seçenek arasındaki **10,9 milyon ₺** farktır.
 
+### Örnek karşılaştırma özeti (5 milyon ₺ ev vs 25.000 ₺ kira, 10 yıl)
+%30 peşinat (1,5 milyon ₺), %36 yıllık kredi faizi, %35 kira artışı, %35 yatırım getirisi ve %32 ev değer artışı için özet tablo:
+
+| Kriter | Ev satın almak | Kirada kalıp yatırmak |
+| --- | --- | --- |
+| Başlangıç peşinatı | 1.500.000 ₺ (eve bağlanır) | 1.500.000 ₺ (yatırıma gider) |
+| 1. ay toplam gider | ≈ 110.247 ₺ (taksit + gider) | 25.000 ₺ (kira) |
+| Başa baş yılı | ≈ 6. yıl | İlk 5 yılda önde |
+| 10. yıl nominal servet | ≈ 87,7 milyon ₺ | ≈ 76,8 milyon ₺ |
+| 10 yıl sonu fark | +10,9 milyon ₺ avantajlı | — |
+
 ## tips | İpuçları
 - Kira artışını gerçekçi girin. Konutlarda kira artışı son yıllarda TÜFE'nin 12 aylık ortalamasına bağlandı ve sözleşme yenilemelerinde bu sınır belirleyici oluyor.
 - Yüksek faiz döneminde taksitler kiradan çok yüksekse aradaki fark ciddi bir yatırım gücü yaratır. Kiracı bu farkı gerçekten biriktiremiyorsa ev almak daha güvenli olabilir.
 - Tapu harcı alıcı ve satıcı için ayrı ayrı %2'dir. Alım ve satış masrafı alanlarına bu oranı ekleyin.
+- Kredi tutarı, vade ve aylık taksit detaylarını ayrıca görmek için [Konut Kredisi Hesaplama](/tr/konut-kredisi-hesaplama/) aracını kullanabilirsiniz.
+- Kiracının peşinat ve aylık farkı yatırmasıyla oluşacak birikimi [Bileşik Faiz Hesaplama Aracı](/tr/bilesik-faiz-hesaplama/) sayfasında ayrıca inceleyebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Nominal rakamlar neden bu kadar büyük?
@@ -43,3 +56,9 @@ Yıllık gider oranının içinde düşünülür. Yüksek aidatlı sitelerde bu 
 
 ### Yatırım getirisi olarak ne girmeliyim?
 Mevduat, fon veya altın gibi gerçekten kullanacağınız aracın vergi sonrası beklenen yıllık getirisini yazın.
+
+### Ev sahibi olmanın toplam maliyeti nasıl hesaplanır?
+Aylık ev sahibi gideri; kredi taksidi ile ev değerinin yıllık gider oranına (emlak vergisi, bakım, sigorta, aidat) düşen aylık payının toplamından oluşur. Alım ve satış dönemindeki tapu harcı da toplam servetten düşülür.
+
+### Ev almak mı kiralamak mı daha mantıklı, neye göre karar verilir?
+Kira, ev fiyatına göre çok düşük ve kredi faizi yüksekse kirada kalıp aradaki farkı düzenli yatırmak ilk yıllarda daha kârlı çıkabilir. Uzun süre aynı evde oturmayı planlıyor ve kredi sonrası farkı düzenli biriktiremiyorsanız satın almak genellikle daha güvenli bir servet oluşturur.
