@@ -1,6 +1,6 @@
 ---
 title: Sıva ve Şap Hesaplama – Çimento ve Kum | CalcuDay
-description: İç sıva, dış cephe sıvası, yatak harcı ya da şap için alan, kalınlık ve karışım oranından çimento torbası, kum ve su miktarını, yaklaşık kuruma süresini ve maliyeti hesaplayın.
+description: Alan ve kalınlık bilgilerini girerek sıva ve şap için gereken çimento torbası ve kum miktarını, toplam maliyeti ve kuruma süresini hesaplayın.
 h1: Sıva ve Şap Hesaplama
 lead: Duvar sıvamak da şap dökmek de aynı soruları getirir: kaç torba çimento, ne kadar kum, ne zaman devam edebilirim?
 ---
@@ -25,10 +25,23 @@ kuruma     ≈ 40 mm'ye kadar mm başına 1 gün, sonrası mm başına 2 gün (�
 
 Boyadan önce yaklaşık **15 gün** kuruma süresi bırakın. Torbası 230 ₺, kumun m³'ü 1.100 ₺ ile malzeme yaklaşık **2.817 ₺** tutar.
 
+### 60 m² için sıva ve şap malzeme karşılaştırma tablosu
+Uygulama türüne göre yaş harç hacmi, 50 kg çimento torbası, elenmiş kum ve tahmini kuruma süresi:
+
+| İş türü | Kalınlık | Oran | Yaş hacim | Çimento (50 kg) | Kum (m³) | Kuruma |
+| --- | --- | --- | --- | --- | --- | --- |
+| İç sıva (kaba + ince) | 15 mm | 1 : 5 | 0,99 m³ | 7 torba | 1,10 m³ | ≈ 15 gün |
+| Dış cephe sıvası | 20 mm | 1 : 4 | 1,32 m³ | 11 torba | 1,40 m³ | ≈ 20 gün |
+| Yatak harcı | 30 mm | 1 : 4 | 1,89 m³ | 15 torba | 2,01 m³ | ≈ 30 gün |
+| Normal şap | 50 mm | 1 : 4 | 3,15 m³ | 25 torba | 3,35 m³ | ≈ 60 gün |
+
 ## tips | İpuçları
 - Sıvadan önce serpme (1 : 3) atın, özellikle beton ve bims yüzeylerde tutunmayı artırır.
 - Şap en az 4 – 5 cm olmalı; yerden ısıtma varsa borunun üstünde 4,5 cm kalmalı.
 - Sıvada ince elenmiş kum, şapta daha iri dere kumu kullanın. Yanlış kum çatlak yapar.
+- Sıva öncesi duvar blok sayısını ve derz harcını hesaplamak için [Tuğla ve Bims Hesaplama](/tr/tugla-bims-hesaplama/) aracını kullanabilirsiniz.
+- Temel, döşeme veya hatıl betonu hacmi için [Beton Hesaplama ve Torba Sayısı](/tr/beton-hesaplama-torba/) sayfasına geçebilirsiniz.
+- Kuruma sonrası yüzey boyası, parke veya fayans metrajı için [Boya, Duvar Kağıdı, Parke ve Fayans Hesaplama](/tr/boya-duvar-kagidi-parke-fayans-hesaplama/) aracına bakabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### 1 m² sıvaya kaç kg çimento gider?
@@ -45,3 +58,9 @@ Evet, elenmiş ve yıkanmış harç kumu en iyisidir. İçinde kil ya da toprak 
 
 ### Şap kaç günde üzerine basılır?
 Çimento şapına genellikle 2 – 3 gün sonra dikkatle basılabilir. Parke ya da laminat için ise kuruma süresinin tamamlanması ve nemin ölçülmesi gerekir.
+
+### Sıva yaparken tutunmayı nasıl artırabilirim?
+Özellikle düzgün beton ve emiciliği yüksek bims yüzeylerde sıvadan önce 1 : 3 oranında cıvık serpme tabakası atılmalıdır. Yüzey hafif priz aldıktan sonra ana sıva katına geçmek dökülme ve boşluk riskini azaltır.
+
+### Yerden ısıtmalı alanlarda şap kalınlığı ne olmalıdır?
+Standart zemin şapında toplam kalınlık en az 4 – 5 cm olarak uygulanır. Yerden ısıtma boruları varsa ısı dağılımı ve çatlak önleme için borunun üstünde ayrıca en az 4,5 cm şap payı bırakılmalıdır.
