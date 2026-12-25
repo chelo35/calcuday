@@ -27,10 +27,20 @@ Ayşe **100.000 ₺** ile başlıyor ve her ay **10.000 ₺** biriktiriyor; biri
 
 Ayşe'nin cebinden çıkan toplam yaklaşık **5,2 milyon ₺**; kalan **20,3 milyon ₺** getiri. Ancak %30 enflasyonla bu birikim bugünün parasıyla yaklaşık **1,85 milyon ₺** eder. Yüksek enflasyonda asıl ölçüt reel değerdir: getiri enflasyonun ancak birkaç puan üzerindeyse büyüme sınırlı kalır.
 
+### 100.000 ₺ Başlangıç Tutarının Bileşik Büyüme Tablosu (Ek Katkı Hariç)
+Yıllık bileşik getiriye göre dönem sonu nominal tutarlar:
+
+| Süre | Yıllık %10 | Yıllık %20 | Yıllık %35 | Yıllık %45 |
+| --- | --- | --- | --- | --- |
+| 3 yıl | 133.100 ₺ | 172.800 ₺ | 246.038 ₺ | 304.863 ₺ |
+| 5 yıl | 161.051 ₺ | 248.832 ₺ | 448.403 ₺ | 640.973 ₺ |
+| 10 yıl | 259.374 ₺ | 619.174 ₺ | 2.010.656 ₺ | 4.108.469 ₺ |
+
 ## tips | İpuçları
 - Reel getiriye odaklanın. %35 getiri, %30 enflasyonda yalnızca yaklaşık %4 reel kazanç demektir.
 - Bireysel Emeklilik Sistemi'nde (BES) yatırdığınız tutara devlet katkısı eklenir; bu katkı, getiriyi fiilen artıran bir unsurdur.
 - Fon yönetim ücretlerine dikkat edin. Yıllık %2-3'lük ücretler uzun vadede birikimin önemli bir kısmını alır.
+- Belirli bir hedef tutar için aylık katkı planı çıkarmaya [birikim hedefi hesaplama](/tr/birikim-hedefi-hesaplama/), alım gücünü ölçmek için [enflasyon hesaplama](/tr/enflasyon-hesaplama/) aracını kullanabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Mevduat faizi bileşik mi işler?
@@ -44,3 +54,9 @@ ABD'deki emeklilik araştırmalarından gelen bir ölçüdür: birikimin ilk yı
 
 ### Döviz ya da altın birikimi için kullanabilir miyim?
 Evet. Para birimini değiştirip o varlığın beklenen getirisini ve ilgili enflasyonu girmeniz yeterli.
+
+### 72 kuralı ile param kaç yılda ikiye katlanır?
+`72 ÷ yıllık getiri (%)` pratik bir tahmindir. Örneğin yıllık **%36** net bileşik getiriyle paranız yaklaşık **2 yılda**, yıllık **%12** getiriyle yaklaşık **6 yılda** ikiye katlanır.
+
+### Aylık mı yoksa yıllık bileşik getiri daha fazla kazandırır?
+Nominal yıllık faiz oranı aynıysa **aylık bileşik** daha fazla kazandırır; çünkü kazanılan getiri her ay yeniden getiri üretmeye başlar. Örneğin %40 nominal yıllık faiz aylık bileşikle yılda yaklaşık **%48,2** efektif getiriye ulaşır.

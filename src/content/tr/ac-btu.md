@@ -28,10 +28,21 @@ Dışarısı **−3 °C** olduğunda oda yaklaşık **1.118 W** ısı kaybeder. 
 
 Klima günde **7 saat**, yılda **100 gün**, COP 4 ile çalışırsa yaklaşık **188 kWh** harcar; ₺3,2'lik tarifeyle yaz başına **₺602** tutar. Odada dört kişi kalırsa yük 6.444 BTU/h'e çıkar.
 
+### Oda Büyüklüğüne Göre Önerilen Klima BTU Tablosu
+Standart **2,60–2,70 m tavan**, orta yalıtım ve normal güneşlenme koşulları için:
+
+| Oda Alanı (m²) | Soğutma Yükü (yakl.) | Önerilen Klima | kW Karşılığı |
+| --- | --- | --- | --- |
+| 10–18 m² | 3.000–5.000 BTU | **9.000 BTU** | ~2,6 kW |
+| 19–28 m² | 5.500–8.500 BTU | **12.000 BTU** | ~3,5 kW |
+| 29–40 m² | 9.000–13.000 BTU | **18.000 BTU** | ~5,3 kW |
+| 41–55 m² | 14.000–19.000 BTU | **24.000 BTU** | ~7,0 kW |
+
 ## tips | İpuçları
 - Güneş alan pencerelere dış jaluzi ya da tente takın; klimanın yükü belirgin azalır.
 - Termostatı 24–26 °C'ye ayarlayın. Her derece düşüş tüketimi yaklaşık %7 artırır.
 - Arada kalırsanız bir üst boyuta çıkın ama iki boy büyük klima almayın.
+- Klimanın aylık elektrik faturasına etkisini detaylı görmek için [elektrik tüketimi ve fatura hesaplama](/tr/elektrik-tuketimi-fatura-hesaplama/), çatı güneşle beslemek için [güneş paneli geri dönüş süresi](/tr/gunes-paneli-geri-donus-hesaplama/) aracını kullanabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Metrekareye kaç BTU klima gerekir?
@@ -45,3 +56,9 @@ Klimanın 1 kWh elektrikle kaç kWh soğutma ürettiğini gösterir. A++ inverte
 
 ### Portatif klima yeterli olur mu?
 Tek parça portatif klimalar sıcak havayı hortumla dışarı atarken kapasitesinin bir kısmını kaybeder. Bu tür cihazlarda hesaplanan değerin yaklaşık %30 üstünü seçin.
+
+### 12.000 BTU inverter klima saatte kaç TL elektrik yakar?
+Tam yükte saatte yaklaşık **0,8–1,1 kWh**, oda soğuduktan sonra inverter modülasyonla ortalama **0,3–0,5 kWh** tüketir. Birim elektrik fiyatınızı çarparak saatlik maliyeti kolayca bulabilirsiniz.
+
+### 18.000 BTU klima için ayrı sigorta ve kablo gerekir mi?
+Evet. Çoğu 18.000 ve 24.000 BTU klima için üreticiler genellikle doğrudan panodan gelen ayrı bir **2,5 mm²** hat ve **16 A–20 A C tipi** sigorta önerir.

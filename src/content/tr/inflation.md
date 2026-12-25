@@ -28,10 +28,22 @@ Ortalama **%30 enflasyonla** bugün **10.000 ₺** olan bir sepet, on yıl sonra
 
 Para yıllık **%40 getirili** bir mevduatta durursa reel getiri yılda yaklaşık **%7,7** olur ve birikim bugünün parasıyla yaklaşık **20.982 ₺** değerine ulaşır. Bu enflasyonda nakdin değeri yalnızca **2 yıl 8 ayda** yarıya iner.
 
+### Enflasyona Göre 10.000 ₺'nin Alım Gücü ve Yarıya İnme Tablosu
+Yıllık ortalama enflasyon oranına göre bugünkü `10.000 ₺`'nin gelecekteki gerçek değeri:
+
+| Yıllık Enflasyon | Yarıya İnme Süresi | 3 Yıl Sonra Alım Gücü | 5 Yıl Sonra Alım Gücü | 10 Yıl Sonra |
+| --- | --- | --- | --- | --- |
+| %10 | ~7,3 yıl | 7.513 ₺ | 6.209 ₺ | 3.855 ₺ |
+| %20 | ~3,8 yıl | 5.787 ₺ | 4.019 ₺ | 1.615 ₺ |
+| %30 | ~2,6 yıl | 4.552 ₺ | 2.693 ₺ | 725 ₺ |
+| %40 | ~2,1 yıl | 3.644 ₺ | 1.859 ₺ | 346 ₺ |
+| %50 | ~1,7 yıl | 2.963 ₺ | 1.317 ₺ | 173 ₺ |
+
 ## tips | İpuçları
 - Mevduat getirisini stopaj sonrası net oranla girin; brüt oran reel getiriyi olduğundan iyi gösterir.
 - Kendi enflasyonunuz TÜFE'den farklı olabilir. Kira ve gıda bütçenizde ağırlıklıysa daha yüksek bir oranla hesaplayın.
 - Uzun vadeli birikimi tek bir araçta tutmayın; mevduat, fon ve dövize endeksli araçları dengeleyerek riski dağıtın.
+- Paranın bileşik büyümesini görmek için [bileşik faiz hesaplama](/tr/bilesik-faiz-hesaplama/), hedefe göre aylık plan için [birikim hedefi hesaplama](/tr/birikim-hedefi-hesaplama/) aracını kullanabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Hangi enflasyon oranını kullanmalıyım?
@@ -45,3 +57,9 @@ Araç ileriye doğru ortalama oranla hesaplar. Geçmiş için ilgili dönemin or
 
 ### Neden basit çıkarma yeterli değil?
 Çünkü etkiler birbirinin üzerine biner. %40 getiri ve %30 enflasyonda fark %10 görünür, gerçek reel getiri ise yaklaşık %7,7'dir.
+
+### %30 enflasyonda maaşım ne kadar artmalı ki alım gücüm korunsun?
+Alım gücünüzü sabit tutmak için net maaşınızın en az yıllık enflasyon kadar (**%30**) artması gerekir. %20 zam alırsanız reel geliriniz `(1,20 ÷ 1,30 − 1)` = **%−7,7** erir.
+
+### Enflasyon 100 üzerinden hangi sıklıkta bileşikleşir?
+Yıllık TÜFE oranları her yıl bir önceki yılın fiyat düzeyi üzerine eklenir. Dolayısıyla üst üste %30 enflasyon iki yılda `%60` değil `(1,30 × 1,30 − 1)` = **`%69`** toplam fiyat artışı yaratır.
