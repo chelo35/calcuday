@@ -25,20 +25,10 @@ Toplam yatırdığınız 547.592 ₺, getiriden gelen ise **452.408 ₺**. Getir
 
 Hedefi bugünkü fiyatla düşünüyorsanız “bugünkü parayla” seçin. %30 enflasyonla 1 milyon ₺'lik hedef 3 yıl sonra 2,2 milyon ₺ eder.
 
-### 1.000.000 ₺ Hedef İçin Gereken Aylık Birikim Tablosu
-Başlangıç birikimi **0 ₺**, sabit aylık katkı (ay sonu ödemeli, yıllık bileşik getiri üzerinden):
-
-| Süre | Getirisiz (%0) | Net %20 Yıllık | Net %35 Yıllık | Net %45 Yıllık |
-| --- | --- | --- | --- | --- |
-| 2 yıl | 41.667 ₺ | 34.482 ₺ | 30.119 ₺ | 27.600 ₺ |
-| 3 yıl | 27.778 ₺ | 20.892 ₺ | 16.906 ₺ | 14.700 ₺ |
-| 5 yıl | 16.667 ₺ | 10.351 ₺ | 7.129 ₺ | 5.541 ₺ |
-
 ## tips | İpuçları
 - Yüksek enflasyonda nominal getiri yanıltıcıdır. Ev ya da araba gibi fiyatı artan hedeflerde mutlaka “bugünkü parayla” hesaplayın.
 - Mevduatta stopaj kesilir. Getiriyi net faiz oranıyla girin.
 - Maaş zamlarıyla birlikte katkıyı artırmak hedefi çok daha erişilebilir yapar.
-- Mevcut paranın büyümesini görmek için [bileşik faiz hesaplama](/tr/bilesik-faiz-hesaplama/), paranın gelecekteki alım gücü için [enflasyon hesaplama](/tr/enflasyon-hesaplama/) aracını kullanabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Enflasyonu hesaba katmalı mıyım?
@@ -55,9 +45,3 @@ Evet. Hedefi ve birikimi aynı birimde girin, getiri olarak altının ya da döv
 
 ### Hedefe erken ulaşırsam ne olur?
 Tablodaki yıllık bakiye hedefi geçtiği anda biriktirmeyi bırakabilir ya da süreyi kısaltıp yeniden hesaplayabilirsiniz.
-
-### Mevduat stopajı sonucu ne kadar etkiler?
-Stopaj oranını brüt faizden düşerek net getiriyi bulabilirsiniz. Örneğin %45 brüt mevduat faizinde %15 stopaj varsa net yıllık getiri `45 × 0,85` = **%38,25** olur; aracı net oranla çalıştırmak daha gerçekçi plan verir.
-
-### Aylık katkıyı her yıl artırmak ne kazandırır?
-İlk aylarda bütçenizi zorlamadan başlayıp maaş zamları oranında katkıyı büyütürseniz aynı hedefe çok daha düşük başlangıç tutarıyla ulaşabilirsiniz; örnekte ilk yıl **9.783 ₺** ile başlayıp 3 yılda 1 milyon ₺'ye ulaşılıyor.

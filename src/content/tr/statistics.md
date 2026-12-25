@@ -29,20 +29,10 @@ Bir öğretmen 12 öğrencinin 100 üzerinden puanlarını giriyor: **72, 85, 90
 
 11 serbestlik derecesinde t = 2,201 olduğundan hata payı **± 5,81**, %95 güven aralığı **75,7 ile 87,3** arasıdır. %99'da aralık 73,3–89,7'ye genişler, %90'da 76,8–86,2'ye daralır.
 
-### Güven Düzeyine Göre Kritik Değerler (z ve t Tablosu)
-Örneklem büyüklüğü küçükken Student t, büyükken normal dağılım `z` değeri kullanılır:
-
-| Güven Düzeyi | `α` | Büyük Örneklem (`z`) | `n = 10` (`df = 9`) | `n = 20` (`df = 19`) |
-| --- | --- | --- | --- | --- |
-| %90 | 0,10 | 1,645 | 1,833 | 1,729 |
-| %95 | 0,05 | 1,960 | 2,262 | 2,093 |
-| %99 | 0,01 | 2,576 | 3,250 | 2,861 |
-
 ## tips | İpuçları
 - Grubun tamamını ölçmediyseniz örneklem seçeneğini kullanın. n − 1'e bölmek, ortalamanın aynı veriden tahmin edilmesinden doğan sapmayı düzeltir.
 - Hata payını yarıya indirmek için yaklaşık dört kat veri gerekir.
 - Tek bir uç değer ortalamayı çekiyorsa medyanı ve çeyrekler açıklığını raporlayın.
-- Ders notları ve final hedefi için [not ortalaması ve final notu hesaplama](/tr/not-ortalamasi-final-notu-hesaplama/), diğer eğitim ve mutfak araçları için [matematik ve eğitim hesaplayıcılarına](/tr/matematik-egitim-mutfak-hesaplama/) geçebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### %95 güven aralığı ne anlama gelir?
@@ -56,9 +46,3 @@ Evet, “7,5” 7,5 olarak okunur. Bu durumda değerleri boşluk ya da noktalı 
 
 ### Değişim katsayısı ne işe yarar?
 Standart sapmanın ortalamaya oranıdır. Farklı ölçeklerdeki verileri, örneğin 100 üzerinden notlarla 20 üzerinden notları, yayılım açısından karşılaştırmanızı sağlar; örnekteki sınıf için %11,2'dir.
-
-### Örneklem (`n − 1`) ve ana kütle (`n`) standart sapması arasındaki fark nedir?
-Tüm grubu ölçüyorsanız (ör. bir sınıfın tamamı) `n`'ye bölünen ana kütle standart sapması (`σ`) kullanılır. Büyük bir kitleden seçilen bir parçayı ölçüyorsanız sapmayı düzeltmek için `n − 1`'e bölünen örneklem standart sapması (`s`) tercih edilir.
-
-### Hata payını küçültmek için kaç kat veri gerekir?
-Standart hata `1 / √n` ile küçülür; bu yüzden güven aralığını yarıya indirmek için veri sayısını **4 katına**, üçte birine indirmek için **9 katına** çıkarmak gerekir.
