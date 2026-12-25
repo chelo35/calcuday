@@ -1,5 +1,5 @@
 ---
-title: Inflation Calculator – Purchasing Power & Real Return | CalcuDay
+title: Inflation Calculator – Purchasing Power | CalcuDay
 description: See what today’s money will be worth in the future, how fast inflation halves it and whether your savings interest beats inflation in real terms.
 h1: Inflation & Purchasing Power Calculator
 lead: Inflation is a quiet tax on cash. See how much today’s money will still buy, what the same shopping basket will cost later and whether your savings keep up.

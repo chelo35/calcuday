@@ -1,5 +1,5 @@
 ---
-title: Tilgungsrechner mit Sondertilgung – Rate, Zinsen & Ersparnis | CalcuDay
+title: Tilgungsrechner mit Sondertilgung | CalcuDay
 description: Berechnen Sie Monatsrate, Gesamtzinsen und Restschuld Ihrer Baufinanzierung und sehen Sie sofort, wie viel eine Sondertilgung spart. Kostenlos, ohne Anmeldung.
 h1: Tilgungsrechner mit Sondertilgung
 lead: Monatsrate, Zinskosten und Restschuld auf einen Blick – und die ehrliche Antwort auf die Frage, ob sich eine Sondertilgung für Ihr Darlehen lohnt.

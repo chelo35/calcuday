@@ -1,5 +1,5 @@
 ---
-title: Calculadora para pagar deudas – método avalancha vs bola de nieve | CalcuDay
+title: Calculadora para pagar deudas | CalcuDay
 description: Introduce hasta cinco deudas y descubre cuándo quedarás libre con el método avalancha o bola de nieve, cuántos intereses pagarás y cuándo se cancela cada una.
 h1: Plan para pagar deudas: avalancha o bola de nieve
 lead: Tarjeta, préstamo del coche, préstamo personal… ponlo todo en una pantalla, decide cuánto pagas al mes y elige el orden que te libera antes y más barato.

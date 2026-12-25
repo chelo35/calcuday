@@ -1,5 +1,5 @@
 ---
-title: Calculadora de mortero, enfoscado y solera – cemento y arena | CalcuDay
+title: Calculadora de mortero y solera | CalcuDay
 description: Calcula los sacos de cemento, la arena y el agua para enfoscado, revoco exterior, capa de agarre o solera según la superficie, el espesor y la dosificación, con tiempo de secado y coste.
 h1: Calculadora de enfoscado, mortero y solera
 lead: Enfoscar una pared o hacer un recrecido de suelo plantea las mismas dudas: cuántos sacos de cemento, cuánta arena y cuánto hay que esperar para seguir.

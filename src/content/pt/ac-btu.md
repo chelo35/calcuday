@@ -1,5 +1,5 @@
 ---
-title: Calculadora de BTU para ar-condicionado – capacidade ideal | CalcuDay
+title: Calculadora de BTU para ar-condicionado | CalcuDay
 description: Descubra quantos BTUs seu cômodo precisa pela área, pé-direito, incidência de sol, isolamento e número de pessoas. Mostra também a potência de aquecimento e o gasto na conta de luz.
 h1: Calculadora de BTU para ar-condicionado
 lead: Um aparelho pequeno demais não dá conta no verão; um grande demais liga e desliga o tempo todo e gasta à toa. Calcule a capacidade certa para o seu cômodo.

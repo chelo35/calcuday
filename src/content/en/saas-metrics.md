@@ -1,5 +1,5 @@
 ---
-title: SaaS Churn, LTV & Valuation Calculator – MRR, CAC Payback | CalcuDay
+title: SaaS Churn, LTV & Valuation Calculator | CalcuDay
 description: Calculate ARR, customer lifetime value, LTV:CAC, CAC payback and net revenue retention, project MRR with churn and new sales, and value the business on an ARR multiple.
 h1: SaaS Churn, LTV & Valuation Calculator
 lead: Churn is the number that quietly decides a subscription company’s ceiling. Enter today’s customers and pricing to see the unit economics, where MRR is heading and what the business could be worth.

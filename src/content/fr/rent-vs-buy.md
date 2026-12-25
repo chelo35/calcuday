@@ -1,5 +1,5 @@
 ---
-title: Louer ou acheter ? Simulateur de patrimoine sur 30 ans | CalcuDay
+title: Louer ou acheter ? (30 ans) | CalcuDay
 description: Faut-il acheter sa résidence principale ou louer et placer la différence ? Comparez le patrimoine année après année avec frais de notaire, entretien, valorisation et rendement.
 h1: Louer ou acheter : le comparatif sur 30 ans
 lead: « Acheter, c’est s’enrichir, louer, c’est jeter son argent » : ce simulateur vérifie l’adage en donnant au locataire le droit de placer son apport.

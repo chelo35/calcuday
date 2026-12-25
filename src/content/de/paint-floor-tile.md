@@ -1,5 +1,5 @@
 ---
-title: Farbe, Tapete, Laminat & Fliesen berechnen – Bedarfsrechner | CalcuDay
+title: Farbe, Laminat & Fliesen berechnen | CalcuDay
 description: Wandfarbe in Litern, Tapetenrollen, Pakete Laminat oder Parkett, Anzahl der Fliesen und Sockelleisten für einen Raum berechnen – mit Abzug für Türen und Fenster, Verschnitt und Einkaufsliste.
 h1: Farbe, Tapete, Parkett & Fliesen: Bedarfsrechner
 lead: Raummaße einmal eingeben und alles sehen, was für Wände und Boden in den Einkaufswagen muss – inklusive Verschnitt und Materialkosten.

@@ -1,5 +1,5 @@
 ---
-title: Calcul enduit, mortier et chape – ciment et sable nécessaires | CalcuDay
+title: Calcul enduit, mortier et chape | CalcuDay
 description: Calculez les sacs de ciment, le sable et l'eau pour un enduit ciment, un crépi extérieur, une chape ou un lit de mortier selon la surface, l'épaisseur et le dosage, avec temps de séchage et coût.
 h1: Calcul enduit, mortier et chape
 lead: Enduire un mur ou couler une chape pose toujours les mêmes questions : combien de sacs de ciment, quelle quantité de sable et combien de temps avant la suite des travaux ?

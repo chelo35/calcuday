@@ -1,5 +1,5 @@
 ---
-title: Sorumluluk Reddi – sonuçlar tahmindir, tavsiye değildir | CalcuDay
+title: Sorumluluk Reddi ve Tahmin Bilgisi | CalcuDay
 description: CalcuDay sonuçları bilgi amaçlıdır; finansal, hukuki veya mühendislik tavsiyesi değildir. Finans, inşaat ve enerji hesaplayıcılarımızın sınırlarını okuyun.
 h1: Sorumluluk reddi
 ---

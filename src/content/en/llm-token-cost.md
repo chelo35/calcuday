@@ -1,5 +1,5 @@
 ---
-title: LLM Token & API Cost Calculator – OpenAI, Claude, Gemini, Grok, DeepSeek | CalcuDay
+title: LLM Token & API Cost Calculator | CalcuDay
 description: Estimate your monthly AI API bill from tokens per request and traffic. Compare GPT, Claude, Gemini and DeepSeek prices side by side, with caching and batch discounts.
 h1: AI LLM Token & API Cost Calculator
 lead: Describe one typical request and how often it runs. The calculator prices the same workload on 32 current models from OpenAI, Anthropic, Google, xAI, Mistral, Alibaba, DeepSeek, Amazon and Meta, so you can see the bill before you pick a model.

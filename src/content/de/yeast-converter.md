@@ -1,5 +1,5 @@
 ---
-title: Hefe-Umrechner – Frischhefe in Trockenhefe umrechnen | CalcuDay
+title: Hefe-Umrechner – Frisch zu Trocken | CalcuDay
 description: Frischhefe, aktive Trockenhefe, Instant-Trockenhefe und Sauerteig umrechnen, in Gramm, Teelöffeln, Würfeln und Päckchen, mit Dosierung in Prozent vom Mehl.
 h1: Hefe-Umrechner: Frischhefe & Trockenhefe
 lead: Das Rezept verlangt einen halben Würfel Frischhefe, im Schrank liegt nur ein Päckchen Trockenhefe. Geben Sie ein, was im Rezept steht, und lesen Sie die gleiche Triebkraft in jeder anderen Form ab.

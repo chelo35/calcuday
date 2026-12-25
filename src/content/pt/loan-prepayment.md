@@ -1,5 +1,5 @@
 ---
-title: Simulador de amortização antecipada – juros economizados | CalcuDay
+title: Simulador de amortização antecipada | CalcuDay
 description: Veja quanto de juros você economiza ao amortizar o financiamento ou antecipar parcelas, reduzindo prazo ou parcela, e compare com investir o mesmo dinheiro.
 h1: Simulador de amortização antecipada
 lead: Amortizar uma dívida rende exatamente a taxa do financiamento, sem risco. Mas e se o dinheiro rendesse mais investido? O simulador coloca tudo lado a lado.

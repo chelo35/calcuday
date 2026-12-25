@@ -1,5 +1,5 @@
 ---
-title: Brütten Nete Maaş Hesaplama – Saatlik Ücret ve Zam Hesabı | CalcuDay
+title: Brütten Nete Maaş Hesaplama | CalcuDay
 description: Brüt maaşınızı aylık, haftalık, günlük ve saatlik nete çevirin. Değiştirilebilir SGK ve gelir vergisi oranları, ülke şablonları ve zammın nete gerçek etkisi.
 h1: Brütten Nete Maaş, Saatlik Ücret ve Zam Hesaplayıcı
 lead: Hesabınıza gerçekte ne yattığını, kesintilerden sonra bir saatinizin kaç lira ettiğini ve zammın ne kadarının cebinize kaldığını görün.

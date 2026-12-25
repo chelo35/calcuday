@@ -1,5 +1,5 @@
 ---
-title: Brutto-Netto-Rechner mit Stundenlohn & Gehaltserhöhung | CalcuDay
+title: Brutto-Netto-Rechner & Stundenlohn | CalcuDay
 description: Berechnen Sie Ihr Nettogehalt pro Monat, Woche und Stunde aus dem Brutto. Anpassbare Sätze für Lohnsteuer und Sozialabgaben, Länder-Vorlagen und Netto-Effekt einer Erhöhung.
 h1: Brutto-Netto-Rechner mit Stundenlohn und Gehaltserhöhung
 lead: Was bleibt vom Brutto übrig, wie hoch ist Ihr echter Netto-Stundenlohn und wie viel einer Gehaltserhöhung kommt wirklich auf dem Konto an?

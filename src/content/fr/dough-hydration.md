@@ -1,5 +1,5 @@
 ---
-title: Calcul d'hydratation de pâte – pain, baguette, pizza | CalcuDay
+title: Hydratation de pâte – pain et pizza | CalcuDay
 description: Calculez farine, eau, sel, levure, huile et sucre en pourcentages du boulanger pour baguette, pizza ou focaccia, avec levure fraîche, sèche ou levain.
 h1: Hydratation de la pâte et pourcentages du boulanger
 lead: Les boulangers raisonnent en pourcentage de la farine : la même recette marche pour un pâton comme pour une fournée entière. Dites combien de pâte il vous faut et quelle hydratation vous visez.

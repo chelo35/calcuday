@@ -1,5 +1,5 @@
 ---
-title: À propos de CalcuDay – qui crée ces calculateurs gratuits et pourquoi
+title: À propos de CalcuDay – Calculateurs gratuits
 description: CalcuDay est un site indépendant de calculateurs édité par Çelebi Şahin. Découvrez comment les outils sont conçus, vérifiés et mis à jour, et comment le site est financé.
 h1: À propos de CalcuDay
 ---

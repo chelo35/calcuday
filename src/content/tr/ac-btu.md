@@ -1,5 +1,5 @@
 ---
-title: Klima BTU Hesaplama – Oda İçin Kaç BTU Klima Gerekir? | CalcuDay
+title: Klima BTU Hesaplama – Oda Büyüklüğü | CalcuDay
 description: Odanın metrekaresi, tavan yüksekliği, güneş cephesi, yalıtımı ve kişi sayısına göre gereken klima BTU değerini, ısıtma kapasitesini ve yaz boyu elektrik maliyetini hesaplayın.
 h1: Oda Klima BTU ve Isıtma Kapasitesi Hesaplama
 lead: Küçük klima ağustos sıcağında durmadan çalışır ama odayı soğutamaz; büyük klima sık sık kapanıp açılır ve nemi alamaz. Doğru kapasiteyi odanın gerçek özelliklerinden hesaplayın.

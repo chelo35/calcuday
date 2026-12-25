@@ -1,5 +1,5 @@
 ---
-title: Standard Deviation & Confidence Interval Calculator | CalcuDay
+title: Standard Deviation & Confidence Interval | CalcuDay
 description: Paste a list of numbers and get the mean, median, quartiles, sample or population standard deviation, standard error and a 90, 95 or 99 % confidence interval for the mean.
 h1: Standard Deviation & Confidence Interval Calculator
 lead: Two classes can share the same average and still look nothing alike. Paste your numbers to see how far they spread, and how precisely they pin down the true mean.

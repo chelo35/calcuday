@@ -1,5 +1,5 @@
 ---
-title: Quiénes somos – quién crea estas calculadoras gratis y por qué | CalcuDay
+title: Quiénes somos – Calculadoras gratis | CalcuDay
 description: CalcuDay es un sitio independiente de calculadoras gestionado por Çelebi Şahin. Descubre cómo se crean, revisan y actualizan las herramientas y cómo se financia el sitio.
 h1: Quiénes somos
 ---

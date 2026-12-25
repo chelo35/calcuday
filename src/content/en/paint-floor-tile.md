@@ -1,5 +1,5 @@
 ---
-title: Paint, Wallpaper, Flooring & Tile Calculator for a Room | CalcuDay
+title: Paint, Flooring & Tile Calculator | CalcuDay
 description: Estimate gallons of paint, wallpaper rolls, flooring boxes, tile count and baseboard for one room, with doors and windows deducted, waste added and a full shopping list.
 h1: Paint, Wallpaper, Flooring & Tile Estimator
 lead: Enter the room once and get everything you need to buy for the walls and floor: paint or wallpaper, flooring or tiles, and baseboard, with a sensible waste allowance and the total material cost.

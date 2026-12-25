@@ -1,5 +1,5 @@
 ---
-title: Calculadora de custo de tokens LLM e API – OpenAI, Claude, Gemini, Grok, DeepSeek | CalcuDay
+title: Calculadora de tokens LLM e API | CalcuDay
 description: Estime a conta mensal de uma API de IA a partir dos tokens por requisição e do volume. Compare preços de GPT, Claude, Gemini e DeepSeek com cache e desconto em lote.
 h1: Custo de tokens LLM e API de IA
 lead: Descreva uma requisição típica e quantas vezes ela roda. A calculadora precifica exatamente essa carga em 32 modelos atuais da OpenAI, Anthropic, Google, xAI, Mistral, Alibaba, DeepSeek, Amazon e Meta, antes de a fatura chegar.

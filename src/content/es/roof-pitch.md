@@ -1,5 +1,5 @@
 ---
-title: Calculadora de pendiente de tejado, superficie y número de tejas | CalcuDay
+title: Pendiente de tejado y tejas | CalcuDay
 description: Convierte la pendiente del tejado entre grados y porcentaje, calcula la superficie real, la altura de cumbrera y la longitud del faldón, y estima tejas, lámina impermeable y caballetes.
 h1: Pendiente, superficie y materiales del tejado
 lead: Un tejado inclinado siempre es más grande que la planta que cubre. Indica la planta del edificio y la pendiente y obtén la superficie real y la lista de materiales para tejados a una, dos o cuatro aguas.

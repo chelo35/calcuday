@@ -1,5 +1,5 @@
 ---
-title: Business Days Calculator – Working Days Between Two Dates | CalcuDay
+title: Business Days Between Two Dates | CalcuDay
 description: Count business days between two dates or find the deadline N working days from now, skipping weekends and US federal holidays (or German, French, Spanish, Brazilian and Turkish ones).
 h1: Business Days Between Two Dates
 lead: Ten business days sound simple until a federal holiday lands in the middle. Pick two dates, or a start and a number of days, and get the exact count, the deadline and the working hours.

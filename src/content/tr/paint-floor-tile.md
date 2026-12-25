@@ -1,5 +1,5 @@
 ---
-title: Boya, Duvar Kağıdı, Parke ve Fayans Metrajı Hesaplama | CalcuDay
+title: Boya, Parke ve Fayans Metrajı Hesaplama | CalcuDay
 description: Bir oda için kaç litre boya, kaç rulo duvar kağıdı, kaç paket parke ya da kaç adet fayans gerektiğini kapı ve pencereleri düşerek, fire payıyla birlikte hesaplayın.
 h1: Boya, Duvar Kağıdı, Parke ve Fayans Metrajı
 lead: Odanın ölçülerini girin; duvarlar ve zemin için fireli, fiyatlı ve eksiksiz bir alışveriş listesi alın.

@@ -1,5 +1,5 @@
 ---
-title: Mauerstein-Rechner – Steine, Mörtel und Zement für eine Wand | CalcuDay
+title: Mauerstein-Rechner – Steine & Mörtel | CalcuDay
 description: Berechnen Sie die Anzahl Ziegel, Kalksandsteine oder Blöcke für eine Wand abzüglich Türen und Fenster, dazu Mörtelmenge, Zementsäcke, Sand und Materialkosten.
 h1: Mauerstein- & Ziegelrechner mit Mörtel
 lead: Wand ausmessen, Steinformat wählen, Einkaufsliste ablesen: Steine mit Verschnitt, Zementsäcke, Sand und Kosten.

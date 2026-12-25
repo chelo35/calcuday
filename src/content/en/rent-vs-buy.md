@@ -1,5 +1,5 @@
 ---
-title: Rent vs Buy Calculator – 30-Year Net Worth Comparison | CalcuDay
+title: Rent vs Buy Calculator (30-Year Plan) | CalcuDay
 description: Should you buy a home or rent and invest the difference? Compare net worth year by year with mortgage, upkeep, appreciation, rent increases and investment returns.
 h1: Rent vs Buy Calculator
 lead: Buying is not automatically “building equity” and renting is not automatically “throwing money away”. Compare both paths fairly, including what the renter invests.

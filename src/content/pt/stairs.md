@@ -1,5 +1,5 @@
 ---
-title: Calculadora de escada – degraus, espelho, piso e inclinação | CalcuDay
+title: Calculadora de escada e degraus | CalcuDay
 description: A partir do pé-direito entre pisos, calcule a quantidade de degraus, a altura do espelho, o piso pela fórmula de Blondel, o ângulo, o comprimento em planta e a longarina, com desenho lateral.
 h1: Calculadora de escada: degraus e inclinação
 lead: Escada confortável tem todos os espelhos iguais, piso compatível com o passo e inclinação entre 30 e 37 graus. Comece pela altura a vencer e deixe o resto com a calculadora.

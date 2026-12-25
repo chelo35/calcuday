@@ -1,5 +1,5 @@
 ---
-title: Calculadora de rentabilidad de placas solares – amortización | CalcuDay
+title: Rentabilidad de placas solares | CalcuDay
 description: ¿En cuántos años se amortizan las placas solares? Calcula el ahorro a 25 años y la TIR con autoconsumo, compensación de excedentes, pérdida de rendimiento y subida de la luz.
 h1: Calculadora de rentabilidad de placas solares
 lead: Instalar placas en el tejado es una inversión a largo plazo. Comprueba en qué año empiezas a ganar dinero y cuánto influye aprovechar la energía mientras la produces.

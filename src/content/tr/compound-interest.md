@@ -1,5 +1,5 @@
 ---
-title: Bileşik Faiz Hesaplama ve Emeklilik Birikim Simülatörü | CalcuDay
+title: Bileşik Faiz ve Birikim Hesaplama | CalcuDay
 description: Aylık birikim ve bileşik getiriyle paranızın yıllar içinde nasıl büyüdüğünü, enflasyondan arındırılmış değerini ve %4 kuralıyla aylık gelirini hesaplayın.
 h1: Bileşik Faiz ve Emeklilik Birikim Simülatörü
 lead: Bileşik getiri başta yavaş, sonra çok hızlı büyür. Dönem sonu birikiminizi, bunun ne kadarının getiri olduğunu ve bugünün parasıyla değerini görün.

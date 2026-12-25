@@ -1,5 +1,5 @@
 ---
-title: Calculadora de horas extras – 50 %, 100 % e adicional noturno | CalcuDay
+title: Calculadora de horas extras | CalcuDay
 description: Calcule o valor da hora a partir do salário com o divisor 220 e o pagamento de horas extras a 50 % e 100 %, domingos, feriados e adicional noturno, com estimativa líquida.
 h1: Calculadora de horas extras
 lead: A hora extra é paga por hora, mas o salário aparece por mês. Informe o salário, as horas a mais e os percentuais para ver quanto elas valem de verdade.

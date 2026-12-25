@@ -1,5 +1,5 @@
 ---
-title: Calculadora de inflación – poder adquisitivo y rentabilidad real | CalcuDay
+title: Calculadora de inflación y poder real | CalcuDay
 description: Calcula cuánto valdrá tu dinero en el futuro, cuánto poder adquisitivo pierdes con la inflación y si tu cuenta remunerada o tus depósitos la superan.
 h1: Calculadora de inflación y poder adquisitivo
 lead: La inflación es un impuesto silencioso sobre el dinero parado. Descubre cuánto podrás comprar con tus ahorros y si tu cuenta remunerada te protege.

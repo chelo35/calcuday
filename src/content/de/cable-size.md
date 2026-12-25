@@ -1,5 +1,5 @@
 ---
-title: Kabelquerschnitt berechnen – Spannungsfall & Belastbarkeit | CalcuDay
+title: Kabelquerschnitt berechnen – Spannungsfall | CalcuDay
 description: Den richtigen Leitungsquerschnitt in mm² aus Strom, Leitungslänge und zulässigem Spannungsfall berechnen. Für Kupfer und Aluminium, Wechsel-, Dreh- und Gleichstrom, mit AWG-Vergleich.
 h1: Kabelquerschnitt & Spannungsfall berechnen
 lead: Eine Leitung muss zwei Bedingungen erfüllen: Sie darf nicht zu warm werden, und am Ende muss genug Spannung ankommen. Bei langen Leitungen entscheidet fast immer der Spannungsfall.

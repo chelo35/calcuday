@@ -1,5 +1,5 @@
 ---
-title: Calculadora de meta de poupança – quanto guardar por mês | CalcuDay
+title: Calculadora de meta de poupança | CalcuDay
 description: Descubra quanto precisa guardar por mês para chegar a uma meta numa data, contando o que já tem, o rendimento, a inflação e aportes que sobem todo ano, com plano ano a ano.
 h1: Calculadora de meta de poupança
 lead: A entrada do apartamento, um carro, uma viagem. Defina o valor e a data, e a calculadora mostra quanto guardar por mês e quanto os juros vão cobrir.

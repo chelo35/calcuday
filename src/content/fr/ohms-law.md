@@ -1,5 +1,5 @@
 ---
-title: Calcul loi d’Ohm – tension, intensité, résistance et puissance | CalcuDay
+title: Calcul loi d'Ohm – V, A, Ω, W | CalcuDay
 description: Saisissez deux grandeurs parmi tension, intensité, résistance et puissance pour calculer les deux autres, avec affichage en mA, kΩ ou kW, schéma du circuit et les 12 formules.
 h1: Loi d’Ohm, puissance et résistance
 lead: Quatre grandeurs, deux équations. Donnez deux valeurs, le calculateur trouve les autres et montre le courant nécessaire pour la même puissance sous d’autres tensions.

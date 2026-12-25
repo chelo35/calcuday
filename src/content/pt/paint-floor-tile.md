@@ -1,5 +1,5 @@
 ---
-title: Calcular tinta, papel de parede, piso laminado e porcelanato | CalcuDay
+title: Calculadora de tinta, piso e azulejo | CalcuDay
 description: Litros de tinta, rolos de papel de parede, caixas de piso ou porcelanato e metros de rodapé para um cômodo, descontando portas e janelas e somando a perda de corte.
 h1: Tinta, papel de parede e piso: quanto comprar
 lead: Digite as medidas do cômodo e receba a lista de compras completa para paredes e chão, com perda incluída e o custo de cada material.

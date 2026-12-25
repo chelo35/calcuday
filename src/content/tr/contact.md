@@ -1,5 +1,5 @@
 ---
-title: İletişim – hata bildirin veya yeni hesaplayıcı önerin | CalcuDay
+title: İletişim – Hata Bildirimi ve Öneri | CalcuDay
 description: Hesaplama hatası bildirmek, yeni araç önermek, gizlilik sorusu sormak veya iş birliği için CalcuDay'e e-postayla ulaşın.
 h1: İletişim
 ---

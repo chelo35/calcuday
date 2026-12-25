@@ -1,5 +1,5 @@
 ---
-title: Calculateur d’inflation – perte de pouvoir d’achat et rendement réel | CalcuDay
+title: Calculateur d'inflation et pouvoir d'achat | CalcuDay
 description: Calculez la valeur future de votre argent, le temps qu’il faut à l’inflation pour la diviser par deux et le rendement réel de votre livret d’épargne.
 h1: Calculateur d’inflation et de pouvoir d’achat
 lead: L’inflation grignote discrètement l’argent qui dort. Découvrez ce que vaudront vos euros demain et si votre livret protège vraiment votre épargne.

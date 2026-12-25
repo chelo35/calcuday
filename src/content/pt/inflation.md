@@ -1,5 +1,5 @@
 ---
-title: Calculadora de inflação – poder de compra e juro real | CalcuDay
+title: Calculadora de inflação e juro real | CalcuDay
 description: Calcule quanto seu dinheiro valerá no futuro, quanto poder de compra a inflação leva e se sua aplicação rende acima do IPCA, com o juro real exato.
 h1: Calculadora de inflação e poder de compra
 lead: A inflação corrói o dinheiro parado em silêncio. Veja quanto seus reais vão comprar no futuro e se a sua aplicação ganha da inflação de verdade.

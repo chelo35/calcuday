@@ -1,5 +1,5 @@
 ---
-title: GPU-VRAM-Rechner für LLMs – A100, H100 & Cloud-Kosten | CalcuDay
+title: GPU-VRAM-Rechner für LLMs & Cloud | CalcuDay
 description: Wie viel GPU-Speicher braucht ein 7B- oder 70B-Modell in FP16, FP8 oder INT4? Anzahl A100/H100/H200, monatliche Cloud-Kosten und geschätzte Token-Geschwindigkeit.
 h1: KI-GPU-VRAM- & Cloud-Server-Rechner
 lead: Modellgröße, Genauigkeit und Kontextlänge wählen – und sofort sehen, wie viel Grafikspeicher ein Sprachmodell belegt, wie viele GPUs nötig sind und was die Miete im Monat kostet.

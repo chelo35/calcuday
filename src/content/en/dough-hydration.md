@@ -1,5 +1,5 @@
 ---
-title: Dough Hydration Calculator – Pizza & Bread Baker's Percentage | CalcuDay
+title: Dough Hydration Calculator – Pizza & Bread | CalcuDay
 description: Work out flour, water, salt, yeast, oil and sugar for pizza or bread from the number and weight of dough balls, with any hydration, instant, active dry or fresh yeast and sourdough starter.
 h1: Pizza & Bread Dough Hydration Calculator
 lead: Bakers write recipes as percentages of the flour, so a formula works for one pizza or forty. Tell the calculator how much dough you need and how wet you want it.

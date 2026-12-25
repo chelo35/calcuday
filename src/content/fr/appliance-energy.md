@@ -1,5 +1,5 @@
 ---
-title: Calcul consommation électrique des appareils – kWh et facture | CalcuDay
+title: Consommation électrique – kWh et coût | CalcuDay
 description: Saisissez la puissance et la durée d’utilisation de vos appareils pour connaître leur consommation en kWh, leur coût mensuel et annuel et l’appareil le plus énergivore.
 h1: Consommation électrique de vos appareils et facture mensuelle
 lead: La facture d’électricité affiche un montant global. Ce calculateur répartit la dépense appareil par appareil pour savoir où agir en premier.

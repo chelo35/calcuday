@@ -1,5 +1,5 @@
 ---
-title: Calculadora de pendiente – grados a porcentaje y al revés | CalcuDay
+title: Calculadora de pendiente (% y grados) | CalcuDay
 description: Convierte una pendiente entre grados, porcentaje, por mil, relación 1:x y altura sobre longitud, y obtén el desnivel y la longitud inclinada para una distancia horizontal, con un dibujo.
 h1: Calculadora de pendiente: grados y porcentaje
 lead: Las rampas se dan en porcentaje, los tejados en grados y los desagües en centímetros por metro. Escribe la pendiente como la conoces y léela en todas las demás unidades.

@@ -1,5 +1,5 @@
 ---
-title: Carro elétrico vs gasolina – calculadora de custo em 5 anos | CalcuDay
+title: Carro elétrico vs gasolina (5 anos) | CalcuDay
 description: Compare cinco anos de recarga em casa, recarga rápida DC e gasolina. Inclui a diferença no preço de compra, a economia de manutenção, as perdas na recarga e o ponto de equilíbrio.
 h1: Carro elétrico ou a gasolina: quanto custa cada um em 5 anos
 lead: Com a gasolina acima de R$ 6, o elétrico costuma sair na frente, desde que você recarregue em casa. Coloque seus números e veja em quanto tempo a diferença de preço se paga.

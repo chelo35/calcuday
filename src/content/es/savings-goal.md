@@ -1,5 +1,5 @@
 ---
-title: Calculadora de meta de ahorro – cuánto ahorrar al mes | CalcuDay
+title: Calculadora de meta de ahorro mensual | CalcuDay
 description: Calcula cuánto necesitas ahorrar cada mes para llegar a una meta en una fecha, contando lo que ya tienes, la rentabilidad, la inflación y aportaciones que suben cada año, con un plan por años.
 h1: Calculadora de meta de ahorro
 lead: La entrada de un piso, un coche o un año sabático. Fija la cantidad y la fecha y la calculadora te dice cuánto apartar cada mes y cuánto pondrán los intereses.

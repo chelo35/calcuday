@@ -1,5 +1,5 @@
 ---
-title: Calcular pintura, papel pintado, tarima y azulejos de una habitación | CalcuDay
+title: Calculadora de pintura, tarima y azulejo | CalcuDay
 description: Litros de pintura, rollos de papel pintado, cajas de tarima o laminado, número de baldosas y rodapié para una habitación, descontando puertas y ventanas y sumando la merma.
 h1: Pintura, papel pintado, tarima y azulejos: cantidades
 lead: Introduce las medidas de la habitación y consigue la lista completa de lo que necesitas para paredes y suelo, con merma incluida y el coste de los materiales.

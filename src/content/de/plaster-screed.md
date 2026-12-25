@@ -1,5 +1,5 @@
 ---
-title: Putz- & Estrich-Rechner – Zement und Sand berechnen | CalcuDay
+title: Putz- & Estrich-Rechner – Zement & Sand | CalcuDay
 description: Berechnen Sie Zementsäcke, Sand und Wasser für Zementputz, Außenputz, Mörtelbett oder Zementestrich aus Fläche, Schichtdicke und Mischungsverhältnis, mit grober Trocknungszeit und Kosten.
 h1: Putz- & Estrich-Rechner
 lead: Ob Wand verputzen oder Estrich einbauen: Es geht immer um dieselben Fragen. Wie viele Säcke Zement, wie viel Sand und wann geht es weiter?

@@ -1,5 +1,5 @@
 ---
-title: Calculateur SaaS – churn, LTV, retour sur CAC et valorisation | CalcuDay
+title: Calculateur SaaS : churn, LTV et CAC | CalcuDay
 description: Calculez l’ARR, la valeur vie client (LTV), le ratio LTV:CAC, le délai de retour sur CAC et la rétention nette, projetez le MRR et valorisez l’entreprise en multiple d’ARR.
 h1: SaaS : churn, LTV & valorisation
 lead: Le churn fixe en silence le plafond d’une entreprise d’abonnement. Saisissez vos clients et vos prix pour voir vos indicateurs unitaires, la trajectoire du MRR et la valeur possible de l’activité.

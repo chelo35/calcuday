@@ -1,5 +1,5 @@
 ---
-title: Plan de remboursement de dettes – avalanche ou boule de neige | CalcuDay
+title: Plan de remboursement de dettes | CalcuDay
 description: Saisissez jusqu’à cinq crédits et découvrez quand vous serez libéré de vos dettes selon la méthode avalanche ou boule de neige, avec le coût des intérêts.
 h1: Rembourser ses dettes : avalanche ou boule de neige ?
 lead: Crédit conso, carte revolving, prêt auto : rassemblez tout et découvrez quel ordre de remboursement vous libère le plus vite et au moindre coût.

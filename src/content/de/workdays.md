@@ -1,5 +1,5 @@
 ---
-title: Arbeitstage-Rechner – Werktage zwischen zwei Daten | CalcuDay
+title: Arbeitstage-Rechner zwischen Daten | CalcuDay
 description: Arbeitstage zwischen zwei Daten zählen oder das Fristende nach N Arbeitstagen ermitteln, mit bundesweiten Feiertagen, Wochenende, Urlaubstagen und Arbeitsstunden.
 h1: Arbeitstage zwischen zwei Daten berechnen
 lead: Projektplanung, Kündigungsfrist oder Lieferzusage: Feiertage machen das Kopfrechnen unzuverlässig. Zwei Daten eingeben und die Arbeitstage samt Stunden ablesen.

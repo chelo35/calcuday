@@ -1,5 +1,5 @@
 ---
-title: Debt Payoff Calculator – Avalanche vs Snowball Planner | CalcuDay
+title: Debt Payoff Calculator – Avalanche Plan | CalcuDay
 description: List up to five debts and see when you will be debt-free with the avalanche and snowball methods, how much interest each costs and the payoff month of every debt.
 h1: Debt Payoff Planner: Avalanche vs Snowball
 lead: Put every debt on one page, pick a monthly budget and see which payoff order gets you debt-free sooner and with less interest. Print the plan to keep it on the fridge.

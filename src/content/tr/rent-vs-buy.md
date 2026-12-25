@@ -1,5 +1,5 @@
 ---
-title: Ev Almak mı Kiralamak mı? 30 Yıllık Servet Karşılaştırması | CalcuDay
+title: Ev Almak mı Kiralamak mı? 30 Yıl | CalcuDay
 description: Konut kredisiyle ev almak mı, kirada kalıp peşinatı ve farkı yatırmak mı? Kira artışı, ev değer artışı, masraflar ve yatırım getirisiyle yıl yıl karşılaştırın.
 h1: Ev Almak mı, Kirada Kalıp Yatırım Yapmak mı?
 lead: “Kiraya verilen para çöpe gider” sözünü rakamlarla sınayın. Bu hesaplayıcıda kiracı da peşinatı ve aylık farkı yatırıma yönlendirir.

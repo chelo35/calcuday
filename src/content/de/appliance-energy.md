@@ -1,5 +1,5 @@
 ---
-title: Stromverbrauch-Rechner für Geräte – kWh & Stromkosten | CalcuDay
+title: Stromverbrauch-Rechner – kWh & Kosten | CalcuDay
 description: Watt und Nutzungsdauer von bis zu sechs Haushaltsgeräten eingeben und sofort Verbrauch in kWh, Kosten pro Monat und Jahr sowie den größten Stromfresser sehen.
 h1: Stromverbrauch & Stromkosten Ihrer Geräte berechnen
 lead: Die Jahresabrechnung nennt nur eine Summe. Hier sehen Sie, welches Gerät wie viel davon verursacht, und wo sich Sparen wirklich lohnt.

@@ -1,5 +1,5 @@
 ---
-title: Kablo Kesiti ve Gerilim Düşümü Hesaplama (mm² ve AWG) | CalcuDay
+title: Kablo Kesiti ve Gerilim Düşümü Hesaplama | CalcuDay
 description: Akım, hat uzunluğu ve izin verilen gerilim düşümüne göre gereken kablo kesitini mm² ve AWG olarak hesaplayın; bakır ya da alüminyum, monofaze, trifaze veya doğru akım.
 h1: Kablo Kesiti ve Voltaj Düşümü Hesaplayıcı
 lead: Kablo akımı ısınmadan taşımalı ve hattın ucuna yeterli gerilim ulaştırmalı. Uzun hatlarda kesiti genellikle ısınma değil, gerilim düşümü belirler.

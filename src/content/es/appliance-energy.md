@@ -1,5 +1,5 @@
 ---
-title: Calculadora de consumo eléctrico de electrodomésticos – kWh y factura | CalcuDay
+title: Consumo eléctrico – kWh y factura | CalcuDay
 description: Introduce los vatios y las horas de uso de tus aparatos para saber cuántos kWh gastan al mes, cuánto cuestan al mes y al año y cuál pesa más en la factura de la luz.
 h1: Consumo eléctrico de tus electrodomésticos y factura mensual
 lead: La factura de la luz solo muestra el total. Desglósala aparato por aparato para descubrir qué electrodoméstico se lleva la mayor parte.

@@ -1,5 +1,5 @@
 ---
-title: Convertisseur de levure – levure fraîche en levure sèche | CalcuDay
+title: Convertisseur levure fraîche et sèche | CalcuDay
 description: Convertissez levure fraîche de boulanger, levure sèche active, levure instantanée et levain en grammes, cuillères, sachets et cubes, avec le dosage en pourcentage de farine.
 h1: Convertisseur de levure fraîche et sèche
 lead: La recette demande 20 g de levure fraîche, vous n'avez qu'un sachet de levure sèche. Indiquez ce que dit la recette et lisez la même force de levée dans toutes les autres formes.

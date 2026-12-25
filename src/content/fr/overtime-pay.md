@@ -1,5 +1,5 @@
 ---
-title: Calcul des heures supplémentaires – majoration 25 % et 50 % | CalcuDay
+title: Calcul des heures supplémentaires | CalcuDay
 description: Calculez votre taux horaire à partir du salaire mensuel ou annuel, puis la rémunération des heures supplémentaires à 25 % et 50 %, des dimanches, jours fériés et heures de nuit.
 h1: Calculer ses heures supplémentaires
 lead: Les heures supplémentaires se paient à l'heure, alors que le salaire est souvent exprimé au mois. Saisissez le salaire, les heures en plus et les majorations : vous voyez ce qu'elles rapportent vraiment.

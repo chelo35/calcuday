@@ -1,5 +1,5 @@
 ---
-title: Gefälle-Rechner – Grad in Prozent umrechnen und umgekehrt | CalcuDay
+title: Gefälle-Rechner – Grad in Prozent | CalcuDay
 description: Rechnen Sie Gefälle und Steigung zwischen Grad, Prozent, Promille, Verhältnis 1:x und Höhe zu Länge um, mit Höhenunterschied und schräger Länge für eine waagerechte Strecke und einer Skizze.
 h1: Gefälle-Rechner: Grad, Prozent & Verhältnis
 lead: Terrassen werden mit 2 % Gefälle geplant, Rampen mit 6 %, Dächer in Grad. Geben Sie die Neigung so ein, wie Sie sie kennen, und lesen Sie alle anderen Angaben ab.

@@ -1,5 +1,5 @@
 ---
-title: Calcul de pente – degrés en pourcentage et inversement | CalcuDay
+title: Calcul de pente – degrés et % | CalcuDay
 description: Convertissez une pente entre degrés, pourcentage, pour mille, rapport 1:x et hauteur sur longueur, et obtenez le dénivelé et la longueur rampante pour une distance horizontale, avec schéma.
 h1: Calcul de pente : degrés, pourcentage et ratio
 lead: Une rampe se donne en pourcentage, un toit en degrés, une canalisation en centimètres par mètre. Saisissez la pente comme vous la connaissez et lisez-la dans toutes les autres unités.

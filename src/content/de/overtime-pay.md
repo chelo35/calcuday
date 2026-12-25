@@ -1,5 +1,5 @@
 ---
-title: Überstunden-Rechner – Vergütung mit Zuschlägen berechnen | CalcuDay
+title: Überstunden-Rechner mit Zuschlägen | CalcuDay
 description: Stundenlohn aus dem Monats- oder Jahresgehalt ermitteln und Überstunden mit 25 %, 50 % oder 100 % Zuschlag, Sonn- und Feiertagsarbeit sowie Nachtzuschlag berechnen.
 h1: Überstunden-Rechner
 lead: Überstunden werden pro Stunde vergütet, das Gehalt steht aber meist als Monatsbetrag im Vertrag. Geben Sie Gehalt, Mehrstunden und Zuschläge ein und sehen Sie, was die Mehrarbeit wirklich bringt.

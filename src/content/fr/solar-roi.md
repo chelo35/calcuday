@@ -1,5 +1,5 @@
 ---
-title: Rentabilité panneaux solaires – calcul du retour sur investissement | CalcuDay
+title: Rentabilité des panneaux solaires | CalcuDay
 description: En combien d’années une installation photovoltaïque est-elle rentabilisée ? Gain net sur 25 ans, TRI, autoconsommation, revente du surplus et vieillissement des panneaux.
 h1: Calculateur de rentabilité des panneaux solaires
 lead: Des panneaux sur le toit, c’est un placement sur vingt-cinq ans. Voyez l’année où l’installation devient rentable et l’effet de l’autoconsommation sur votre gain.

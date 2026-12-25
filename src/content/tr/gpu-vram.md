@@ -1,5 +1,5 @@
 ---
-title: GPU VRAM Hesaplama – LLM için A100, H100 ve Bulut Maliyeti | CalcuDay
+title: GPU VRAM Hesaplama – LLM Bulut Maliyeti | CalcuDay
 description: 7B veya 70B bir model FP16, FP8 ya da INT4’te ne kadar GPU belleği ister? Kaç A100/H100/H200 gerektiğini, aylık bulut maliyetini ve tahmini token hızını hesaplayın.
 h1: Yapay Zekâ GPU VRAM & Bulut Sunucu Hesaplayıcı
 lead: Model boyutunu, hassasiyeti ve bağlam uzunluğunu seçin; bir dil modelinin ne kadar ekran kartı belleği istediğini, kaç GPU gerektiğini ve kiralamanın aylık maliyetini görün.

@@ -1,5 +1,5 @@
 ---
-title: Haftungsausschluss – Ergebnisse sind Schätzungen, keine Beratung | CalcuDay
+title: Haftungsausschluss – Wichtige Hinweise | CalcuDay
 description: Ergebnisse von CalcuDay dienen nur der Information und sind keine Finanz-, Rechts- oder Ingenieurberatung. Die Grenzen unserer Finanz-, Bau- und Energierechner.
 h1: Haftungsausschluss
 ---

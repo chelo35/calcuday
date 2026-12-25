@@ -1,5 +1,5 @@
 ---
-title: Calculadora de escaleras – peldaños, tabica, huella y ángulo | CalcuDay
+title: Calculadora de escaleras y peldaños | CalcuDay
 description: Calcula a partir de la altura entre plantas el número de peldaños, la tabica, la huella con la regla de Blondel, el ángulo, la longitud en planta y la zanca, con vista lateral.
 h1: Calculadora de escaleras: peldaños y ángulo
 lead: Una escalera cómoda tiene todas las tabicas iguales, una huella acorde al paso y un ángulo de entre 30 y 37 grados. Empieza por la altura entre plantas y deja el resto a la calculadora.

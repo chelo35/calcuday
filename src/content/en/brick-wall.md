@@ -1,5 +1,5 @@
 ---
-title: Brick Calculator – How Many Bricks, Blocks & Mortar for a Wall | CalcuDay
+title: Brick & Block Calculator – Mortar Guide | CalcuDay
 description: Work out how many bricks or concrete blocks a wall needs after doors and windows, plus mortar volume, cement bags, sand and material cost, for single or double walls in feet or meters.
 h1: Brick & Block Calculator with Mortar
 lead: Measure the wall, pick the brick size, and get a shopping list: bricks with waste, bags of cement, sand and what it will cost.

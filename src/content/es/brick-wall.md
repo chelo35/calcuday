@@ -1,5 +1,5 @@
 ---
-title: Calculadora de ladrillos y bloques – cuántos ladrillos y mortero por m² | CalcuDay
+title: Calculadora de ladrillos y mortero | CalcuDay
 description: Calcula cuántos ladrillos o bloques necesita un muro descontando puertas y ventanas, más el volumen de mortero, sacos de cemento, arena y coste del material.
 h1: Calculadora de ladrillos y bloques con mortero
 lead: Mide el muro, elige el tamaño de la pieza y obtén la lista de compra: piezas con desperdicio, sacos de cemento, arena y presupuesto.

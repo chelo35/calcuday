@@ -1,5 +1,5 @@
 ---
-title: Notendurchschnitt nach ECTS & benötigte Klausurnote berechnen | CalcuDay
+title: Notendurchschnitt & Klausurnote Rechner | CalcuDay
 description: Gewichteten Notendurchschnitt im Studium nach ECTS berechnen und herausfinden, welche Note Sie in der Abschlussklausur für Ihre Zielnote oder zum Bestehen brauchen.
 h1: Notendurchschnitt und benötigte Klausurnote
 lead: Wo steht mein Schnitt, und was muss in der Klausur herauskommen? Tragen Sie Ihre Module und die bisherige Teilnote ein und erhalten Sie beide Antworten auf einen Blick.

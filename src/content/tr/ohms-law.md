@@ -1,5 +1,5 @@
 ---
-title: Ohm Kanunu Hesaplama – Gerilim, Akım, Direnç ve Güç (Watt, Amper, Volt) | CalcuDay
+title: Ohm Kanunu Hesaplama – Volt, Amper, Watt | CalcuDay
 description: Gerilim, akım, direnç ve güçten herhangi ikisini girin, diğer ikisini hesaplayın; mA, kΩ, kW gibi önekler, devre şeması ve 12 formülün tamamı.
 h1: Ohm Kanunu, Güç ve Direnç Hesaplayıcı
 lead: Dört büyüklük, iki denklem. İki değeri verin, hesaplayıcı kalanını bulsun ve aynı gücün farklı gerilimlerde kaç amper çekeceğini de göstersin.

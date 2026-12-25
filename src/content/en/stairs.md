@@ -1,5 +1,5 @@
 ---
-title: Stair Calculator – Risers, Treads, Angle & Stringer Length | CalcuDay
+title: Stair Calculator – Risers, Treads & Angle | CalcuDay
 description: Enter the floor-to-floor height to get the number of risers, riser height, tread depth, stair angle, total run and stringer length, with a side-view drawing and alternative layouts.
 h1: Stair Calculator: Risers, Treads & Angle
 lead: A comfortable stair has equal risers, a tread that fits a natural stride and an angle between 30 and 37 degrees. Start from the total rise and let the calculator lay out the rest.

@@ -1,5 +1,5 @@
 ---
-title: Calculadora de VRAM de GPU para LLM – A100, H100 e custo na nuvem | CalcuDay
+title: Calculadora de VRAM GPU para LLM | CalcuDay
 description: Quanta memória de GPU um modelo de 7B ou 70B precisa em FP16, FP8 ou INT4? Veja quantas A100/H100/H200 alugar, o custo mensal na nuvem e a velocidade estimada.
 h1: VRAM de GPU e servidor para IA
 lead: Informe o tamanho do modelo, a precisão e o contexto para ver quanta memória de vídeo um modelo de linguagem ocupa, quantas GPUs serão necessárias e quanto custa alugá-las por mês.

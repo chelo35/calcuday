@@ -1,5 +1,5 @@
 ---
-title: Calculadora de desvio padrão e intervalo de confiança | CalcuDay
+title: Desvio padrão e intervalo de confiança | CalcuDay
 description: Cole uma lista de números e veja média, mediana, quartis, desvio padrão amostral ou populacional, erro padrão e intervalo de confiança de 90, 95 ou 99 % para a média.
 h1: Desvio padrão e intervalo de confiança
 lead: Duas turmas podem ter a mesma média e notas espalhadas de jeitos bem diferentes. Cole seus dados e veja o quanto eles variam e com que precisão estimam a média verdadeira.

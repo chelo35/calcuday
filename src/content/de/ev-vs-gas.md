@@ -1,5 +1,5 @@
 ---
-title: Elektroauto vs. Benziner – Kostenrechner für 5 Jahre | CalcuDay
+title: Elektroauto vs. Benziner – 5 Jahre | CalcuDay
 description: Laden an der Wallbox, DC-Schnellladen und Tanken über fünf Jahre verglichen. Mit Mehrpreis des E-Autos, Wartungsersparnis, Ladeverlusten und Break-even.
 h1: Elektroauto oder Benziner? Kostenvergleich über 5 Jahre
 lead: Ob sich ein E-Auto rechnet, hängt vor allem davon ab, wo Sie laden. Vergleichen Sie Haushaltsstrom, Schnelllader und Benzin mit Ihren eigenen Preisen und sehen Sie, wann der höhere Kaufpreis wieder drin ist.

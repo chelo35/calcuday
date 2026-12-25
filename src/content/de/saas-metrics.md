@@ -1,5 +1,5 @@
 ---
-title: SaaS-Rechner für Churn, LTV & Bewertung – MRR und CAC-Amortisation | CalcuDay
+title: SaaS-Rechner – Churn, LTV & Bewertung | CalcuDay
 description: Berechnen Sie ARR, Kundenwert (LTV), LTV:CAC, CAC-Amortisation und Netto-Umsatzbindung, prognostizieren Sie MRR mit Churn und Neukunden und bewerten Sie das Unternehmen per ARR-Multiple.
 h1: SaaS Churn-, LTV- & Bewertungsrechner
 lead: Die Kündigungsrate entscheidet still über die Obergrenze eines Abo-Geschäfts. Tragen Sie Kunden und Preise ein und sehen Sie Unit Economics, MRR-Verlauf und möglichen Unternehmenswert.

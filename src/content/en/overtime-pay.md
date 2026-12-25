@@ -1,5 +1,5 @@
 ---
-title: Overtime Pay Calculator – Time and a Half, Double Time & Night Hours | CalcuDay
+title: Overtime Pay Calculator – Hours & Rate | CalcuDay
 description: Turn a monthly or yearly salary into an hourly rate and work out overtime pay at 1.5×, 2× or any multiplier, plus weekend, holiday and night premiums and an estimate after tax.
 h1: Overtime Pay Calculator
 lead: Overtime is paid per hour, but most people know their pay per month or per year. Enter your salary, the extra hours and the multipliers, and see what the overtime is really worth.

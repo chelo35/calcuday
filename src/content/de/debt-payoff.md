@@ -1,5 +1,5 @@
 ---
-title: Schulden tilgen Rechner – Lawinen- vs. Schneeballmethode | CalcuDay
+title: Schulden tilgen Rechner – Tilgungsplan | CalcuDay
 description: Bis zu fünf Kredite eintragen und sehen, wann Sie schuldenfrei sind: Lawinen- und Schneeballmethode im Vergleich, mit Zinskosten und Tilgungsplan zum Ausdrucken.
 h1: Schuldenabbau planen: Lawine oder Schneeball?
 lead: Dispo, Kreditkarte, Autokredit – alles auf einen Blick. Legen Sie ein Monatsbudget fest und sehen Sie, welche Reihenfolge Sie schneller und günstiger schuldenfrei macht.

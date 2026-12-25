@@ -1,5 +1,5 @@
 ---
-title: Inflationsrechner – Kaufkraftverlust & Realzins berechnen | CalcuDay
+title: Inflationsrechner – Kaufkraft & Realzins | CalcuDay
 description: Berechnen Sie, was Ihr Geld in Zukunft noch wert ist, wann sich die Kaufkraft halbiert und ob Zinsen auf Tagesgeld oder Festgeld die Inflation ausgleichen.
 h1: Inflationsrechner: Kaufkraft und Realzins
 lead: Inflation wirkt wie eine leise Steuer auf Bargeld und Girokonto. Sehen Sie, was 1.000 € in zehn Jahren noch kaufen und ob Ihr Tagesgeld mithält.

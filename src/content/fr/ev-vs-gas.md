@@ -1,5 +1,5 @@
 ---
-title: Voiture électrique ou essence – comparatif des coûts sur 5 ans | CalcuDay
+title: Voiture électrique vs essence (5 ans) | CalcuDay
 description: Recharge à domicile, superchargeur DC ou plein d’essence : comparez cinq ans de dépenses d’énergie, le surcoût à l’achat, l’entretien et le point d’équilibre.
 h1: Voiture électrique vs essence : le coût réel sur 5 ans
 lead: Une électrique est-elle rentable pour vos trajets ? Tout dépend du prix du kWh là où vous rechargez. Entrez vos chiffres et voyez en combien de temps le surcoût à l’achat est remboursé.

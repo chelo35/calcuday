@@ -1,5 +1,5 @@
 ---
-title: Appliance Electricity Cost Calculator – kWh & Monthly Bill | CalcuDay
+title: Appliance Electricity Cost Calculator | CalcuDay
 description: Enter the watts and daily hours of up to six appliances to see their kWh per month, the monthly and yearly cost of each and which one drives your electric bill.
 h1: Appliance Electricity Use & Monthly Bill Calculator
 lead: Your bill shows one total, not which device caused it. List your appliances with their wattage and hours of use to find the biggest consumer and see what each one really costs.

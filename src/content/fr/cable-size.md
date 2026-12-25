@@ -1,5 +1,5 @@
 ---
-title: Calcul de section de câble électrique et chute de tension | CalcuDay
+title: Section de câble et chute de tension | CalcuDay
 description: Déterminez la section de câble en mm² selon le courant, la longueur et la chute de tension admise, en cuivre ou en aluminium, en monophasé, triphasé ou courant continu, avec l’équivalent AWG.
 h1: Section de câble et chute de tension
 lead: Un câble doit à la fois supporter le courant sans chauffer et livrer une tension suffisante au bout de la ligne. Sur les grandes longueurs, c’est presque toujours la chute de tension qui décide.

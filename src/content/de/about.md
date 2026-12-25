@@ -1,5 +1,5 @@
 ---
-title: Über CalcuDay – wer die kostenlosen Rechner entwickelt und warum
+title: Über CalcuDay – Kostenlose Online-Rechner
 description: CalcuDay ist eine unabhängige Rechner-Website von Çelebi Şahin. So entstehen, prüfen und aktualisieren wir die Rechner, und so finanziert sich die Seite.
 h1: Über CalcuDay
 ---

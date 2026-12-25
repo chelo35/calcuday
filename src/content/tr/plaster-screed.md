@@ -1,5 +1,5 @@
 ---
-title: Sıva ve Şap Hesaplama – Kaç Torba Çimento, Ne Kadar Kum | CalcuDay
+title: Sıva ve Şap Hesaplama – Çimento ve Kum | CalcuDay
 description: İç sıva, dış cephe sıvası, yatak harcı ya da şap için alan, kalınlık ve karışım oranından çimento torbası, kum ve su miktarını, yaklaşık kuruma süresini ve maliyeti hesaplayın.
 h1: Sıva ve Şap Hesaplama
 lead: Duvar sıvamak da şap dökmek de aynı soruları getirir: kaç torba çimento, ne kadar kum, ne zaman devam edebilirim?

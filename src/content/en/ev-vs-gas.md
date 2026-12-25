@@ -1,5 +1,5 @@
 ---
-title: EV vs Gas Car Cost Calculator – 5-Year Charging vs Fuel Comparison | CalcuDay
+title: EV vs Gas Car Cost Calculator (5-Year) | CalcuDay
 description: Compare five years of home charging, DC fast charging and gasoline. Includes the EV price premium, maintenance savings, charging losses and the break-even point.
 h1: EV vs Gas Car: 5-Year Cost Comparison
 lead: Is an electric car cheaper for the way you drive? Enter your mileage and local prices to compare home charging, public fast charging and a gasoline car, then see when the higher sticker price pays for itself.

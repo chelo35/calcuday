@@ -1,5 +1,5 @@
 ---
-title: Calcul d’escalier – nombre de marches, giron, angle et reculement | CalcuDay
+title: Calcul d'escalier – marches et angle | CalcuDay
 description: À partir de la hauteur à monter, calculez le nombre et la hauteur des marches, le giron selon la loi de Blondel, l’angle, le reculement et la longueur du limon, avec vue de profil.
 h1: Calcul d’escalier : marches, giron et angle
 lead: Un escalier confortable a des marches toutes identiques, un giron adapté au pas et un angle compris entre 30 et 37 degrés. Partez de la hauteur sol à sol, le calculateur fait le reste.

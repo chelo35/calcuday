@@ -1,5 +1,5 @@
 ---
-title: Calcul peinture, papier peint, parquet et carrelage d’une pièce | CalcuDay
+title: Calcul peinture, parquet et carrelage | CalcuDay
 description: Litres de peinture, rouleaux de papier peint, paquets de parquet ou stratifié, nombre de carreaux et plinthes pour une pièce, avec déduction des ouvertures, marge de chute et liste de courses.
 h1: Métré peinture, papier peint, parquet et carrelage
 lead: Entrez les dimensions de la pièce et obtenez tout ce qu’il faut acheter pour les murs et le sol, chutes comprises, avec le coût des matériaux.

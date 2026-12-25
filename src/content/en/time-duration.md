@@ -1,5 +1,5 @@
 ---
-title: Hours Calculator – Time Between Two Times & Weekly Timesheet | CalcuDay
+title: Hours Calculator & Weekly Timesheet | CalcuDay
 description: Calculate hours and minutes between two clock times, add up a weekly timesheet with unpaid breaks and overnight shifts, convert to decimal hours and work out overtime and pay.
 h1: Hours Calculator & Timesheet
 lead: How long is 8:45 to 6:15? How many hours did you work this week, minus lunch? Type one shift per line and get the total in hours and minutes, decimal hours, overtime and pay.

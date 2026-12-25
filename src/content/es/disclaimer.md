@@ -1,5 +1,5 @@
 ---
-title: Descargo de responsabilidad – estimaciones, no asesoramiento | CalcuDay
+title: Descargo de responsabilidad | CalcuDay
 description: Los resultados de CalcuDay son solo informativos y no constituyen asesoramiento financiero, legal ni técnico. Conoce los límites de nuestras calculadoras de finanzas, obra y energía.
 h1: Descargo de responsabilidad
 ---

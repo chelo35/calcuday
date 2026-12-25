@@ -1,5 +1,5 @@
 ---
-title: Güneş Paneli Geri Dönüş Süresi Hesaplama – Çatı GES Getirisi | CalcuDay
+title: Güneş Paneli Geri Dönüş Süresi (GES) | CalcuDay
 description: Çatı güneş enerjisi sistemi kendini kaç yılda öder? 25 yıllık net kazancı ve IRR'yi öz tüketim, şebekeye satış fiyatı, panel verim kaybı ve elektrik zamlarıyla hesaplayın.
 h1: Güneş Paneli Geri Dönüş Süresi ve Getiri Hesaplayıcı
 lead: Çatıya kurulan güneş paneli 25 yıllık bir yatırımdır. Sistemin hangi yıl kendini ödediğini ve üretimin ne kadarını kendiniz kullandığınızın sonucu nasıl değiştirdiğini görün.

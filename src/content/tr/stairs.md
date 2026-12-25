@@ -1,5 +1,5 @@
 ---
-title: Merdiven Hesaplama – Basamak Sayısı, Rıht Yüksekliği ve Eğim Açısı | CalcuDay
+title: Merdiven Hesaplama – Basamak ve Eğim | CalcuDay
 description: Kat yüksekliğinden basamak sayısını, rıht yüksekliğini, Blondel kuralıyla basamak genişliğini, eğim açısını, merdiven boyunu ve limon uzunluğunu yan görünüş çizimiyle hesaplayın.
 h1: Merdiven Basamak Geometrisi Hesaplayıcı
 lead: Rahat bir merdivende bütün rıhtlar eşittir, basamak adım boyuna uyar ve eğim 30 ile 37 derece arasındadır. Kat yüksekliğini girin, gerisini hesaplayıcıya bırakın.

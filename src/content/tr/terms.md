@@ -1,5 +1,5 @@
 ---
-title: Kullanım Koşulları | CalcuDay
+title: Kullanım Koşulları ve Yasal Bilgi | CalcuDay
 description: CalcuDay'in ücretsiz çevrim içi hesaplayıcılarını kullanma kuralları: izin verilen kullanım, fikrî mülkiyet, sorumluluk ve uygulanacak hukuk.
 h1: Kullanım koşulları
 ---

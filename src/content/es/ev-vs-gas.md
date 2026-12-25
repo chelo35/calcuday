@@ -1,5 +1,5 @@
 ---
-title: Coche eléctrico vs gasolina – calculadora de costes a 5 años | CalcuDay
+title: Coche eléctrico vs gasolina (5 años) | CalcuDay
 description: Compara cinco años de carga en casa, carga rápida DC y gasolina. Incluye el sobreprecio del eléctrico, el ahorro en mantenimiento, las pérdidas de carga y el punto de equilibrio.
 h1: Coche eléctrico o de gasolina: cuánto cuesta cada uno en 5 años
 lead: El eléctrico sale a cuenta sobre todo si cargas en casa. Introduce tus kilómetros y tus precios para comparar los tres escenarios y ver cuándo se recupera lo que cuesta de más.

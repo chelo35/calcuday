@@ -1,5 +1,5 @@
 ---
-title: Calcul béton – volume en m³, nombre de sacs et prix de la toupie | CalcuDay
+title: Calcul béton – m³ et sacs de béton | CalcuDay
 description: Calculez le volume de béton d’une dalle, de poteaux ronds et d’un escalier coulé, avec la marge de perte, le nombre de sacs de béton prêt à gâcher et la comparaison avec le béton prêt à l’emploi.
 h1: Calcul du volume de béton et du nombre de sacs
 lead: Commander trop juste, c’est risquer une reprise de bétonnage en plein coulage ; commander trop, c’est payer du béton qui finira à la benne. Mesurez chaque ouvrage une fois et obtenez le volume, les sacs et la solution la moins chère.

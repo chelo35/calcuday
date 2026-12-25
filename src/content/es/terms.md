@@ -1,5 +1,5 @@
 ---
-title: Términos de uso | CalcuDay
+title: Términos de uso y aviso legal | CalcuDay
 description: Las normas para usar las calculadoras online gratuitas de CalcuDay: uso permitido, propiedad intelectual, responsabilidad y ley aplicable.
 h1: Términos de uso
 ---

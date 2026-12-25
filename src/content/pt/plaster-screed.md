@@ -1,5 +1,5 @@
 ---
-title: Calculadora de reboco e contrapiso – cimento e areia | CalcuDay
+title: Calculadora de reboco e contrapiso | CalcuDay
 description: Calcule sacos de cimento, areia e água para reboco interno, reboco externo, camada de assentamento ou contrapiso a partir da área, espessura e traço, com tempo de secagem e custo.
 h1: Calculadora de reboco e contrapiso
 lead: Rebocar uma parede ou fazer um contrapiso traz sempre as mesmas perguntas: quantos sacos de cimento, quanta areia e quanto tempo esperar.

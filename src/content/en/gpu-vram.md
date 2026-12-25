@@ -1,5 +1,5 @@
 ---
-title: GPU VRAM Calculator for LLMs – A100, H100, Cloud Cost | CalcuDay
+title: GPU VRAM Calculator for LLMs & Cloud | CalcuDay
 description: How much GPU memory does a 7B or 70B model need in FP16, FP8 or INT4? Count A100/H100/H200 cards, estimate the monthly cloud bill and token speed.
 h1: AI GPU VRAM & Cloud Server Calculator
 lead: Choose a model size, precision and context length to see the VRAM a large language model needs, how many GPUs that takes and what renting them costs each month.

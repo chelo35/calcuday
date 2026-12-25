@@ -1,5 +1,5 @@
 ---
-title: Terms of Use | CalcuDay
+title: Terms of Use & Legal Information | CalcuDay
 description: The rules for using CalcuDay's free online calculators, including permitted use, intellectual property, liability and governing law.
 h1: Terms of use
 ---

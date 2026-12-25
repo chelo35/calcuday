@@ -1,5 +1,5 @@
 ---
-title: Calculadora para quitar dívidas – método avalanche ou bola de neve | CalcuDay
+title: Calculadora para quitar dívidas | CalcuDay
 description: Cadastre até cinco dívidas e veja em quanto tempo você fica livre delas pelo método avalanche ou bola de neve, quanto paga de juros e quando quita cada uma.
 h1: Plano para quitar dívidas: avalanche ou bola de neve
 lead: Cartão, cheque especial, financiamento do carro: coloque tudo numa tela só, defina quanto pode pagar por mês e descubra a ordem que quita tudo mais rápido.

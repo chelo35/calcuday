@@ -1,5 +1,5 @@
 ---
-title: Betonrechner – m³, Säcke Fertigbeton & Transportbeton | CalcuDay
+title: Betonrechner – m³ & Säcke Fertigbeton | CalcuDay
 description: Betonmenge für Bodenplatte, runde Säulen und Betontreppe berechnen, inklusive Verlustzuschlag, Anzahl der Säcke Fertigbeton, Kostenvergleich mit Transportbeton und Mischung zum Selbermachen.
 h1: Betonrechner: Volumen und Sackanzahl
 lead: Wer zu knapp bestellt, hat mitten im Betonieren eine Arbeitsfuge; wer zu viel bestellt, zahlt für die Entsorgung. Erfassen Sie jedes Bauteil einmal und sehen Sie Menge, Säcke und die günstigere Bezugsart.

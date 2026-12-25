@@ -1,5 +1,5 @@
 ---
-title: CalcuDay Hakkında – ücretsiz hesaplayıcıları kim, neden hazırlıyor?
+title: CalcuDay Hakkında – Ücretsiz Hesaplayıcılar
 description: CalcuDay, Çelebi Şahin tarafından yürütülen bağımsız bir hesaplama sitesidir. Araçların nasıl hazırlandığını, kontrol edildiğini ve sitenin nasıl finanse edildiğini öğrenin.
 h1: CalcuDay hakkında
 ---

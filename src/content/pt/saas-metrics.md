@@ -1,5 +1,5 @@
 ---
-title: Calculadora SaaS de churn, LTV e valuation – MRR e payback do CAC | CalcuDay
+title: Calculadora SaaS: churn, LTV e CAC | CalcuDay
 description: Calcule ARR, LTV, relação LTV:CAC, payback do CAC e retenção líquida de receita, projete o MRR com churn e vendas novas e estime o valuation por múltiplo de ARR.
 h1: SaaS: churn, LTV e valuation
 lead: O churn define em silêncio o teto de um negócio de assinatura. Informe clientes e preços para ver a economia unitária, para onde vai o MRR e quanto a empresa pode valer.

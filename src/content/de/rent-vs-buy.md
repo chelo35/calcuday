@@ -1,5 +1,5 @@
 ---
-title: Mieten oder Kaufen Rechner – Vermögensvergleich über 30 Jahre | CalcuDay
+title: Mieten oder Kaufen Rechner – 30 Jahre | CalcuDay
 description: Lohnt sich das Eigenheim oder ist Mieten und Anlegen besser? Vergleichen Sie das Vermögen Jahr für Jahr inklusive Nebenkosten, Instandhaltung, Wertsteigerung und Rendite.
 h1: Mieten oder Kaufen? Der faire Vermögensvergleich
 lead: Wer kauft, baut nicht automatisch Vermögen auf, und wer mietet, wirft nicht automatisch Geld weg. Dieser Rechner stellt beide Wege mit gleichem Startkapital gegenüber.

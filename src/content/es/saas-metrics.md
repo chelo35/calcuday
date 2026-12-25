@@ -1,5 +1,5 @@
 ---
-title: Calculadora SaaS de churn, LTV y valoración – MRR y recuperación del CAC | CalcuDay
+title: Calculadora SaaS: churn, LTV y CAC | CalcuDay
 description: Calcula ARR, valor de vida del cliente (LTV), LTV:CAC, recuperación del CAC y retención neta de ingresos, proyecta el MRR y valora la empresa con un múltiplo de ARR.
 h1: SaaS: churn, LTV y valoración
 lead: El churn marca en silencio el techo de un negocio de suscripción. Introduce tus clientes y precios para ver la economía unitaria, hacia dónde va el MRR y cuánto podría valer la empresa.

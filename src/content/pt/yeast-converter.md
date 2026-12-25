@@ -1,5 +1,5 @@
 ---
-title: Conversor de fermento – fresco para seco e vice-versa | CalcuDay
+title: Conversor de fermento fresco e seco | CalcuDay
 description: Converta fermento biológico fresco, seco ativo, seco instantâneo e fermento natural em gramas, colheres, sachês e tabletes, com a dose em porcentagem da farinha.
 h1: Conversor de fermento fresco e seco
 lead: A receita pede um tablete de fermento fresco e você só tem fermento seco. Informe o que a receita diz e veja a mesma força de crescimento em qualquer outro formato.

@@ -1,5 +1,5 @@
 ---
-title: Contact – signaler une erreur ou proposer un calculateur | CalcuDay
+title: Contact – Erreur ou suggestion | CalcuDay
 description: Écrivez à CalcuDay pour signaler une erreur de calcul, suggérer un nouvel outil, poser une question sur vos données ou proposer un partenariat.
 h1: Nous contacter
 ---

@@ -1,5 +1,5 @@
 ---
-title: Calcul d'écart type et d'intervalle de confiance en ligne | CalcuDay
+title: Calcul écart type et confiance | CalcuDay
 description: Collez une série de nombres et obtenez moyenne, médiane, quartiles, écart type d'échantillon ou de population, erreur type et intervalle de confiance à 90, 95 ou 99 %.
 h1: Écart type et intervalle de confiance
 lead: Deux classes peuvent avoir la même moyenne et des profils très différents. Collez vos données pour mesurer leur dispersion et la précision avec laquelle elles estiment la vraie moyenne.

@@ -1,5 +1,5 @@
 ---
-title: Beton Hesaplama – m³, Hazır Torba Sayısı ve Hazır Beton Maliyeti | CalcuDay
+title: Beton Hesaplama – m³ ve Torba Sayısı | CalcuDay
 description: Döşeme, yuvarlak kolon ve merdiven için gereken beton hacmini fire payıyla hesaplayın; kaç torba hazır kuru beton gerektiğini ve transmikser fiyatıyla karşılaştırmasını görün.
 h1: Beton Hacmi ve Hazır Torba Sayısı Hesaplayıcı
 lead: Eksik beton dökümün ortasında soğuk derz bırakır, fazlası ise çöpe giden paradır. Her elemanı bir kez ölçün; hacmi, torba sayısını ve en ucuz alım yolunu birlikte görün.

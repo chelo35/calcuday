@@ -1,5 +1,5 @@
 ---
-title: Treppenrechner – Stufen, Steigung, Auftritt & Lauflänge | CalcuDay
+title: Treppenrechner – Stufen & Steigung | CalcuDay
 description: Aus der Geschosshöhe Anzahl der Steigungen, Steigungshöhe, Auftritt nach Schrittmaßregel, Neigungswinkel, Lauflänge und Wangenlänge berechnen – mit Seitenansicht und Alternativen.
 h1: Treppenrechner: Stufen, Auftritt und Winkel
 lead: Eine bequeme Treppe hat gleich hohe Stufen, einen Auftritt passend zur Schrittlänge und einen Winkel zwischen 30 und 37 Grad. Starten Sie mit der Geschosshöhe, den Rest legt der Rechner aus.

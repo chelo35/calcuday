@@ -1,5 +1,5 @@
 ---
-title: Calculadora ley de Ohm – tensión, intensidad, resistencia y potencia | CalcuDay
+title: Calculadora ley de Ohm – V, A, Ω, W | CalcuDay
 description: Introduce dos magnitudes entre tensión, intensidad, resistencia y potencia y calcula las otras dos, con prefijos mA, kΩ o kW, esquema del circuito y las 12 fórmulas.
 h1: Ley de Ohm, potencia y resistencia
 lead: Cuatro magnitudes y dos ecuaciones. Da dos valores y la calculadora obtiene el resto, además de la corriente que haría falta para la misma potencia a otras tensiones.

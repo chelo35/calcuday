@@ -1,5 +1,5 @@
 ---
-title: Yeast Converter – Fresh, Active Dry & Instant Yeast Conversion | CalcuDay
+title: Yeast Converter – Fresh, Dry & Instant | CalcuDay
 description: Convert fresh (cake) yeast, active dry yeast, instant yeast and sourdough starter in grams, teaspoons, packets and cubes, and check the dose against the flour in your recipe.
 h1: Yeast Converter: Fresh, Active Dry & Instant
 lead: A European recipe asks for a cube of fresh yeast, your pantry has a packet of active dry. Enter what the recipe says and read the same rising power in every other form.

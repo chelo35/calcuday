@@ -1,5 +1,5 @@
 ---
-title: Salaire brut en net – mensuel, horaire et augmentation | CalcuDay
+title: Salaire brut en net – Calculateur | CalcuDay
 description: Convertissez votre salaire brut en net par mois, semaine, jour et heure. Taux de cotisations et d’impôt modifiables, modèles par pays et gain réel d’une augmentation.
 h1: Salaire brut en net, taux horaire et augmentation
 lead: Combien touchez-vous vraiment chaque mois, combien vaut votre heure de travail une fois les prélèvements déduits et que rapporte réellement une augmentation ?

@@ -1,5 +1,5 @@
 ---
-title: GPA & Final Grade Calculator – What Do I Need on the Final? | CalcuDay
+title: GPA & Final Grade Calculator | CalcuDay
 description: Calculate your credit-weighted GPA on a 4.0, 100-point, 20-point, 10-point or German scale, and find the exact final exam score you need for a target grade or to pass.
 h1: GPA & Final Exam Grade Calculator
 lead: Two questions every term: where does my GPA stand, and what do I have to score on the final? Enter your courses and your current class grade to answer both.

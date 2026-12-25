@@ -1,5 +1,5 @@
 ---
-title: Calcul briques et parpaings – nombre de blocs et mortier pour un mur | CalcuDay
+title: Calcul briques, parpaings et mortier | CalcuDay
 description: Calculez le nombre de parpaings ou de briques pour un mur, ouvertures déduites, ainsi que le volume de mortier, les sacs de ciment, le sable et le coût des matériaux.
 h1: Calcul briques et parpaings avec mortier
 lead: Mesurez le mur, choisissez le format du bloc et obtenez la liste d'achats : blocs avec pertes, sacs de ciment, sable et budget.

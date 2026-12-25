@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy | CalcuDay
+title: Privacy Policy & Data Handling | CalcuDay
 description: What data CalcuDay processes, how Google AdSense cookies are used, how to opt out of personalized ads and your rights under the GDPR and KVKK.
 h1: Privacy policy
 ---

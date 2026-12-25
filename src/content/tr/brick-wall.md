@@ -1,5 +1,5 @@
 ---
-title: Tuğla Hesaplama – 1 m² Duvara Kaç Tuğla ve Ne Kadar Harç | CalcuDay
+title: Tuğla Hesaplama – Duvar ve Harç Miktarı | CalcuDay
 description: Kapı ve pencere boşlukları düşülmüş bir duvar için kaç tuğla, bims ya da gazbeton gerektiğini, harç hacmini, çimento torbasını, kumu ve malzeme maliyetini hesaplayın.
 h1: Tuğla ve Bims Hesaplama (Harç Dahil)
 lead: Duvarı ölçün, tuğla ölçüsünü seçin, alışveriş listesini alın: fireli tuğla adedi, çimento torbası, kum ve tutar.

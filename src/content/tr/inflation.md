@@ -1,5 +1,5 @@
 ---
-title: Enflasyon Hesaplama – Alım Gücü Kaybı ve Reel Getiri | CalcuDay
+title: Enflasyon Hesaplama – Alım Gücü | CalcuDay
 description: Paranızın yıllar içinde ne kadar eridiğini, aynı sepetin gelecekteki fiyatını ve mevduat ya da fon getirinizin enflasyonu yenip yenmediğini hesaplayın.
 h1: Enflasyon ve Alım Gücü Erime Hesaplayıcı
 lead: Yastık altındaki para her yıl biraz daha az şey alır. Bugünkü paranızın gelecekte neye yeteceğini ve birikiminizin enflasyona karşı ne durumda olduğunu görün.

@@ -1,5 +1,5 @@
 ---
-title: SaaS Churn, LTV ve Değerleme Hesaplama – MRR, CAC Geri Ödeme | CalcuDay
+title: SaaS Churn, LTV ve Değerleme Hesaplama | CalcuDay
 description: ARR, müşteri yaşam boyu değeri (LTV), LTV:CAC oranı, CAC geri ödeme süresi ve net gelir tutma oranını hesaplayın; MRR’ı churn ve yeni satışlarla projekte edip şirketi ARR çarpanıyla değerleyin.
 h1: SaaS Churn, LTV & Değerleme Hesaplayıcı
 lead: Abonelik işinin tavanını sessizce churn belirler. Bugünkü müşteri ve fiyatlarınızı girin; birim ekonominizi, MRR’ın gidişatını ve şirketin ne kadar edebileceğini görün.

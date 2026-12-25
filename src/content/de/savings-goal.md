@@ -1,5 +1,5 @@
 ---
-title: Sparziel-Rechner – Welche Sparrate brauche ich pro Monat? | CalcuDay
+title: Sparziel-Rechner – Monatliche Sparrate | CalcuDay
 description: Berechnen Sie die monatliche Sparrate für ein Sparziel bis zu einem Datum, mit vorhandenem Guthaben, Zinsen, Inflation und jährlich steigender Rate, inklusive Sparplan pro Jahr.
 h1: Sparziel-Rechner
 lead: Eigenkapital für die Wohnung, ein Auto, ein Sabbatjahr: Ziel und Termin eingeben, der Rechner nennt die nötige Monatsrate und zeigt, wie viel davon die Zinsen übernehmen.

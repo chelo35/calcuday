@@ -1,5 +1,5 @@
 ---
-title: Calculadora de interés compuesto y ahorro para la jubilación | CalcuDay
+title: Calculadora de interés compuesto | CalcuDay
 description: Calcula cuánto crecen tus ahorros con aportaciones mensuales e interés compuesto, con subida anual, inflación y regla del 4 % para la jubilación.
 h1: Calculadora de interés compuesto y jubilación
 lead: El interés compuesto convierte aportaciones modestas en un buen colchón para la jubilación. Mira el capital final, cuánto es rentabilidad y su valor en euros de hoy.

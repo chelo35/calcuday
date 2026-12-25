@@ -1,5 +1,5 @@
 ---
-title: Calculadora de sección de cable y caída de tensión | CalcuDay
+title: Sección de cable y caída de tensión | CalcuDay
 description: Calcula la sección de cable en mm² según la corriente, la longitud y la caída de tensión admisible, en cobre o aluminio, monofásico, trifásico o corriente continua, con su equivalente AWG.
 h1: Sección de cable y caída de tensión
 lead: Un cable tiene que soportar la corriente sin calentarse y entregar suficiente tensión al final de la línea. En tiradas largas, la caída de tensión es la que suele mandar.

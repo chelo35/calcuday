@@ -1,5 +1,5 @@
 ---
-title: Calculadora de horas trabalhadas – horas entre dois horários e folha de ponto | CalcuDay
+title: Calculadora de horas trabalhadas | CalcuDay
 description: Calcule horas e minutos entre dois horários, some a semana com intervalo e jornada noturna, converta para horas decimais e calcule horas extras e pagamento.
 h1: Calculadora de horas trabalhadas
 lead: Quantas horas de 8:00 às 17:48, tirando o almoço? Digite uma jornada por linha e veja o total em horas e minutos, em decimal, as horas extras e o pagamento.

@@ -1,5 +1,5 @@
 ---
-title: Fazla Mesai Hesaplama 2026 – Saatlik Ücret ve %50 Zam | CalcuDay
+title: Fazla Mesai Hesaplama 2026 – %50 Zam | CalcuDay
 description: Aylık brüt maaştan 225 saat esasıyla saatlik ücreti bulun; fazla mesai, hafta tatili, bayram ve gece çalışması ücretini ve tahmini net tutarı hesaplayın.
 h1: Fazla Mesai Ücreti Hesaplama
 lead: Fazla mesai saat üzerinden ödenir ama maaşınızı aylık bilirsiniz. Brüt ücreti, fazla çalışılan saatleri ve katsayıları girin; ek ücretin ne ettiğini görün.

@@ -1,5 +1,5 @@
 ---
-title: Calcul de moyenne pondérée et note nécessaire à l'examen | CalcuDay
+title: Moyenne pondérée et note d'examen | CalcuDay
 description: Calculez votre moyenne générale avec coefficients (sur 20, 10, 100 ou GPA) et la note qu'il vous faut à l'examen final pour atteindre votre objectif ou valider la matière.
 h1: Moyenne pondérée et note à viser à l'examen
 lead: Où en est ma moyenne, et combien dois-je avoir à l'examen ? Saisissez vos matières avec leurs coefficients et votre moyenne de contrôle continu pour le savoir tout de suite.

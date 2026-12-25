@@ -1,5 +1,5 @@
 ---
-title: ¿Alquilar o comprar vivienda? Calculadora a 30 años | CalcuDay
+title: ¿Alquilar o comprar? (30 años) | CalcuDay
 description: Compara el patrimonio de comprar una vivienda frente a alquilar e invertir la diferencia: hipoteca, ITP, IBI, revalorización, subida del alquiler y rentabilidad.
 h1: ¿Alquilar o comprar? Calculadora de patrimonio
 lead: Comprar no siempre es «invertir» y alquilar no siempre es «tirar el dinero». Aquí ambas opciones parten del mismo dinero y el inquilino invierte lo que se ahorra.

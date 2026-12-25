@@ -1,5 +1,5 @@
 ---
-title: Birikim Hedefi Hesaplama – Ayda Ne Kadar Biriktirmeliyim? | CalcuDay
+title: Birikim Hedefi Hesaplama – Aylık Plan | CalcuDay
 description: Belirli bir tarihe kadar hedef tutara ulaşmak için ayda ne kadar biriktirmeniz gerektiğini mevcut birikim, faiz getirisi, enflasyon ve her yıl artan katkıyla hesaplayın; yıllık plan tablosu dahil.
 h1: Birikim Hedefi Hesaplama
 lead: Ev peşinatı, araba, düğün ya da yurt dışı eğitimi. Hedef tutarı ve tarihi girin; her ay ne kadar ayırmanız gerektiğini ve getirinin ne kadarını karşılayacağını görün.

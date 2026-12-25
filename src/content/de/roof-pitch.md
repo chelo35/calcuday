@@ -1,5 +1,5 @@
 ---
-title: Dachneigung & Dachfläche berechnen – Dachziegel-Rechner | CalcuDay
+title: Dachneigung & Dachfläche berechnen | CalcuDay
 description: Dachneigung zwischen Grad und Prozent umrechnen, echte Dachfläche aus der Grundfläche ermitteln, Firsthöhe und Sparrenlänge berechnen und Dachziegel, Unterspannbahn und Firstziegel schätzen.
 h1: Dachneigung, Dachfläche & Materialbedarf
 lead: Ein geneigtes Dach ist immer größer als die Fläche darunter. Geben Sie Grundriss und Neigung ein und erhalten Sie die echte Dachfläche und eine Materialliste für Sattel-, Walm- oder Pultdach.

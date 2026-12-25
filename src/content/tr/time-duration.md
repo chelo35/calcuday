@@ -1,5 +1,5 @@
 ---
-title: Saat Hesaplama – İki Saat Arası Süre ve Haftalık Mesai | CalcuDay
+title: Saat Hesaplama – İki Saat Arası Süre | CalcuDay
 description: İki saat arasındaki süreyi saat ve dakika olarak hesaplayın, molalı ve gece vardiyalı haftalık mesaiyi toplayın, ondalık saate çevirin, fazla mesaiyi ve ücreti bulun.
 h1: Saat Hesaplama ve Mesai Süresi
 lead: 08:30'dan 19:30'a kaç saat, öğle arası hariç? Her satıra bir mesai yazın; toplamı saat-dakika ve ondalık olarak, fazla mesaiyi ve ücreti görün.

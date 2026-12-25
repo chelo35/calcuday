@@ -1,5 +1,5 @@
 ---
-title: Elektrikli Araç vs Benzinli – 5 Yıllık Maliyet Karşılaştırma | CalcuDay
+title: Elektrikli Araç vs Benzinli Hesaplama | CalcuDay
 description: Evde şarj, DC hızlı şarj ve benzinli aracın beş yıllık enerji maliyetini karşılaştırın. Fiyat farkı, bakım tasarrufu, şarj kayıpları ve başa baş noktası dahil.
 h1: Elektrikli Araç mı, Benzinli mi? 5 Yıllık Maliyet Hesabı
 lead: Elektrikli aracın ucuza gelip gelmediği büyük ölçüde nerede şarj ettiğinize bağlı. Kendi kilometre ve fiyatlarınızla üç senaryoyu yan yana görün, fiyat farkının kaç yılda çıktığını öğrenin.

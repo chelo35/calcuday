@@ -1,5 +1,5 @@
 ---
-title: Plaster, Render & Screed Calculator – Cement and Sand Needed | CalcuDay
+title: Plaster & Screed Calculator – Cement | CalcuDay
 description: Calculate cement bags, sand and water for sand-cement plaster, external render, bedding mortar or a floor screed from the area, thickness and mix ratio, with a rough drying time and material cost.
 h1: Plaster, Render & Screed Calculator
 lead: Whether you are rendering a wall or laying a floor screed, the questions are the same: how many bags of cement, how much sand, and how long before you can carry on.

@@ -1,5 +1,5 @@
 ---
-title: Video-Bitrate- & Speicherrechner – Dateigröße und Upload-Dauer | CalcuDay
+title: Video-Bitrate- & Speicherrechner | CalcuDay
 description: Rechnen Sie Video- oder Podcast-Bitrate in Dateigröße pro Minute und Stunde, Upload-Dauer, Speicherbedarf über Monate und monatlichen Traffic um. Vorlagen für YouTube, Streams, ProRes und MP3.
 h1: Video- & Podcast-Bitrate-Speicherrechner
 lead: Die Bitrate bestimmt alles Weitere: wie groß jede Datei wird, wie lange der Upload dauert, wie schnell Festplatte oder Cloud-Speicher volllaufen und wie viel Traffic Ihr Publikum erzeugt.

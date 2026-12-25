@@ -1,5 +1,5 @@
 ---
-title: Teig-Rechner – Hydration & Bäckerprozente für Pizza und Brot | CalcuDay
+title: Teig-Rechner – Hydration für Pizza & Brot | CalcuDay
 description: Mehl, Wasser, Salz, Hefe, Öl und Zucker für Pizza- oder Brotteig nach Bäckerprozent berechnen, aus Anzahl und Gewicht der Teiglinge, mit Frischhefe, Trockenhefe oder Sauerteig.
 h1: Teig-Hydration und Bäckerprozente
 lead: Profis schreiben Rezepte in Prozent vom Mehl, damit sie für einen Teigling genauso funktionieren wie für vierzig. Sagen Sie, wie viel Teig Sie brauchen und wie weich er sein soll.

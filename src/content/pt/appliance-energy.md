@@ -1,5 +1,5 @@
 ---
-title: Calculadora de consumo de energia dos eletrodomésticos – kWh e conta | CalcuDay
+title: Consumo de energia – kWh e conta | CalcuDay
 description: Informe a potência em watts e as horas de uso dos aparelhos e veja o consumo em kWh por mês, quanto cada um custa por mês e por ano e qual mais pesa na conta de luz.
 h1: Consumo de energia dos eletrodomésticos e conta de luz
 lead: A conta de luz mostra só o total. Descubra qual aparelho é o vilão e quanto cada um custa de verdade.

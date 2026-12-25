@@ -1,5 +1,5 @@
 ---
-title: Alugar ou comprar imóvel? Simulador de patrimônio em 30 anos | CalcuDay
+title: Alugar ou comprar imóvel? (30 anos) | CalcuDay
 description: Compare comprar a casa própria com alugar e investir a diferença: financiamento, ITBI, IPTU, valorização, reajuste do aluguel e rendimento dos investimentos.
 h1: Alugar ou comprar imóvel: o comparativo honesto
 lead: Comprar nem sempre é investimento e alugar nem sempre é jogar dinheiro fora. Aqui o inquilino também investe a entrada e a diferença mensal.

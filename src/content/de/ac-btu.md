@@ -1,5 +1,5 @@
 ---
-title: Klimaanlage berechnen – BTU, kW & Heizlast pro Raum | CalcuDay
+title: Klimaanlage berechnen – BTU & kW | CalcuDay
 description: Wie viel Kühlleistung braucht ein Raum? Der Rechner ermittelt BTU/h und kW aus Fläche, Raumhöhe, Sonne, Dämmung und Personen und zeigt die Heizlast in Watt.
 h1: Klimaanlage & Heizlast für einen Raum berechnen
 lead: Ein zu kleines Split-Gerät läuft im Juli ununterbrochen, ein zu großes taktet ständig und entfeuchtet schlecht. Ermitteln Sie die passende Größe aus den Eigenschaften Ihres Raumes.

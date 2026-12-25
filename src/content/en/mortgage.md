@@ -1,5 +1,5 @@
 ---
-title: Mortgage Calculator with Extra Payments & Payoff Savings | CalcuDay
+title: Mortgage Calculator with Extra Payments | CalcuDay
 description: Work out your monthly mortgage payment, total interest and exactly how much extra or lump-sum payments save. Annuity or linear loans, A/B compare, free.
 h1: Mortgage Calculator with Extra Payments
 lead: See your monthly payment, the true lifetime cost of the loan and how many years an extra payment can cut off, all on one screen.

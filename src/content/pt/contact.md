@@ -1,5 +1,5 @@
 ---
-title: Contato – informe um erro ou sugira uma calculadora | CalcuDay
+title: Contato – Erros e sugestões | CalcuDay
 description: Fale com o CalcuDay por e-mail para relatar um erro de cálculo, sugerir uma nova ferramenta, tirar dúvidas sobre seus dados ou propor uma parceria.
 h1: Contato
 ---

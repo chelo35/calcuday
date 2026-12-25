@@ -1,5 +1,5 @@
 ---
-title: Calculadora de tijolos e blocos – quantidade por m² e argamassa | CalcuDay
+title: Calculadora de tijolos e argamassa | CalcuDay
 description: Calcule quantos tijolos ou blocos uma parede precisa, descontando portas e janelas, além do volume de argamassa, sacos de cimento, areia e custo do material.
 h1: Calculadora de tijolos e blocos com argamassa
 lead: Meça a parede, escolha o tamanho da peça e veja a lista de compras: tijolos com perda, sacos de cimento, areia e orçamento.

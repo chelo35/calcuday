@@ -1,5 +1,5 @@
 ---
-title: Calculadora de desviación estándar e intervalo de confianza | CalcuDay
+title: Desviación estándar e intervalo | CalcuDay
 description: Pega una lista de números y obtén media, mediana, cuartiles, desviación estándar muestral o poblacional, error estándar e intervalo de confianza al 90, 95 o 99 %.
 h1: Desviación estándar e intervalo de confianza
 lead: Dos grupos pueden tener la misma media y repartirse de forma muy distinta. Pega tus datos y descubre cuánto se dispersan y con qué precisión estiman la media real.

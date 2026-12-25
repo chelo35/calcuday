@@ -1,5 +1,5 @@
 ---
-title: Concrete Calculator – Cubic Yards, Bags & Ready-Mix Cost | CalcuDay
+title: Concrete Calculator – Yards & Bags | CalcuDay
 description: Work out how much concrete a slab, round columns and cast steps need, with a waste allowance, the number of 40, 60 or 80 lb bags and the cost of bags versus a ready-mix truck.
 h1: Concrete Volume & Bag Calculator
 lead: Order too little and you get a cold joint halfway through the pour; order too much and you pay to throw it away. Measure each part of the job once and get the volume, the bag count and the cheaper way to buy it.
