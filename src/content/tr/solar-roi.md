@@ -1,6 +1,6 @@
 ---
 title: Güneş Paneli Geri Dönüş Süresi (GES) | CalcuDay
-description: Çatı güneş enerjisi sistemi kendini kaç yılda öder? 25 yıllık net kazancı ve IRR'yi öz tüketim, şebekeye satış fiyatı, panel verim kaybı ve elektrik zamlarıyla hesaplayın.
+description: Çatı güneş paneli (GES) yatırımının geri dönüş süresini, 25 yıllık net kazancını, öz tüketim etkisini ve yıllık IRR oranını hemen hesaplayın.
 h1: Güneş Paneli Geri Dönüş Süresi ve Getiri Hesaplayıcı
 lead: Çatıya kurulan güneş paneli 25 yıllık bir yatırımdır. Sistemin hangi yıl kendini ödediğini ve üretimin ne kadarını kendiniz kullandığınızın sonucu nasıl değiştirdiğini görün.
 ---
@@ -30,10 +30,21 @@ Elektriğe yılda %5 zam ve %0,5 panel verim kaybıyla sistem kendini **8 yıl 1
 
 Öz tüketim %80'e çıkarsa, örneğin çamaşır ve bulaşık makinesi gündüz çalıştırılırsa, geri dönüş yaklaşık 8 yıl 3 aya iniyor.
 
+### Ev için güneş paneli hesaplama tablosu (6 kWp, öz tüketim karşılaştırması)
+Antalya örneğindeki aynı **220.000 ₺** yatırım ve yıllık 8.700 kWh ilk yıl üretimi için farklı öz tüketim paylarının 25 yıllık sonuca etkisi:
+
+| Öz tüketim payı | İlk yıl net kazanç | Geri dönüş süresi | 25 yıllık net kazanç | Yıllık IRR |
+| --- | --- | --- | --- | --- |
+| %40 | 18.576 ₺ | 9 yıl 9 ay | 595.088 ₺ | %11,0 |
+| %60 | 20.664 ₺ | 8 yıl 11 ay | 687.823 ₺ | %12,3 |
+| %80 | 22.752 ₺ | 8 yıl 3 ay | 780.559 ₺ | %13,4 |
+
 ## tips | İpuçları
 - En az üç firmadan teklif alın; kWp başına fiyatı ve inverter garantisini karşılaştırın.
 - 10–15 yıl içinde inverter değişimi gerekebilir. Temkinli hesap için bakım kalemini artırın.
 - Toz ve polen fazlaysa panelleri yılda bir iki kez temizletin; üretim %5'e kadar artabilir.
+- Evdeki cihazların aylık kWh tüketimini çıkarıp doğru kWp gücünü seçmek için [Elektrik Tüketimi ve Fatura Hesaplama](/tr/elektrik-tuketimi-fatura-hesaplama/) aracını kullanabilirsiniz.
+- Gündüz evde elektrikli araç şarj etmenin tasarruf katkısını görmek için [Elektrikli ve Benzinli Araç Maliyet Karşılaştırma](/tr/elektrikli-arac-benzinli-maliyet-karsilastirma/) sayfasına geçebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Türkiye'de kWp başına ne kadar üretim beklenir?
@@ -44,3 +55,12 @@ Mesken aboneleri ihtiyaç fazlası enerjiyi dağıtım şirketine satabilir. Gü
 
 ### Batarya eklemeli miyim?
 Öz tüketimi artırır ama maliyeti geri dönüşü genellikle uzatır. Fiyatını kurulum maliyetine, etkisini öz tüketim payına ekleyerek deneyin.
+
+### Öz tüketim payı geri dönüş süresini nasıl etkiler?
+Öz tüketim, sonucu en çok değiştiren değişkendir. Evde doğrudan kullanılan her kWh tam elektrik birim fiyatı kadar tasarruf sağlar; şebekeye satılan elektrik ise daha düşük bedelden mahsup edilir. Bu yüzden gündüz tüketimini artırmak geri dönüş süresini aylarca kısaltır.
+
+### Güneş paneli verimi zamanla nasıl değişir?
+Panellerde yaşlanmaya bağlı olarak yıllık yaklaşık %0,5 verim kaybı oluşur. Hesaplama her yılı ayrı simüle ettiği için bu kademeli düşüş 25 yıllık toplam üretime ve net kazanca doğrudan yansıtılır.
+
+### Hesaplamada elektrik fiyat artışları dikkate alınıyor mu?
+Evet. Yıllık beklenen elektrik zammı ve şebekeye satış fiyatı simülasyona her yıl için kademeli olarak dahil edilir; böylece sadece ilk yılın faturasıyla değil gerçekçi 25 yıllık nakit akışıyla geri dönüş süresi bulunur.
