@@ -30,10 +30,21 @@ Elektriğe yılda %5 zam ve %0,5 panel verim kaybıyla sistem kendini **8 yıl 1
 
 Öz tüketim %80'e çıkarsa, örneğin çamaşır ve bulaşık makinesi gündüz çalıştırılırsa, geri dönüş yaklaşık 8 yıl 3 aya iniyor.
 
+### Sistem Gücüne Göre Yıllık Üretim ve Çatı Alanı Tablosu
+Türkiye ortalaması (`1.400 kWh/kWp·yıl`) ve **550 W** modern paneller varsayımıyla:
+
+| Sistem Gücü | Panel Adedi (~550 W) | Gereken Çatı Alanı | Yıllık Üretim (tahmini) |
+| --- | --- | --- | --- |
+| 3 kWp | 6 adet | ~16–18 m² | ~4.200 kWh |
+| 5 kWp | 9–10 adet | ~26–28 m² | ~7.000 kWh |
+| 6 kWp | 11 adet | ~30–33 m² | ~8.400 kWh |
+| 10 kWp | 18–19 adet | ~50–55 m² | ~14.000 kWh |
+
 ## tips | İpuçları
 - En az üç firmadan teklif alın; kWp başına fiyatı ve inverter garantisini karşılaştırın.
 - 10–15 yıl içinde inverter değişimi gerekebilir. Temkinli hesap için bakım kalemini artırın.
 - Toz ve polen fazlaysa panelleri yılda bir iki kez temizletin; üretim %5'e kadar artabilir.
+- DC/AC kablo kesitini kontrol etmek için [kablo kesiti ve gerilim düşümü](/tr/kablo-kesiti-gerilim-dusumu-hesaplama/), ev tüketiminizi çıkarmak için [elektrik tüketimi ve fatura hesaplama](/tr/elektrik-tuketimi-fatura-hesaplama/) aracını kullanabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Türkiye'de kWp başına ne kadar üretim beklenir?
@@ -44,3 +55,12 @@ Mesken aboneleri ihtiyaç fazlası enerjiyi dağıtım şirketine satabilir. Gü
 
 ### Batarya eklemeli miyim?
 Öz tüketimi artırır ama maliyeti geri dönüşü genellikle uzatır. Fiyatını kurulum maliyetine, etkisini öz tüketim payına ekleyerek deneyin.
+
+### Bir evin elektriğini karşılamak için kaç kW güneş paneli gerekir?
+Aylık ortalama 300 kWh (`3.600 kWh/yıl`) tüketen bir daire veya müstakil ev için Türkiye ortalamasında yaklaşık **3 kWp** sistem yeterlidir. Elektrikli araç veya ısı pompası varsa **6–10 kWp** daha uygundur.
+
+### Güneş panelleri kaç yıl dayanır ve ne kadar verim kaybeder?
+Kaliteli monokristal paneller genellikle 25 yıl lineer performans garantisiyle satılır; yıllık verim düşüşü ortalama **%0,4–0,6** civarındadır ve 25. yılda hâlâ nominal gücün %80–85'ini üretirler.
+
+### Çatı yönü ve eğimi üretimi nasıl etkiler?
+Kuzey yarım kürede en yüksek yıllık verim **güney cepheli** ve yaklaşık **30°–35°** eğimli çatılarda alınır. Doğu–batı yöneliminde toplam üretim biraz düşse de sabah–akşam öz tüketim dengesi iyileşir.
