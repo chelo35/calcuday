@@ -1,7 +1,7 @@
 ---
-title: Bileşik Faiz ve Birikim Hesaplama | CalcuDay
+title: Bileşik Faiz Hesaplama Aracı ve Tablosu | CalcuDay
 description: Aylık birikim ve bileşik getiriyle paranızın yıllar içinde nasıl büyüdüğünü, enflasyondan arındırılmış değerini ve %4 kuralıyla aylık gelirini hesaplayın.
-h1: Bileşik Faiz ve Emeklilik Birikim Simülatörü
+h1: Bileşik Faiz Hesaplama Aracı
 lead: Bileşik getiri başta yavaş, sonra çok hızlı büyür. Dönem sonu birikiminizi, bunun ne kadarının getiri olduğunu ve bugünün parasıyla değerini görün.
 ---
 ## how | Nasıl kullanılır?
@@ -27,10 +27,24 @@ Ayşe **100.000 ₺** ile başlıyor ve her ay **10.000 ₺** biriktiriyor; biri
 
 Ayşe'nin cebinden çıkan toplam yaklaşık **5,2 milyon ₺**; kalan **20,3 milyon ₺** getiri. Ancak %30 enflasyonla bu birikim bugünün parasıyla yaklaşık **1,85 milyon ₺** eder. Yüksek enflasyonda asıl ölçüt reel değerdir: getiri enflasyonun ancak birkaç puan üzerindeyse büyüme sınırlı kalır.
 
+### 10 yıllık eklemeli bileşik faiz hesaplama tablosu
+**100.000 ₺** başlangıç, ilk yıl ayda **10.000 ₺** (yıllık %30 artışlı), **%35** nominal getiri ve **%30** enflasyon için yıl sonu dökümü:
+
+| Yıl | Aylık katkı | Toplam yatırılan | Nominal birikim | Reel değer (bugünkü ₺) |
+| --- | --- | --- | --- | --- |
+| 1. yıl | 10.000 ₺ | 220.000 ₺ | 282.448 ₺ | 217.268 ₺ |
+| 3. yıl | 16.900 ₺ | 578.800 ₺ | 1.061.102 ₺ | 482.978 ₺ |
+| 5. yıl | 28.561 ₺ | 1.185.172 ₺ | 2.957.106 ₺ | 796.435 ₺ |
+| 7. yıl | 48.268 ₺ | 2.209.941 ₺ | 7.317.849 ₺ | 1.166.219 ₺ |
+| 10. yıl | 106.045 ₺ | 5.214.340 ₺ | 25.491.944 ₺ | 1.849.138 ₺ |
+
 ## tips | İpuçları
 - Reel getiriye odaklanın. %35 getiri, %30 enflasyonda yalnızca yaklaşık %4 reel kazanç demektir.
 - Bireysel Emeklilik Sistemi'nde (BES) yatırdığınız tutara devlet katkısı eklenir; bu katkı, getiriyi fiilen artıran bir unsurdur.
 - Fon yönetim ücretlerine dikkat edin. Yıllık %2-3'lük ücretler uzun vadede birikimin önemli bir kısmını alır.
+- Belirli bir tarihte ulaşmak istediğiniz hedef tutar için gereken aylık katkıyı bulmak üzere [Birikim Hedefi Hesaplama](/tr/birikim-hedefi-hesaplama/) aracını kullanabilirsiniz.
+- Paranızın yıllar içinde alım gücünden ne kadar kaybettiğini görmek için [Enflasyon Hesaplama](/tr/enflasyon-hesaplama/) sayfasına geçebilirsiniz.
+- Yıllık zamların net maaşınıza ve birikim kapasitenize etkisini [Brütten Nete Maaş Hesaplama](/tr/brutten-nete-maas-hesaplama/) aracında görebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Mevduat faizi bileşik mi işler?
@@ -44,3 +58,9 @@ ABD'deki emeklilik araştırmalarından gelen bir ölçüdür: birikimin ilk yı
 
 ### Döviz ya da altın birikimi için kullanabilir miyim?
 Evet. Para birimini değiştirip o varlığın beklenen getirisini ve ilgili enflasyonu girmeniz yeterli.
+
+### Enflasyon birikim değerini nasıl etkiler?
+Yüksek enflasyonda nominal rakam hızla büyür görünse de asıl ölçüt reel değerdir. Nominal getiri enflasyonun yalnızca birkaç puan üzerindeyse birikimin bugünkü parayla alım gücü sınırlı artar.
+
+### Eklemeli bileşik faiz hesaplaması tek seferlik yatırımdan nasıl ayrılır?
+Tek seferlik yatırımda yalnızca başlangıç tutarı faiz kazanır. Eklemeli (aylık katkılı) bileşik faizde ise her ay eklenen yeni birikim kalan süre boyunca kendi getirisini üretir; bu nedenle yukarıdaki Excel benzeri yıllık tabloda özellikle 5. yıldan sonra büyüme hızlanır.
