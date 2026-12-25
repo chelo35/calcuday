@@ -1,6 +1,6 @@
 ---
 title: Fazla Mesai Hesaplama 2026 – %50 Zam | CalcuDay
-description: Aylık brüt maaştan 225 saat esasıyla saatlik ücreti bulun; fazla mesai, hafta tatili, bayram ve gece çalışması ücretini ve tahmini net tutarı hesaplayın.
+description: Brüt veya netten fazla mesai hesaplaması nasıl yapılır? 2026 yılı %50 zam katsayısı ve 225 saat esasıyla tüm ek mesai ödemelerinizi hesaplayın.
 h1: Fazla Mesai Ücreti Hesaplama
 lead: Fazla mesai saat üzerinden ödenir ama maaşınızı aylık bilirsiniz. Brüt ücreti, fazla çalışılan saatleri ve katsayıları girin; ek ücretin ne ettiğini görün.
 ---
@@ -24,10 +24,22 @@ net (tahmini)   = toplam × (1 − kesinti %)
 
 Toplam ek ücret **9.200 ₺**, ayın brütü **54.200 ₺**. Yaklaşık %30 gelir vergisi ve SGK kesintisiyle cebe kalan yaklaşık **6.440 ₺** olur.
 
+### Maaşa göre fazla mesai hesaplama çizelgesi (225 saat esası)
+Aylık brüt ücrete göre normal saatlik ücret, %50 zamlı fazla mesai saati, 10–20 saatlik brüt ek ücret, 8 saatlik bayram çalışması ve yaklaşık net (≈%30 kesinti varsayımıyla):
+
+| Aylık brüt maaş | Saatlik (÷225) | %50 zamlı saat | 10 saat mesai | 20 saat mesai | 20 saat net (≈) | 8 saat bayram |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30.000 ₺ | 133,33 ₺ | 200,00 ₺ | 2.000 ₺ | 4.000 ₺ | 2.800 ₺ | 2.133 ₺ |
+| 45.000 ₺ | 200,00 ₺ | 300,00 ₺ | 3.000 ₺ | 6.000 ₺ | 4.200 ₺ | 3.200 ₺ |
+| 60.000 ₺ | 266,67 ₺ | 400,00 ₺ | 4.000 ₺ | 8.000 ₺ | 5.600 ₺ | 4.267 ₺ |
+| 90.000 ₺ | 400,00 ₺ | 600,00 ₺ | 6.000 ₺ | 12.000 ₺ | 8.400 ₺ | 6.400 ₺ |
+
 ## tips | İpuçları
 - Yıllık fazla çalışma 270 saati geçemez ve işçinin yazılı onayı gerekir.
 - İşçi isterse fazla mesai ücreti yerine her saat için 1,5 saat serbest zaman kullanabilir.
 - Yıl içinde gelir vergisi dilimi yükseldikçe aynı fazla mesainin neti azalır. Kesinti oranını bulunduğunuz ayın dilimine göre ayarlayın.
+- Giriş-çıkış saatlerinden haftalık mola düşülmüş toplam mesai süresini bulmak için [Saat Hesaplama ve Mesai Süresi](/tr/saat-hesaplama-mesai-suresi/) aracını kullanabilirsiniz.
+- Yıllık vergi dilimlerine göre brüt maaşınızın net karşılığını görmek için [Brütten Nete Maaş Hesaplama](/tr/brutten-nete-maas-hesaplama/) sayfasına geçebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Saatlik ücret neden 225'e bölünüyor?
@@ -44,3 +56,9 @@ Evet. Aylık ücretinizi ve sözleşmedeki aylık saatinizi girin. Haftalık sö
 
 ### Fazla mesai ücreti ne zaman ödenir?
 Fazla mesai ücreti normalde o ayın ücretiyle birlikte ödenir. Ödenmeyen fazla mesai için beş yıllık zamanaşımı süresi vardır; puantaj kayıtlarınızı saklayın.
+
+### Yıllık fazla çalışma sınırı nedir?
+İş Kanunu'na göre bir işçinin yılda yapabileceği toplam fazla çalışma süresi 270 saati geçemez ve fazla mesai için her yıl işçinin yazılı onayının alınması gerekir.
+
+### Fazla mesai hesaplaması nasıl yapılır ve netten nasıl bulunur?
+Aylık brüt maaş 225'e bölünerek saatlik ücret bulunur, ardından fazla çalışılan saat ve 1,5 (%50 zam) katsayısıyla çarpılır. Netten hesaplamak istiyorsanız bulunduğunuz ayın SGK ve gelir vergisi kesinti oranını hesaba katıp brüt karşılık üzerinden aynı çarpımı yapabilirsiniz.
