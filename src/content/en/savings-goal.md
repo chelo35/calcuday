@@ -36,6 +36,12 @@ Estimated end-of-month deposits with no interest vs. a **4.5 %** yearly return (
 | $50,000 | 5 years | $833 | $192 | $746 | $172 |
 | $100,000 | 10 years | $833 | $192 | $665 | $153 |
 
+### Matching your account type to your timeline
+Choosing where to park your deposits matters as much as setting a monthly target:
+- **Under 2 years (emergency fund, wedding, travel):** Stick with FDIC-insured high-yield savings accounts or money market accounts where principal stays stable and liquid.
+- **2 to 5 years (house deposit, car replacement):** Certificates of deposit (CDs), Treasury bills, or short-duration bond funds help lock in predictable yields without stock-market drawdowns.
+- **5+ years (education, financial independence):** A diversified stock-and-bond index portfolio historically outpaces inflation, though year-to-year swings require patience.
+
 ## tips | Tips
 - For goals under three years, use a cash-like return. Stock markets can be down 20 % in exactly the year you need the money.
 - Automate the transfer on payday. A deposit at the start of the month earns one month more interest than one at the end.
@@ -43,6 +49,7 @@ Estimated end-of-month deposits with no interest vs. a **4.5 %** yearly return (
 - To see how ongoing deposits keep growing past a single target, try the [compound interest calculator](/compound-interest-calculator/).
 - Planning a long-term financial goal such as tuition or retirement? Check future buying power with the [inflation calculator](/inflation-calculator/).
 - If high-interest loans are slowing your savings down, compare avalanche vs. snowball payoff plans in the [debt payoff calculator](/debt-payoff-calculator/).
+- Saving toward a house down payment? Compare long-term housing costs in the [rent vs buy calculator](/rent-vs-buy-calculator/), and estimate your real monthly budget with the [gross to net salary calculator](/salary-calculator-gross-to-net/).
 
 ## faq | FAQ
 ### Should I include inflation?
@@ -65,3 +72,6 @@ Yes. Open the extra options to set a yearly deposit raise (for example, 3 % per 
 
 ### Can I factor in an initial amount I have already saved?
 Yes. Enter your starting balance in the current savings field; it compounds over the full timeline and directly reduces the monthly and weekly deposits you still need to make.
+
+### Can I use this financial goal calculator to see how long it takes to save?
+Yes. Start with your target amount and adjust the timeline in years (fractions such as 2.5 years work) until the required monthly deposit matches what you can comfortably set aside. Comparing 3-, 5-, and 7-year scenarios shows immediately how much interest covers versus your own contributions.
