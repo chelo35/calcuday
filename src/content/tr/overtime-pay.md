@@ -24,22 +24,10 @@ net (tahmini)   = toplam × (1 − kesinti %)
 
 Toplam ek ücret **9.200 ₺**, ayın brütü **54.200 ₺**. Yaklaşık %30 gelir vergisi ve SGK kesintisiyle cebe kalan yaklaşık **6.440 ₺** olur.
 
-### Brüt Maaşa Göre Fazla Mesai Ücreti Tablosu (%50 Zamlı, 225 Saat)
-Aylık brüt maaştan `Saatlik = Brüt ÷ 225` ve `Fazla mesai saati = Saatlik × 1,5` ile hesaplanmıştır:
-
-| Aylık Brüt Maaş | Normal Saatlik | Zamlı (%50) Saatlik | 10 Saat Mesai (Brüt) | 20 Saat Mesai (Brüt) |
-| --- | --- | --- | --- | --- |
-| 30.000 ₺ | 133,33 ₺ | 200,00 ₺ | 2.000 ₺ | 4.000 ₺ |
-| 40.000 ₺ | 177,78 ₺ | 266,67 ₺ | 2.667 ₺ | 5.333 ₺ |
-| 45.000 ₺ | 200,00 ₺ | 300,00 ₺ | 3.000 ₺ | 6.000 ₺ |
-| 60.000 ₺ | 266,67 ₺ | 400,00 ₺ | 4.000 ₺ | 8.000 ₺ |
-| 80.000 ₺ | 355,56 ₺ | 533,33 ₺ | 5.333 ₺ | 10.667 ₺ |
-
 ## tips | İpuçları
 - Yıllık fazla çalışma 270 saati geçemez ve işçinin yazılı onayı gerekir.
 - İşçi isterse fazla mesai ücreti yerine her saat için 1,5 saat serbest zaman kullanabilir.
 - Yıl içinde gelir vergisi dilimi yükseldikçe aynı fazla mesainin neti azalır. Kesinti oranını bulunduğunuz ayın dilimine göre ayarlayın.
-- Haftalık giriş–çıkış saatlerinizi toplamak için [saat hesaplama ve mesai süresi](/tr/saat-hesaplama-mesai-suresi/), kesinti sonrası maaşınız için [brütten nete maaş hesaplama](/tr/brutten-nete-maas-hesaplama/) aracını kullanabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Saatlik ücret neden 225'e bölünüyor?
@@ -56,9 +44,3 @@ Evet. Aylık ücretinizi ve sözleşmedeki aylık saatinizi girin. Haftalık sö
 
 ### Fazla mesai ücreti ne zaman ödenir?
 Fazla mesai ücreti normalde o ayın ücretiyle birlikte ödenir. Ödenmeyen fazla mesai için beş yıllık zamanaşımı süresi vardır; puantaj kayıtlarınızı saklayın.
-
-### 1 saat fazla mesai serbest zaman olarak nasıl kullanılır?
-İş Kanunu'na göre işçi yazılı talep ederse ücret yerine **1 saat 30 dakika** (1,5 saat) serbest zaman kullanabilir. Bu izin en geç 6 ay içinde, çalışma günlerinde ve ücret kesilmeden verilir.
-
-### Günlük 11 saati aşan çalışma fazla mesai sayılır mı?
-Evet. Haftalık toplam 45 saatin altında kalsa bile günlük **11 saati aşan** çalışmalar (ve 7,5 saati aşan gece çalışmaları) Yargıtay içtihatlarına göre doğrudan fazla mesai olarak ödenir.

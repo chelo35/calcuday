@@ -29,21 +29,10 @@ Yaklaşık %10'luk şarj kaybı sayaçtan geçer ama bataryaya ulaşmaz. Bu yüz
 
 Elektrikli araç **₺200.000 daha pahalı**, ama bakımda yılda ₺15.000 tasarruf ediyor. Fark **2 yıl 10 ayda** kapanıyor ve beş yılın sonunda **₺262.368** avantaj kalıyor. Sadece hızlı şarjla bile elektrikli araç yaklaşık ₺70.602 önde bitiriyor.
 
-### 100 km Enerji Maliyeti Karşılaştırma Tablosu
-`EV: 17 kWh/100 km` (`+%10` şarj kaybı → `18,7 kWh`), `Benzinli: 7 L/100 km`:
-
-| Senaryo | Birim Fiyat | 100 km Tüketim | 100 km Maliyet | 15.000 km / Yıl |
-| --- | --- | --- | --- | --- |
-| Evde şarj | ₺3,2 / kWh | 18,7 kWh | **₺59,8** | ₺8.976 |
-| Karma (%70 ev / %30 DC) | ~₺6,44 / kWh | 18,7 kWh | **₺120,4** | ₺18.064 |
-| Sadece DC hızlı şarj | ₺14,0 / kWh | 18,7 kWh | **₺261,8** | ₺39.270 |
-| Benzinli araç | ₺58,0 / L | 7,0 L | **₺406,0** | ₺60.900 |
-
 ## tips | İpuçları
 - Çok zamanlı (üç zamanlı) tarifeye geçip gece şarj ederseniz kWh maliyeti belirgin düşer.
 - Duvar tipi şarj ünitesi ve elektrik tesisatı masrafını fiyat farkına ekleyin.
 - Enflasyon yüksek olduğu için zam oranını değiştirerek iyimser ve kötümser senaryoları karşılaştırın.
-- Evde şarj hattı için [kablo kesiti ve gerilim düşümü](/tr/kablo-kesiti-gerilim-dusumu-hesaplama/), çatı paneliyle şarj etmek için [güneş paneli geri dönüş süresi](/tr/gunes-paneli-geri-donus-hesaplama/) aracını inceleyebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### ÖTV ve MTV dahil mi?
@@ -57,9 +46,3 @@ Yüksek güçlü istasyonların kurulum ve şebeke maliyeti fiyata yansır. Üye
 
 ### İkinci el değeri hesaba katılıyor mu?
 Hayır. Beş yıl sonra iki aracın satış değeri arasında fark bekliyorsanız, bu farkı fiyat farkı alanına ekleyin veya çıkarın.
-
-### Kışın elektrikli araç tüketimi neden artar?
-Soğuk havada kabin ısıtması ve batarya termal yönetimi ek enerji harcar; özellikle kısa şehir içi sürüşlerde tüketim yaz aylarına göre **%15–25** yükselir.
-
-### Şarj kaybı (%10) neden hesaba katılıyor?
-Ev prizinden veya DC istasyondan çekilen elektriğin bir kısmı (AC/DC dönüşümü, kablo ısısı ve batarya soğutma) depolanmadan kaybolur. Sayaçtan ödenen gerçek tutar bu yüzden batarya kapasitesinden ortalama **%8–12** fazladır.
