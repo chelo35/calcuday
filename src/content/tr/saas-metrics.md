@@ -1,6 +1,6 @@
 ---
 title: SaaS Churn, LTV ve Değerleme Hesaplama | CalcuDay
-description: ARR, müşteri yaşam boyu değeri (LTV), LTV:CAC oranı, CAC geri ödeme süresi ve net gelir tutma oranını hesaplayın; MRR’ı churn ve yeni satışlarla projekte edip şirketi ARR çarpanıyla değerleyin.
+description: SaaS birim ekonominizi analiz edin: LTV, CAC, churn ve net gelir tutma oranını hesaplayıp MRR büyümesini ve şirket değerlemesini projekte edin.
 h1: SaaS Churn, LTV & Değerleme Hesaplayıcı
 lead: Abonelik işinin tavanını sessizce churn belirler. Bugünkü müşteri ve fiyatlarınızı girin; birim ekonominizi, MRR’ın gidişatını ve şirketin ne kadar edebileceğini görün.
 ---
@@ -31,10 +31,22 @@ Bir müşteri ayda 1.200 ₺ brüt kâr bırakıyor ve ortalama 33 ay kalıyor; 
 
 **24 ay** sonra müşteri sayısı yaklaşık 884’e, ARR 20,2 milyon ₺’ye ulaşıyor. **5 kat ARR** ile şirketin değeri yaklaşık **101 milyon ₺** ediyor. Churn %1,5’e inerse LTV 80.000 ₺’ye iki katına çıkıyor ve aynı satış çabasıyla değerleme yaklaşık 124,5 milyon ₺ oluyor.
 
+### Aylık churn oranına göre LTV ve müşteri tavanı tablosu
+Aynı örnek (**ARPA 1.500 ₺**, **%80 brüt marj**, **CAC 9.000 ₺**, **ayda 40 yeni müşteri**) için farklı churn oranlarının birim ekonomisine etkisi:
+
+| Aylık churn | Ortalama ömür | LTV | LTV:CAC | Müşteri tavanı (yeni ÷ churn) |
+| --- | --- | --- | --- | --- |
+| %1,5 | 67 ay | 80.000 ₺ | 8,9× | 2.667 |
+| %2,0 | 50 ay | 60.000 ₺ | 6,7× | 2.000 |
+| %3,0 | 33 ay | 40.000 ₺ | 4,4× | 1.333 |
+| %5,0 | 20 ay | 24.000 ₺ | 2,7× | 800 |
+
 ## tips | Rakamları iyileştirmenin yolları
 - Büyüme satın almadan önce churn ile mücadele edin; her puanlık düşüş hem LTV’yi hem müşteri tavanını aynı anda yükseltir.
 - En az 3 kat LTV:CAC ve 12 aydan kısa geri ödeme hedefleyin; bunun altında büyüme getirdiğinden fazla nakit yakar.
 - İndirimli yıllık planlar churn’ü düşürür ve nakdi öne çeker; yüksek enflasyonda bu etki daha da değerlidir.
+- Yapay zekâ tabanlı SaaS ürününüzde aylık API ve token maliyetini [LLM Token ve API Maliyeti Hesaplama](/tr/llm-token-api-maliyet-hesaplama/) aracında çıkarabilirsiniz.
+- Kendi sunucunuzda model barındırmanın GPU VRAM ve bulut faturasını [GPU VRAM Hesaplama](/tr/gpu-vram-hesaplama-llm/) sayfasında karşılaştırabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Normal bir aylık churn oranı nedir?
@@ -48,3 +60,12 @@ Büyüme hızı, müşteri tutma, marj ve piyasa koşullarına bağlıdır. Öze
 
 ### LTV neden genişlemeyi içermiyor?
 Basit formül LTV’yi bilinçli olarak temkinli tutar. Genişleme MRR projeksiyonunda, NRR’da ve değerlemede hesaba katılır.
+
+### SaaS şirketlerinde büyüme tavanı nasıl belirlenir?
+Yeni kazanılan müşteri sayısı her ay sabit kaldığında, kaybedilen müşteri sayısı müşteri tabanıyla birlikte büyür. Büyüme, aylık kayıp yeni satışlara eşitlendiğinde durur ve bu doğal tavan yeni müşteri ÷ aylık churn formülüyle bulunur.
+
+### Churn oranını düşürmek şirket değerlemesini nasıl etkiler?
+Churn oranını düşürmek hem müşteri yaşam boyu değerini (LTV) hem de uzun vadeli müşteri tavanını aynı anda yükselterek ARR büyümesini hızlandırır. Yukarıdaki örnekte churn %3'ten %1,5'e indiğinde LTV iki katına çıkar ve şirket değerlemesi aynı satış ekibiyle belirgin biçimde artar.
+
+### LTV:CAC oranı için ideal hedef nedir?
+Sağlıklı bir abonelik işletmesinde en az 3 kat (3×) LTV:CAC oranı ve 12 aydan kısa CAC geri ödeme süresi hedeflenir. Bu eşiklerin altında büyüme, getirdiğinden daha fazla nakit tüketme riski taşır.
