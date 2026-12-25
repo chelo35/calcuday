@@ -29,10 +29,23 @@ Yaklaşık %10'luk şarj kaybı sayaçtan geçer ama bataryaya ulaşmaz. Bu yüz
 
 Elektrikli araç **₺200.000 daha pahalı**, ama bakımda yılda ₺15.000 tasarruf ediyor. Fark **2 yıl 10 ayda** kapanıyor ve beş yılın sonunda **₺262.368** avantaj kalıyor. Sadece hızlı şarjla bile elektrikli araç yaklaşık ₺70.602 önde bitiriyor.
 
+### Elektrikli araba ile benzinli araba arasındaki yakıt farkı tablosu
+Yılda **15.000 km**, %10 şarj kaybı ve yıllık %30 enerji zammı varsayımıyla 100 km başına ve 5 yıllık toplam enerji maliyeti:
+
+| Senaryo | 100 km maliyeti (1. yıl) | 1. yıl toplam | 5 yıllık enerji toplamı |
+| --- | --- | --- | --- |
+| Yalnızca evde şarj (%100) | 60 ₺ | 8.976 ₺ | 81.171 ₺ |
+| Karma (%70 evde / %30 DC) | 120 ₺ | 18.064 ₺ | 163.356 ₺ |
+| Yarı yarıya (%50 / %50) | 161 ₺ | 24.123 ₺ | 218.147 ₺ |
+| Yalnızca DC hızlı şarj (%100) | 262 ₺ | 39.270 ₺ | 355.123 ₺ |
+| Benzinli araç (7 L/100 km) | 406 ₺ | 60.900 ₺ | 550.725 ₺ |
+
 ## tips | İpuçları
 - Çok zamanlı (üç zamanlı) tarifeye geçip gece şarj ederseniz kWh maliyeti belirgin düşer.
 - Duvar tipi şarj ünitesi ve elektrik tesisatı masrafını fiyat farkına ekleyin.
 - Enflasyon yüksek olduğu için zam oranını değiştirerek iyimser ve kötümser senaryoları karşılaştırın.
+- Evde şarjın aylık elektrik faturanıza etkisini diğer cihazlarla birlikte görmek için [Elektrik Tüketimi ve Fatura Hesaplama](/tr/elektrik-tuketimi-fatura-hesaplama/) aracını kullanabilirsiniz.
+- Gündüz evde güneş enerjisiyle şarj etmenin geri dönüş süresini [Güneş Paneli Geri Dönüş Süresi (GES)](/tr/gunes-paneli-geri-donus-hesaplama/) sayfasında hesaplayabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### ÖTV ve MTV dahil mi?
@@ -46,3 +59,9 @@ Yüksek güçlü istasyonların kurulum ve şebeke maliyeti fiyata yansır. Üye
 
 ### İkinci el değeri hesaba katılıyor mu?
 Hayır. Beş yıl sonra iki aracın satış değeri arasında fark bekliyorsanız, bu farkı fiyat farkı alanına ekleyin veya çıkarın.
+
+### Şarj sırasında enerji kaybı yaşanıyor mu?
+Evet. AC/DC dönüşümü ve ısı nedeniyle sayaçtan çekilen elektriğin yaklaşık %10'u bataryaya ulaşmaz. Bu yüzden hesaplayıcı yıllık kWh tüketimine %10 şarj kaybını otomatik olarak ekler.
+
+### Elektrikli araba ile benzinli araba arasındaki yakıt farkı ne kadar?
+Yukarıdaki İstanbul örneğinde 100 km başına benzin 406 ₺ tutarken yalnızca evde şarj 60 ₺, %70 evde karma şarj 120 ₺ ve yalnızca DC hızlı şarj 262 ₺ tutmaktadır. Şarjın evde yapılma oranı arttıkça yıllık tasarruf belirgin biçimde büyür.
