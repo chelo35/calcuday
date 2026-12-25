@@ -31,21 +31,10 @@ Net **4,14 m³** eder, %7 fireyle **4,43 m³** olur. Hazır torbayla yaparsanız
 
 Betonu şantiyede kendiniz karacaksanız **50 kg'lık 31 torba çimento** (1.549 kg), 3,3 ton kum, 5,1 ton çakıl ve 775 litre su hazırlayın.
 
-### Döşeme Kalınlığına Göre Beton Hacmi ve Torba Tablosu (10 m² Alan)
-**%7 fire** ve C25 sınıfı (`350 kg/m³` çimento, `2.100 kg/m³` kuru beton) varsayımıyla:
-
-| Kalınlık | Net Hacim | %7 Fireli Hacim | 25 kg Hazır Torba | Çimento (50 kg) |
-| --- | --- | --- | --- | --- |
-| 8 cm (yürüyüş yolu) | 0,80 m³ | 0,86 m³ | ~72 torba | ~6 torba |
-| 10 cm (bahçe / veranda) | 1,00 m³ | 1,07 m³ | ~90 torba | ~7,5 torba |
-| 12 cm (hafif otopark) | 1,20 m³ | 1,28 m³ | ~108 torba | ~9 torba |
-| 15 cm (araç / ağır zemin) | 1,50 m³ | 1,61 m³ | ~135 torba | ~11,2 torba |
-
 ## tips | İpuçları
 - Bir metreküpün üzerinde transmikser neredeyse her zaman daha ucuzdur. Eksik yük farkını ve pompa ücretini önceden sorun.
 - Kalınlığı birkaç noktadan ölçün: 20 m²'de 2 cm fazlalık 0,4 m³ ek beton demektir.
 - Hazır torba küçük temeller, ankrajlar ve kamyonun giremediği yerler için pratiktir.
-- Basamak ve rıht ölçüsü için [merdiven basamak hesaplama](/tr/merdiven-basamak-hesaplama/), üst kaplama şap hesabı için [sıva ve şap hesaplama](/tr/siva-sap-hesaplama/) aracını kullanabilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### Bir metreküp beton kaç torba eder?
@@ -56,12 +45,3 @@ TS EN 206 ve Türkiye Bina Deprem Yönetmeliği taşıyıcı elemanlarda en az C
 
 ### Merdiven plağı nedir?
 Basamakları taşıyan eğimli betonarme plaktır. Kalınlığı eğime dik ölçülür, genellikle 12–15 cm'dir.
-
-### 1 m³ hazır betonda kaç torba çimento vardır?
-C25 sınıfı beton için metreküpte ortalama **300–350 kg** çimento kullanılır; bu da **50 kg'lık 6–7 torba** çimentoya eşittir. Kalan ağırlığı kum, çakıl ve su oluşturur.
-
-### 100 m² alana 15 cm beton kaç m³ eder?
-Net hacim `100 × 0,15 = 15 m³`. Zemindeki dalgalanma ve pompa/mikser payı için **%7 fire** eklerseniz yaklaşık **16,1 m³** hazır beton sipariş etmek gerekir.
-
-### Beton döküldükten sonra ne kadar sulanmalıdır?
-Özellikle sıcak ve rüzgârlı havalarda çatlamayı önlemek için dökümden sonraki ilk **7 gün** boyunca beton yüzeyini düzenli nemlendirmek (kürleme) dayanımı belirgin biçimde artırır.

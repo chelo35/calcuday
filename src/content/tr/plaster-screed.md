@@ -25,21 +25,10 @@ kuruma     ≈ 40 mm'ye kadar mm başına 1 gün, sonrası mm başına 2 gün (�
 
 Boyadan önce yaklaşık **15 gün** kuruma süresi bırakın. Torbası 230 ₺, kumun m³'ü 1.100 ₺ ile malzeme yaklaşık **2.817 ₺** tutar.
 
-### Kalınlığa Göre Sıva ve Şap Sarfiyat Tablosu (10 m² Alan)
-**%10 fire** ve `1,33` kuru hacim katsayısı ile yaklaşık malzeme ihtiyaçları:
-
-| Uygulama | Kalınlık | Oran | Çimento (50 kg torba) | Kum (m³) | Kuruma |
-| --- | --- | --- | --- | --- | --- |
-| İç sıva | 15 mm | 1 : 5 | ~1,1 torba | ~0,18 m³ | ~15 gün |
-| Dış cephe sıvası | 20 mm | 1 : 4 | ~1,8 torba | ~0,25 m³ | ~20 gün |
-| İnce şap | 40 mm | 1 : 4 | ~3,5 torba | ~0,50 m³ | ~40 gün |
-| Kalın şap | 50 mm | 1 : 4 | ~4,4 torba | ~0,62 m³ | ~60 gün |
-
 ## tips | İpuçları
 - Sıvadan önce serpme (1 : 3) atın, özellikle beton ve bims yüzeylerde tutunmayı artırır.
 - Şap en az 4 – 5 cm olmalı; yerden ısıtma varsa borunun üstünde 4,5 cm kalmalı.
 - Sıvada ince elenmiş kum, şapta daha iri dere kumu kullanın. Yanlış kum çatlak yapar.
-- Duvar blok hesabı için [tuğla ve bims hesaplama](/tr/tugla-bims-hesaplama/), son kat boya ve parke için [boya, parke ve fayans metrajı](/tr/boya-duvar-kagidi-parke-fayans-hesaplama/) aracına geçebilirsiniz.
 
 ## faq | Sık sorulan sorular
 ### 1 m² sıvaya kaç kg çimento gider?
@@ -56,9 +45,3 @@ Evet, elenmiş ve yıkanmış harç kumu en iyisidir. İçinde kil ya da toprak 
 
 ### Şap kaç günde üzerine basılır?
 Çimento şapına genellikle 2 – 3 gün sonra dikkatle basılabilir. Parke ya da laminat için ise kuruma süresinin tamamlanması ve nemin ölçülmesi gerekir.
-
-### 100 m² eve 5 cm şap için kaç torba çimento gerekir?
-`100 m² × 0,05 m = 5 m³` yaş hacim, %10 fireyle **5,5 m³** eder. 1 : 4 karışımda yaklaşık **44 torba (50 kg)** çimento ve **6,2 m³** kum gerekir.
-
-### Yerden ısıtma üstüne en az kaç cm şap atılır?
-Isı dağılımının dengeli olması ve boruların çatlak oluşturmaması için boru üstünde genellikle en az **4,5 cm** şap kalınlığı bırakılır (toplam kalınlık yaklaşık 6,5–7 cm).
