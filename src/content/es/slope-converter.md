@@ -1,7 +1,7 @@
 ---
-title: Calculadora de pendiente (% y grados) | CalcuDay
-description: Convierte una pendiente entre grados, porcentaje, por mil, relación 1:x y altura sobre longitud, y obtén el desnivel y la longitud inclinada para una distancia horizontal, con un dibujo.
-h1: Calculadora de pendiente: grados y porcentaje
+title: Cálculo de pendiente para rampas y grados | CalcuDay
+description: Convierte ángulos a porcentaje y calcula la pendiente de rampas, tejados o desagües. Obtén la relación 1:x, el desnivel y la longitud inclinada con un gráfico.
+h1: Cálculo de inclinación y pendiente
 lead: Las rampas se dan en porcentaje, los tejados en grados y los desagües en centímetros por metro. Escribe la pendiente como la conoces y léela en todas las demás unidades.
 ---
 ## how | Cómo usarla
@@ -24,10 +24,24 @@ El Código Técnico permite un **6 %** en rampas de entre 6 y 9 m de longitud. E
 
 En 6 m de recorrido horizontal la rampa sube **36 cm** y su superficie inclinada mide **6,01 m**.
 
+### Tabla de conversión rápida (ángulo, porcentaje y desnivel en 6 m)
+| Porcentaje | Grados | Relación 1 : x | Por mil (‰) | Desnivel en 6 m | Uso habitual |
+| --- | --- | --- | --- | --- | --- |
+| 1 % | 0,57° | 1 : 100 | 10 ‰ | 6 cm | Terraza / desagüe suave |
+| 2 % | 1,15° | 1 : 50 | 20 ‰ | 12 cm | Desagüe estándar |
+| 5 % | 2,86° | 1 : 20 | 50 ‰ | 30 cm | Rampa muy cómoda |
+| 6 % | 3,43° | 1 : 16,7 | 60 ‰ | 36 cm | Rampa accesible CTE (6–9 m) |
+| 8 % | 4,57° | 1 : 12,5 | 80 ‰ | 48 cm | Rampa accesible CTE (3–6 m) |
+| 10 % | 5,71° | 1 : 10 | 100 ‰ | 60 cm | Rampa accesible CTE (< 3 m) |
+| 30 % | 16,70° | 1 : 3,3 | 300 ‰ | 180 cm | Tejado de teja curva |
+| 50 % | 26,57° | 1 : 2 | 500 ‰ | 300 cm | Cubierta pronunciada |
+| 100 % | 45,00° | 1 : 1 | 1.000 ‰ | 600 cm | Diagonal de 45° |
+
 ## tips | Consejos
 - El CTE permite hasta un 10 % en rampas accesibles de menos de 3 m y un 8 % hasta 6 m.
 - Los desagües se colocan con un 1 a 2 % de pendiente; las terrazas, con un 1 a 1,5 %.
 - Porcentaje y grados solo se parecen en pendientes suaves: un 10 % son 5,7°, pero un 50 % ya son 26,6°.
+- Para dimensionar cubiertas y accesos, prueba también la [calculadora de pendiente de tejado](/es/calculadora-pendiente-tejado/), la [calculadora de escaleras](/es/calculadora-escaleras/) y la [calculadora de hormigón en sacos](/es/calculadora-hormigon-sacos/).
 
 ## faq | Preguntas frecuentes
 ### ¿Cómo paso de porcentaje a grados?
@@ -41,3 +55,9 @@ Depende del tipo y de la zona, pero la teja curva suele pedir al menos un 30 % y
 
 ### ¿Qué es la pendiente en por mil?
 Un milímetro de desnivel por cada metro de longitud. Se usa en canales y vías férreas: 10 ‰ equivalen al 1 %.
+
+### ¿Cómo pasar de ángulo en grados a porcentaje de pendiente?
+Aplica la tangente del ángulo y multiplica el resultado por 100 (tan θ × 100). Por ejemplo, un ángulo de 10° equivale a tan(10°) × 100 ≈ 17,6 %, y 45° equivalen exactamente al 100 %.
+
+### ¿Qué pendiente se recomienda para desagües, terrazas y rampas?
+Los desagües suelen instalarse entre el 1 % y el 2 % (1 a 2 cm por metro), las terrazas entre el 1 % y el 1,5 %, y las rampas accesibles según el CTE en España admiten hasta el 10 % en tramos cortos (menos de 3 m), el 8 % hasta 6 m y el 6 % entre 6 y 9 m.
