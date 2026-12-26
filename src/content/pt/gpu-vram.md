@@ -30,10 +30,22 @@ A US$ 3,49 por hora de GPU, ligadas o mês todo (730 horas), a conta fica em **U
 
 Para 32 usuários ao mesmo tempo, cada um com seu cache KV, seriam necessários 248 GB, ou seja, quatro placas.
 
+### Referência rápida de VRAM só com pesos (+10 % de folga)
+Valores estimados pela fórmula acima **sem cache KV** (adicione a memória do KV conforme o contexto e o número de usuários simultâneos):
+
+| Modelo | FP16 (2 B/peso) | FP8 (1 B/peso) | INT4 (0,56 B/peso) | GPUs de 80 GB (FP8 / INT4) |
+| --- | --- | --- | --- | --- |
+| 8B | 17,6 GB | 8,8 GB | 4,9 GB | 1 / 1 |
+| 14B | 30,8 GB | 15,4 GB | 8,6 GB | 1 / 1 |
+| 32B | 70,4 GB | 35,2 GB | 19,7 GB | 1 / 1 |
+| 70B | 154,0 GB | 77,0 GB | 43,1 GB | 1 / 1 |
+| 405B | 891,0 GB | 445,5 GB | 249,5 GB | 6 / 4 |
+
 ## tips | Dicas de dimensionamento
 - Deixe folga: servidores de inferência reservam memória para agrupar requisições, e uma placa com 98% ocupados recusa prompts longos.
 - Teste FP8 antes de INT4. Ele corta a memória pela metade com perda mínima de qualidade; INT4 pode prejudicar o raciocínio de modelos pequenos.
 - Com muitos usuários, o cache KV domina: cache em FP8, contextos menores ou paged attention liberam mais memória do que placas maiores.
+- Antes de alugar servidor dedicado, compare o custo por milhão de tokens na [calculadora de custo de tokens LLM/API](/pt/calculadora-custo-tokens-llm-api/) e avalie a margem do produto na [calculadora SaaS de churn, LTV e valuation](/pt/calculadora-saas-churn-ltv-valuation/).
 
 ## faq | Perguntas frequentes
 ### Dá para rodar um modelo de 8B numa placa de vídeo comum?
@@ -47,3 +59,9 @@ Quase sempre. O LoRA congela o modelo base e treina adaptadores pequenos: um 7B 
 
 ### A velocidade em tokens é exata?
 Não. É um teto teórico que ignora computação, interconexão e software. Na prática, um usuário costuma obter de 50% a 80% desse valor.
+
+### Qual a diferença de VRAM entre FP8 e INT4?
+Em FP8 cada peso ocupa 1 byte, reduzindo pela metade o espaço exigido em FP16 com perda mínima de qualidade. Em INT4 o custo cai para cerca de 0,56 byte por peso (incluindo escalas de quantização), permitindo rodar modelos de 70B em uma única GPU de 80 GB, mas podendo afetar tarefas de raciocínio em modelos menores.
+
+### O que compõe o consumo total de VRAM além dos pesos?
+Além dos pesos do modelo, a memória da GPU precisa abrigar o cache KV (que cresce com o tamanho do contexto e com o número de usuários simultâneos), buffers de treino ou adaptadores LoRA quando aplicável, e uma margem de folga para o runtime do servidor e agrupamento de requisições.
