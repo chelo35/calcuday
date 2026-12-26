@@ -1,6 +1,6 @@
 ---
 title: CalcuDay Hakkında – Ücretsiz Hesaplayıcılar
-description: CalcuDay, Çelebi Şahin tarafından yürütülen bağımsız bir hesaplama sitesidir. Araçların nasıl hazırlandığını, kontrol edildiğini ve sitenin nasıl finanse edildiğini öğrenin.
+description: Ücretsiz araçlar sunan CalcuDay; açık yöntemler ve gerçek verilerle finans, enerji ve inşaat hesaplamaları yapar. Hesap açmanıza gerek yoktur.
 h1: CalcuDay hakkında
 ---
 CalcuDay; kişisel finans, yapay zekâ ve teknoloji maliyetleri, enerji, inşaat, matematik ve mutfak için ücretsiz hesaplayıcılar sunan bağımsız bir web sitesidir. Siteyi Türkiye'de yaşayan geliştirici **Çelebi Şahin** kurdu ve yönetiyor. CalcuDay Türkçe, İngilizce, Almanca, Fransızca, İspanyolca ve Portekizce olarak yayında.
