@@ -1,6 +1,6 @@
 ---
 title: Calcul enduit, mortier et chape | CalcuDay
-description: Calculez les sacs de ciment, le sable et l'eau pour un enduit ciment, un crépi extérieur, une chape ou un lit de mortier selon la surface, l'épaisseur et le dosage, avec temps de séchage et coût.
+description: Besoin de mortier pour une chape ou un enduit ? Calculez le dosage ciment/sable, le nombre de sacs et le coût selon la surface et l'épaisseur.
 h1: Calcul enduit, mortier et chape
 lead: Enduire un mur ou couler une chape pose toujours les mêmes questions : combien de sacs de ciment, quelle quantité de sable et combien de temps avant la suite des travaux ?
 ---
@@ -25,10 +25,20 @@ Pour 40 m² en 15 mm avec 10 % de pertes, il faut **0,66 m³** de mortier. Au do
 
 Comptez une quinzaine de jours de séchage avant peinture. À 10 € le sac et 50 € le m³ de sable, le matériel coûte environ **107 €**.
 
+### Repères de quantités pour 40 m² (+10 % de pertes)
+| Ouvrage et épaisseur | Dosage | Mortier frais | Ciment (sacs 35 kg) | Sable | Séchage indicatif |
+| --- | --- | --- | --- | --- | --- |
+| Enduit intérieur (10 mm) | 1 : 5 | 0,44 m³ | 140 kg (5 sacs) | 0,49 m³ | 10 jours |
+| Enduit standard (15 mm) | 1 : 5 | 0,66 m³ | 211 kg (7 sacs) | 0,73 m³ | 15 jours |
+| Crépi extérieur (20 mm) | 1 : 4 | 0,88 m³ | 337 kg (10 sacs) | 0,94 m³ | 20 jours |
+| Chape désolidarisée (40 mm) | 1 : 4 | 1,76 m³ | 674 kg (20 sacs) | 1,87 m³ | 40 jours |
+| Chape épaisse (50 mm) | 1 : 4 | 2,20 m³ | 843 kg (25 sacs) | 2,34 m³ | 60 jours |
+
 ## tips | Conseils
 - Un enduit extérieur traditionnel se pose en trois couches : gobetis, corps d'enduit et finition. Ne dépassez pas 15 à 20 mm par passe.
 - Une chape ciment désolidarisée doit faire au moins 4 à 5 cm.
 - Utilisez du sable 0/4 pour l'enduit et 0/5 ou plus gros pour la chape.
+- Pour la suite du chantier, utilisez nos outils de [béton et nombre de sacs](/fr/calcul-beton-volume-sacs/), de [briques et parpaings](/fr/calcul-briques-parpaings/) et de [peinture, papier peint et carrelage](/fr/calcul-peinture-papier-peint-carrelage/).
 
 ## faq | Questions fréquentes
 ### Quel dosage pour une chape ?
@@ -39,3 +49,9 @@ Pour 15 mm au dosage 1 : 5, environ 5,3 kg par m² : un sac de 35 kg couvre prè
 
 ### Et pour un enduit prêt à l'emploi ?
 Le sac indique sa consommation au m² par cm d'épaisseur ; utilisez directement cette valeur.
+
+### Quelle épaisseur minimale pour une chape ciment désolidarisée ?
+Une chape désolidarisée ou posée sur isolant doit faire au moins 4 à 5 cm (40 à 50 mm) d’épaisseur pour résister aux contraintes et éviter la fissuration. Pour une épaisseur plus faible, privilégiez un ragréage ou une chape liquide adaptée.
+
+### Quel temps de séchage avant de poser un revêtement ?
+Comptez environ 1 jour par millimètre d’épaisseur jusqu’à 4 cm, puis 2 jours par millimètre au-delà. Une chape de 5 cm demande ainsi autour de 60 jours avant la pose d’un parquet collé ou d’un revêtement sensible à l’humidité.
