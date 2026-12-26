@@ -24,10 +24,19 @@ Avec une inflation moyenne de **2 %**, un panier de courses de **1 000 €** co�
 
 Placés sur un livret à **2 %**, ces 1 000 € conservent tout juste leur valeur : le rendement réel est de **0 %**. À ce rythme, il faut **35 ans** pour que l’argent non placé perde la moitié de sa valeur.
 
+### Pouvoir d’achat réel de 1 000 € non placés
+| Inflation annuelle | Coût du panier (10 ans) | Pouvoir d’achat (10 ans) | Pouvoir d’achat (20 ans) | Pouvoir d’achat (30 ans) | Division par 2 |
+| --- | --- | --- | --- | --- | --- |
+| 2 % | 1 219 € | 820 € | 673 € | 552 € | 35,0 ans |
+| 3 % | 1 344 € | 744 € | 554 € | 412 € | 23,4 ans |
+| 4 % | 1 480 € | 676 € | 456 € | 308 € | 17,7 ans |
+| 5 % | 1 629 € | 614 € | 377 € | 231 € | 14,2 ans |
+
 ## tips | Conseils
 - Le taux du Livret A est en partie indexé sur l’inflation : vérifiez-le à chaque révision de février et d’août.
 - Pour une épargne de long terme, une assurance-vie diversifiée ou un PEA visent un rendement réel positif, avec davantage de fluctuations.
 - Votre inflation personnelle peut dépasser l’indice de l’Insee si l’énergie, le loyer ou l’alimentation pèsent lourd dans votre budget.
+- Pour projeter un capital placé au fil des années, passez au [calculateur d’intérêts composés](/fr/calculateur-interets-composes/) et au [calcul d’objectif d’épargne](/fr/calcul-objectif-epargne/). Pour vérifier si une revalorisation salariale compense la hausse des prix, consultez le convertisseur [salaire brut en net](/fr/salaire-brut-net/).
 
 ## faq | Questions fréquentes
 ### Quel taux d’inflation retenir ?
@@ -41,3 +50,9 @@ Le simulateur projette avec un taux moyen. Pour le passé, saisissez l’inflati
 
 ### Pourquoi le résultat diffère-t-il d’une simple soustraction ?
 Parce que la formule de Fisher tient compte de l’effet composé. L’écart est faible à 2 %, mais important quand l’inflation est élevée.
+
+### Comment savoir si mon salaire suit l’inflation ?
+Comparez l’évolution de votre salaire net sur la période au cumul de l’inflation (par exemple l’indice des prix à la consommation publié par l’Insee en France). Si les prix augmentent de 3 % par an et que votre rémunération n’augmente que de 1,5 %, votre pouvoir d’achat recule d’environ 1,46 % par an en termes réels.
+
+### Combien de temps faut-il à l’inflation pour diviser la valeur de l’argent par deux ?
+La règle approximative de 70 donne une estimation rapide : divisez 70 par le taux d’inflation en pourcentage. À 2 %, le pouvoir d’achat est divisé par deux en 35 ans ; à 3 %, en environ 23 ans ; à 5 %, en un peu plus de 14 ans.
