@@ -1,6 +1,6 @@
 ---
-title: Arbeitstage-Rechner zwischen Daten | CalcuDay
-description: Arbeitstage zwischen zwei Daten zählen oder das Fristende nach N Arbeitstagen ermitteln, mit bundesweiten Feiertagen, Wochenende, Urlaubstagen und Arbeitsstunden.
+title: Arbeitstage zwischen zwei Daten rechnen | CalcuDay
+description: Präziser Rechner für Arbeitstage zwischen zwei Daten. Berechnet auch das Fristende unter Berücksichtigung von Feiertagen und Urlaubstagen.
 h1: Arbeitstage zwischen zwei Daten berechnen
 lead: Projektplanung, Kündigungsfrist oder Lieferzusage: Feiertage machen das Kopfrechnen unzuverlässig. Zwei Daten eingeben und die Arbeitstage samt Stunden ablesen.
 ---
@@ -28,10 +28,20 @@ Bundesweit fallen **Karfreitag (26. März)** und **Ostermontag (29. März)** in 
 
 Im Modus Fristende ergeben **30 Arbeitstage** ab dem 4. Januar den **Freitag, 12. Februar**. Dazwischen liegt kein bundesweiter Feiertag.
 
+### Übersicht: Arbeitstage 2027 (bundesweit, 5-Tage-Woche)
+| Zeitraum | Kalendertage | Wochenende | Feiertage (Mo–Fr) | Arbeitstage | Stunden (8 h/Tag) |
+| --- | --- | --- | --- | --- | --- |
+| 1. Quartal (Jan–Mär) | 90 | 26 | 3 | 61 | 488 h |
+| 2. Quartal (Apr–Jun) | 91 | 26 | 2 | 63 | 504 h |
+| 3. Quartal (Jul–Sep) | 92 | 26 | 0 | 66 | 528 h |
+| 4. Quartal (Okt–Dez) | 92 | 26 | 0 | 66 | 528 h |
+| **Gesamt 2027** | **365** | **104** | **5** | **256** | **2.048 h** |
+
 ## tips | Tipps
 - Landesfeiertage wie Heilige Drei Könige, Fronleichnam oder Reformationstag sind nicht enthalten. Tragen Sie sie als freie Tage ein.
 - Für Fristen nach BGB gilt: Fällt das Ende auf Samstag, Sonntag oder Feiertag, verschiebt es sich auf den nächsten Werktag.
 - Bei Arbeit im Einzelhandel mit Samstag als Werktag stellen Sie das Wochenende auf „nur Sonntag“.
+- Für genaue Schichtzeiten und Pausen nutzen Sie den [Stundenrechner für Arbeitszeit](/de/stundenrechner-arbeitszeit/) sowie den [Überstunden-Rechner](/de/ueberstunden-rechner/).
 
 ## faq | Häufige Fragen
 ### Welche Feiertage sind enthalten?
@@ -45,3 +55,9 @@ Nein, der 24. Dezember ist kein gesetzlicher Feiertag. Viele Betriebe geben ihn 
 
 ### Wie rechne ich Urlaubstage für ein Projekt ein?
 Tragen Sie die geplanten Urlaubstage aller Beteiligten als freie Tage ein. Im Modus Fristende verschiebt sich das Datum dann automatisch um genau diese Zahl von Arbeitstagen nach hinten.
+
+### Wie viele Arbeitstage hat ein Jahr bei einer 5-Tage-Woche?
+In einem normalen Jahr mit 365 Tagen gibt es 261 Wochentage von Montag bis Freitag. Je nachdem, wie viele gesetzliche Feiertage auf einen Wochentag fallen, bleiben bundesweit meist zwischen 251 und 256 Arbeitstage — 2027 sind es 256 Tage vor Abzug von Urlaub und Landesfeiertagen.
+
+### Was passiert, wenn ein Fristende auf ein Wochenende oder einen Feiertag fällt?
+Nach dem Bürgerlichen Gesetzbuch (BGB) verschiebt sich das Ende einer rechtlichen Frist auf den nächsten Werktag, wenn der letzte Tag auf einen Samstag, Sonntag oder gesetzlichen Feiertag fällt. Für interne Projekttermine sollte das zusätzlich manuell geprüft werden.
