@@ -29,10 +29,19 @@ Avec Claude Sonnet 5.5 (2 $ en entrée, 10 $ en sortie par million), une requêt
 
 Mettre la moitié du prompt en cache ramène le total à **669 $** ; le mode batch le divise par deux, à **420 $**. La même charge coûterait environ 1 680 $ avec Opus 5.5 et seulement 34,20 $ avec le modèle le moins cher, Ministral 3 8B.
 
+### Impact du cache et du mode batch (60 000 requêtes/mois, Claude Sonnet 5.5)
+| Mode de facturation | Coût / requête | Coût / 1 000 requêtes | Facture mensuelle | Économie |
+| --- | --- | --- | --- | --- |
+| Standard (sans cache) | 0,0140 $ | 14,00 $ | 840,00 $ | — |
+| 50 % du prompt en cache (0,10 $/M) | 0,0112 $ | 11,15 $ | 669,00 $ | −20,4 % |
+| Mode batch / heures creuses (−50 %) | 0,0070 $ | 7,00 $ | 420,00 $ | −50,0 % |
+| 50 % cache + mode batch | 0,0056 $ | 5,58 $ | 334,50 $ | −60,2 % |
+
 ## tips | Conseils pour réduire la facture
 - Raccourcissez d’abord les réponses : un token de sortie économisé vaut trois à six tokens d’entrée.
 - Placez en tête la partie longue et fixe du prompt, strictement identique d’un appel à l’autre, pour qu’elle soit mise en cache.
 - Confiez les demandes simples à un petit modèle et réservez le grand aux cas difficiles ; ce routage divise souvent le coût par trois.
+- Pour comparer une API facturée à l’usage avec l’hébergement d’un modèle open-weight sur vos propres cartes graphiques, passez au [calculateur VRAM GPU pour LLM](/fr/calculateur-vram-gpu-llm/). Si vous chiffrez la marge brute d’un produit IA par abonné, complétez avec le [calculateur SaaS (churn, LTV et valorisation)](/fr/calculateur-saas-churn-ltv-valorisation/).
 
 ## faq | Questions fréquentes
 ### Combien de tokens pour un mot français ?
@@ -46,3 +55,9 @@ Non, ce sont des prix publics hors taxes en dollars. Une entreprise européenne 
 
 ### Pourquoi DeepSeek coûte-t-il moins cher la nuit ?
 DeepSeek applique un demi-tarif en dehors de ses heures de pointe. L’option batch / heures creuses simule ce cas.
+
+### Quand le cache contextuel est-il vraiment rentable ?
+Dès qu’un même préfixe long (consignes système, base documentaire, exemples) est renvoyé sur de nombreuses requêtes rapprochées dans le temps. Sur notre exemple à 3 000 tokens d’entrée, mettre la moitié du prompt en cache fait économiser 171 $ par mois sans modifier la qualité des réponses.
+
+### Comment choisir entre API facturée au token et hébergement sur GPU ?
+Une API reste généralement moins chère tant que le trafic est irrégulier ou modéré, car vous ne payez pas de serveur inactif. L’auto-hébergement devient intéressant lorsque la charge est élevée et constante, ou lorsque la confidentialité impose de garder les données sur votre propre infrastructure.
