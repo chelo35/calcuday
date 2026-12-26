@@ -1,6 +1,6 @@
 ---
 title: Standardabweichung & Konfidenzintervall berechnen | CalcuDay
-description: Zahlenreihe einfügen und Mittelwert, Median, Quartile, Standardabweichung (Stichprobe oder Grundgesamtheit), Standardfehler und 90-, 95- oder 99-%-Konfidenzintervall erhalten.
+description: Berechnen Sie Standardabweichung, Mittelwert und Konfidenzintervall (90 %, 95 %, 99 %). Einfach Werte einfügen und alle Kennzahlen sowie Diagramme erhalten.
 h1: Standardabweichung und Konfidenzintervall
 lead: Zwei Kurse können denselben Notenschnitt haben und trotzdem völlig verschieden aussehen. Fügen Sie Ihre Messwerte ein und sehen Sie, wie stark sie streuen und wie genau sie den wahren Mittelwert eingrenzen.
 ---
@@ -29,10 +29,18 @@ Die Stichproben-Standardabweichung beträgt **9,15** Punkte, der Standardfehler 
 
 Mit 99 % wird es breiter (73,3 bis 89,7), mit 90 % schmaler (76,8 bis 86,2). Ausreißer gibt es keine.
 
+### Konfidenzintervalle im Vergleich (n = 12, x̄ = 81,5, s = 9,15, SE = 2,64)
+| Konfidenzniveau | t-Wert (df = 11) | Fehlerspanne (±) | Untergrenze | Obergrenze |
+| --- | --- | --- | --- | --- |
+| 90 % | 1,796 | ± 4,74 | 76,8 | 86,2 |
+| 95 % | 2,201 | ± 5,81 | 75,7 | 87,3 |
+| 99 % | 3,106 | ± 8,20 | 73,3 | 89,7 |
+
 ## tips | Tipps
 - Die Stichproben-Variante ist fast immer richtig. Die Division durch n − 1 gleicht aus, dass der Mittelwert aus denselben Daten geschätzt wurde.
 - Für eine halb so große Fehlerspanne braucht es etwa viermal so viele Werte.
 - Zieht ein einzelner Extremwert den Mittelwert weg, berichten Sie besser Median und Quartilsabstand.
+- Wenn Sie stattdessen gewichtete Modulnoten und Ihre Zielnote für die Abschlussprüfung berechnen möchten, nutzen Sie den [Notendurchschnitt- und Klausurnoten-Rechner](/de/notendurchschnitt-klausur-rechner/).
 
 ## faq | Häufige Fragen
 ### Was bedeutet ein 95-%-Konfidenzintervall?
@@ -46,3 +54,9 @@ Ja, „1,5“ wird als 1,5 gelesen. Trennen Sie die Werte dann mit Leerzeichen o
 
 ### Wann nehme ich die Standardabweichung der Grundgesamtheit?
 Nur wenn Ihre Daten wirklich alle Fälle enthalten, etwa die Noten aller 25 Schüler einer Klasse, über die Sie eine Aussage treffen. Wollen Sie auf andere Klassen schließen, bleibt es eine Stichprobe.
+
+### Wie hängen Standardfehler und Konfidenzintervall zusammen?
+Der Standardfehler (s ÷ √n) misst, wie stark der geschätzte Mittelwert zwischen verschiedenen Stichproben schwanken würde. Multipliziert mit dem passenden t-Wert ergibt er die Fehlerspanne rund um den Mittelwert — je größer die Stichprobe, desto schmaler wird das Intervall.
+
+### Wie werden die Quartile im Rechner bestimmt?
+Die sortierte Datenreihe wird linear interpoliert, genau wie bei der Funktion QUARTILE.INKL in Excel. So erhalten Sie auch bei gerader oder ungerader Anzahl von Messwerten konsistente Werte für das 25.-, 50.- (Median) und 75.-Perzentil.
