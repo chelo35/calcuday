@@ -1,6 +1,6 @@
 ---
 title: Rent vs Buy Calculator (30-Year Plan) | CalcuDay
-description: Should you buy a home or rent and invest the difference? Compare net worth year by year with mortgage, upkeep, appreciation, rent increases and investment returns.
+description: Compare the financial impact of renting vs. buying. This tool factors in mortgage payments, upkeep, and the opportunity cost of investing your cash.
 h1: Rent vs Buy Calculator
 lead: Buying is not automatically “building equity” and renting is not automatically “throwing money away”. Compare both paths fairly, including what the renter invests.
 ---
@@ -27,10 +27,21 @@ A buyer puts **20% down on a $400,000 home** with a **6.5% 30-year mortgage**, p
 
 With 3.5% yearly price growth and 6% selling costs, buying pulls ahead after about **7 years**. After 30 years the owner’s net worth is roughly **$1.28 million** against **$915,000** for the renter, a gap of about **$366,000**. Note the “money you never get back” chart: rent paid adds up to about $1.26 million, while the owner’s interest, upkeep and fees total about $908,000.
 
+### How starting rent shifts the 30-year break-even ($400,000 home)
+Holding the same 20% down payment, 6.5% mortgage, 3.5% home appreciation, 3% rent inflation, and 7% annual investment return (monthly compounding):
+
+| Starting monthly rent | Break-even horizon | Buyer net worth (30 yr) | Renter portfolio (30 yr) | Winner after 30 yr |
+| --- | ---: | ---: | ---: | --- |
+| $1,800 | > 30 years | $1.08M | $1.43M | Renting (+$356k) |
+| $2,200 | ~7.3 years | $1.28M | $974k | Buying (+$311k) |
+| $2,600 | ~3.7 years | $1.74M | $760k | Buying (+$977k) |
+| $3,000 | ~2.5 years | $2.39M | $747k | Buying (+$1.64M) |
+
 ## tips | Tips for a fair decision
 - Plan to stay at least as long as the break-even point. Selling early turns buying and selling costs into a pure loss.
 - Test pessimistic growth. If buying only wins with optimistic appreciation, the decision is riskier than it looks.
 - Be honest about discipline: the renter only wins if the monthly difference really gets invested rather than spent.
+- Model each piece in more detail with the [Mortgage Calculator](/mortgage-calculator/) for extra payments, the [Compound Interest Calculator](/compound-interest-calculator/) for your down-payment investment path, and the [Inflation Calculator](/inflation-calculator/) to compare results in today's dollars.
 
 ## faq | Rent vs buy questions
 ### Does this include tax benefits such as the mortgage interest deduction?
@@ -44,3 +55,9 @@ Interest, property tax, maintenance and transaction costs are spent for good. If
 
 ### Can I compare more than 30 years?
 Yes, the horizon goes up to 50 years and does not have to match the loan term. After the mortgage is paid off, the owner only pays ownership costs and invests the savings.
+
+### How long should I stay in a home to break even?
+Aim to stay at least as long as the break-even point shown by the calculator. Closing costs when buying plus agent and transaction fees when selling (often 8–10% combined) can outweigh early equity growth if you move after only a few years.
+
+### How is the renter's wealth calculated in the comparison?
+Both sides start with the exact same cash. The renter invests the buyer's down payment and closing costs on day one, then adds any monthly savings whenever rent is cheaper than total ownership cost, compounding at the investment return you enter.
