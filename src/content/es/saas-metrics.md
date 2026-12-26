@@ -1,6 +1,6 @@
 ---
 title: Calculadora SaaS: churn, LTV y CAC | CalcuDay
-description: Calcula ARR, valor de vida del cliente (LTV), LTV:CAC, recuperación del CAC y retención neta de ingresos, proyecta el MRR y valora la empresa con un múltiplo de ARR.
+description: Calcula rentabilidad SaaS, ARR, LTV, LTV:CAC, churn y retención neta de ingresos. Proyecta el MRR y valora tu empresa con un múltiplo de ARR.
 h1: SaaS: churn, LTV y valoración
 lead: El churn marca en silencio el techo de un negocio de suscripción. Introduce tus clientes y precios para ver la economía unitaria, hacia dónde va el MRR y cuánto podría valer la empresa.
 ---
@@ -31,10 +31,19 @@ Cada cliente deja 48 € de margen al mes y permanece unos 33 meses, así que el
 
 A los **24 meses** la base ronda los 884 clientes y el ARR alcanza 808.170 €. Con un múltiplo de **5 veces el ARR**, la empresa valdría unos **4,04 millones de euros**. Bajar el churn al 1,5 % duplica el LTV hasta 3.200 € y eleva la valoración a unos 4,98 millones con el mismo esfuerzo comercial.
 
+### Sensibilidad al churn mensual (400 clientes · 60 €/mes · 40 altas/mes · 5× ARR)
+| Churn mensual | LTV | LTV:CAC (450 €) | Techo de clientes | Clientes mes 24 | ARR mes 24 | Valoración (5× ARR) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1,5 % | 3.200 € | 7,1 | 2.667 | 1.090 | 996.098 € | 4,98 M€ |
+| 2,0 % | 2.400 € | 5,3 | 2.000 | 1.015 | 927.695 € | 4,64 M€ |
+| 3,0 % | 1.600 € | 3,6 | 1.333 | 884 | 808.170 € | 4,04 M€ |
+| 5,0 % | 960 € | 2,1 | 800 | 683 | 624.592 € | 3,12 M€ |
+
 ## tips | Palancas de mejora
 - Ataca el churn antes de comprar crecimiento: cada punto menos sube a la vez el LTV y el techo de clientes.
 - Apunta a un LTV:CAC de 3 o más y a recuperar el CAC en menos de 12 meses; por debajo, crecer quema más caja de la que devuelve.
 - Los planes anuales con descuento reducen el churn y adelantan el cobro.
+- Si tu SaaS integra IA o vídeo, calcula los costes de infraestructura con la [calculadora de tokens LLM y API](/es/calculadora-coste-tokens-llm-api/), la [calculadora de VRAM de GPU para LLM](/es/calculadora-vram-gpu-llm/) y la [calculadora de bitrate de vídeo](/es/calculadora-bitrate-video-almacenamiento/).
 
 ## faq | Preguntas frecuentes
 ### ¿Qué churn mensual es normal?
@@ -48,3 +57,9 @@ Depende del crecimiento, la retención, los márgenes y el mercado. Las operacio
 
 ### ¿Por qué el LTV no incluye la expansión?
 La fórmula sencilla mantiene el LTV prudente. La expansión sí está en la proyección del MRR, el NRR y la valoración.
+
+### ¿Cómo aumentar el LTV en una empresa SaaS?
+Las tres palancas directas son reducir el churn mensual (onboarding sólido, soporte proactivo y planes anuales), mejorar el margen bruto (por ejemplo, optimizando costes de servidor o de API) y elevar el ingreso medio por cliente (ARPA) mediante ventas adicionales o planes por uso.
+
+### ¿Cuál es el techo natural de crecimiento de clientes?
+Cuando las bajas mensuales igualan las altas nuevas, la base de clientes se estanca. Se calcula dividiendo las altas mensuales entre el churn mensual: con 40 clientes nuevos al mes y un 3 % de churn, el techo ronda los 1.333 clientes; reducir el churn a la mitad duplica ese límite sin gastar más en adquisición.
