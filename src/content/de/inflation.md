@@ -28,10 +28,20 @@ Bei durchschnittlich **2,5 % Inflation** kostet ein Warenkorb, der heute **1.000
 
 Liegt das Geld auf einem Tagesgeldkonto mit **2,5 % Zins**, beträgt der Realzins genau **0 %**: Die Ersparnis behält ihre Kaufkraft, wächst aber nicht. Bei dieser Inflationsrate halbiert sich der Wert von Bargeld in gut **28 Jahren**.
 
+### Übersicht: Kaufkraftverlust von 1.000 € ohne Zinsen
+| Inflationsrate | Warenkorb (10 J.) | Kaufkraft (10 J.) | Kaufkraft (20 J.) | Kaufkraft (30 J.) | Halbierungszeit |
+| --- | --- | --- | --- | --- | --- |
+| 2,0 % | 1.219 € | 820 € | 673 € | 552 € | 35,0 Jahre |
+| 2,5 % | 1.280 € | 781 € | 610 € | 477 € | 28,1 Jahre |
+| 3,0 % | 1.344 € | 744 € | 554 € | 412 € | 23,4 Jahre |
+| 4,0 % | 1.480 € | 676 € | 456 € | 308 € | 17,7 Jahre |
+| 5,0 % | 1.629 € | 614 € | 377 € | 231 € | 14,2 Jahre |
+
 ## tips | Tipps
 - Halten Sie nur eine Notreserve von drei bis sechs Monatsausgaben auf Tagesgeld. Für langfristiges Geld eignen sich eher breit gestreute Sachwerte wie Aktien-ETFs.
 - Denken Sie an die Abgeltungsteuer: Nach Steuern ist der Realzins auf Tagesgeld oft negativ.
 - Ihre persönliche Inflationsrate hängt vom Warenkorb ab. Mit dem Rechner des Statistischen Bundesamts können Sie sie ermitteln.
+- Für den langfristigen Vermögensaufbau kombinieren Sie diese Rechnung mit dem [Zinseszinsrechner](/de/zinseszinsrechner/) und dem [Sparziel-Rechner](/de/sparziel-rechner/). Ob eine Gehaltserhöhung die Inflation ausgleicht, prüfen Sie im [Brutto-Netto-Rechner](/de/brutto-netto-rechner/).
 
 ## faq | Häufige Fragen
 ### Welche Inflationsrate soll ich verwenden?
@@ -45,3 +55,9 @@ Der Rechner blickt mit einem Durchschnittswert nach vorn. Für die Vergangenheit
 
 ### Schützen Immobilien oder Gold vor Inflation?
 Über lange Zeiträume oft ja, kurzfristig schwanken beide stark. Der Rechner zeigt nur, welche Rendite Sie mindestens brauchen.
+
+### Wie berechne ich den Realzins korrekt nach Fisher?
+Teilen Sie (1 + Nominalzins) durch (1 + Inflationsrate) und ziehen Sie 1 ab. Bei 4 % Zins und 2,5 % Inflation beträgt der genaue Realzins 1,46 % statt der vereinfachten Differenz von 1,50 % — bei sehr hohen Inflationsraten wächst dieser Unterschied deutlich.
+
+### Wie gleicht mein Gehalt die Inflation aus?
+Vergleichen Sie Ihre jährliche Nettolohnentwicklung mit der durchschnittlichen Inflationsrate. Steigen die Preise um 3 % und Ihr Nettogehalt nur um 1,5 %, sinkt Ihre reale Kaufkraft trotz höherer Zahl auf dem Konto um rund 1,46 % pro Jahr.
