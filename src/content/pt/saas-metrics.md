@@ -1,6 +1,6 @@
 ---
 title: Calculadora SaaS: churn, LTV e CAC | CalcuDay
-description: Calcule ARR, LTV, relação LTV:CAC, payback do CAC e retenção líquida de receita, projete o MRR com churn e vendas novas e estime o valuation por múltiplo de ARR.
+description: Calcule métricas de SaaS: churn, LTV, CAC e payback. Projete o MRR com expansão líquida e estime o valuation futuro pelo múltiplo de ARR.
 h1: SaaS: churn, LTV e valuation
 lead: O churn define em silêncio o teto de um negócio de assinatura. Informe clientes e preços para ver a economia unitária, para onde vai o MRR e quanto a empresa pode valer.
 ---
@@ -31,10 +31,20 @@ Cada cliente gera R$ 120 de margem por mês e fica cerca de 33 meses, então o *
 
 Depois de **24 meses**, a base chega a uns 884 clientes e o ARR a R$ 2,02 milhões. A **5 vezes o ARR**, o valuation seria de aproximadamente **R$ 10,1 milhões**. Reduzir o churn para 1,5% dobra o LTV para R$ 8.000 e leva o valuation a cerca de R$ 12,5 milhões com o mesmo esforço de vendas.
 
+### Como o churn mensal muda LTV, NRR e valuation (5× ARR em 24 meses)
+| Churn mensal | Teto de clientes | LTV | NRR anual | ARR em 24 meses | Valuation (5× ARR) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1,5% | 2.667 | R$ 8.000 | 94,0% | R$ 2,49 mi | R$ 12,45 mi |
+| 2,0% | 2.000 | R$ 6.000 | 88,4% | R$ 2,32 mi | R$ 11,60 mi |
+| 3,0% | 1.333 | R$ 4.000 | 78,2% | R$ 2,02 mi | R$ 10,10 mi |
+| 4,0% | 1.000 | R$ 3.000 | 69,0% | R$ 1,77 mi | R$ 8,85 mi |
+| 5,0% | 800 | R$ 2.400 | 60,9% | R$ 1,56 mi | R$ 7,81 mi |
+
 ## tips | Alavancas de melhoria
 - Combata o churn antes de comprar crescimento: cada ponto a menos eleva ao mesmo tempo o LTV e o teto de clientes.
 - Mire em LTV:CAC de 3 ou mais e payback abaixo de 12 meses; abaixo disso, crescer queima mais caixa do que devolve.
 - Planos anuais com desconto reduzem o churn e antecipam o caixa.
+- Produto com recursos de IA? Estime o custo variável de API na [Calculadora de Tokens LLM e API](/pt/calculadora-custo-tokens-llm-api/) para proteger a margem bruta, ou simule reinvestir o lucro na [Calculadora de Juros Compostos](/pt/calculadora-juros-compostos/).
 
 ## faq | Perguntas frequentes
 ### Qual churn mensal é normal?
@@ -48,3 +58,9 @@ Depende de crescimento, retenção, margens e humor do mercado. Transações pri
 
 ### Por que o LTV ignora a expansão?
 A fórmula simples deixa o LTV conservador. A expansão entra na projeção do MRR, no NRR e no valuation.
+
+### O que é uma relação LTV:CAC saudável?
+Mire em uma relação LTV:CAC de 3× ou mais e um payback do CAC abaixo de 12 meses. Abaixo de 3×, adquirir clientes consome caixa rápido demais; acima de 5×, pode haver espaço para acelerar vendas e marketing.
+
+### Qual o impacto de reduzir o churn pela metade no valuation?
+No exemplo de 400 clientes com R$ 150 de ARPA e 40 novas contas por mês, baixar o churn de 3% para 1,5% dobra o LTV (de R$ 4.000 para R$ 8.000) e eleva o valuation em 24 meses de R$ 10,1 milhões para cerca de R$ 12,45 milhões sem gastar um centavo a mais em vendas.
