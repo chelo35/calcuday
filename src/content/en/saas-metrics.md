@@ -1,6 +1,6 @@
 ---
 title: SaaS Churn, LTV & Valuation Calculator | CalcuDay
-description: Calculate ARR, customer lifetime value, LTV:CAC, CAC payback and net revenue retention, project MRR with churn and new sales, and value the business on an ARR multiple.
+description: An online SaaS valuation calculator to model unit economics. Calculate LTV, churn, and CAC payback to project future ARR and company valuation.
 h1: SaaS Churn, LTV & Valuation Calculator
 lead: Churn is the number that quietly decides a subscription company’s ceiling. Enter today’s customers and pricing to see the unit economics, where MRR is heading and what the business could be worth.
 ---
@@ -31,10 +31,22 @@ One customer brings $48 of gross profit a month and stays about 33 months, so **
 
 After **24 months** the base is about 884 customers and ARR reaches $808,170. At **5× ARR** the business would be valued near **$4.04 million**. Halving churn to 1.5% doubles LTV to $3,200 and lifts the valuation to about $4.98 million with the same sales effort.
 
+### How monthly churn reshapes LTV, NRR & 5× ARR valuation
+Holding the same 400 starting customers, $60 ARPA, 40 new customers/month, 1%/month expansion, and 80% gross margin over 24 months:
+
+| Monthly churn | Customer ceiling | LTV | Yearly NRR | 24-mo ARR | Valuation (5× ARR) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1.5% | 2,667 | $3,200 | 94.0% | $996,098 | $4.98M |
+| 2.0% | 2,000 | $2,400 | 88.4% | $927,695 | $4.64M |
+| 3.0% | 1,333 | $1,600 | 78.2% | $808,170 | $4.04M |
+| 4.0% | 1,000 | $1,200 | 69.0% | $708,285 | $3.54M |
+| 5.0% | 800 | $960 | 60.9% | $624,592 | $3.12M |
+
 ## tips | Tips to improve the numbers
 - Fight churn before buying growth. Each point of churn removed raises LTV and the customer ceiling at the same time.
 - Aim for LTV:CAC of 3× or more and payback under 12 months; below that, growth burns cash faster than it returns.
 - Annual plans with a discount lower churn and bring cash forward, which shortens effective payback.
+- Building an AI-powered SaaS? Estimate per-request inference costs in the [LLM Token & API Cost Calculator](/llm-token-api-cost-calculator/) to protect your gross margin before setting pricing, or model reinvested profits with the [Compound Interest Calculator](/compound-interest-calculator/).
 
 ## faq | SaaS metrics questions
 ### What is a good monthly churn rate?
@@ -48,3 +60,9 @@ Multiples depend on growth, retention, margins and the market mood. Private SaaS
 
 ### Why does LTV ignore expansion?
 The simple formula keeps LTV conservative. Expansion is still included in the MRR projection, NRR and valuation.
+
+### What is a healthy LTV to CAC ratio and payback period?
+Most SaaS benchmarks look for an LTV:CAC ratio of 3× or higher and a CAC payback period under 12 months. Below 3×, customer acquisition eats too much margin; above 5×, you may actually be underinvesting in growth.
+
+### How does churn create a customer ceiling?
+As your customer base grows, the absolute number of accounts lost each month rises even if the churn percentage stays flat. Eventually monthly losses equal new customer additions (new customers divided by churn rate), stalling net growth until you lower churn or add more acquisition channels.
