@@ -1,6 +1,6 @@
 ---
 title: Sobre o CalcuDay – Calculadoras grátis
-description: O CalcuDay é um site independente de calculadoras mantido por Çelebi Şahin. Veja como as ferramentas são criadas, conferidas e atualizadas e como o site se sustenta.
+description: Calculadoras grátis de finanças, energia e construção. O CalcuDay é um projeto independente com resultados imediatos e total privacidade para o usuário.
 h1: Sobre o CalcuDay
 ---
 O CalcuDay é um site independente com calculadoras gratuitas para finanças pessoais, custos de IA e tecnologia, energia, construção, matemática e cozinha. Ele foi criado e é mantido por **Çelebi Şahin**, desenvolvedor que vive na Turquia, e está disponível em português, inglês, alemão, francês, espanhol e turco.
