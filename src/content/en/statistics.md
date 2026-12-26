@@ -1,6 +1,6 @@
 ---
 title: Standard Deviation & Confidence Interval | CalcuDay
-description: Paste a list of numbers and get the mean, median, quartiles, sample or population standard deviation, standard error and a 90, 95 or 99 % confidence interval for the mean.
+description: Calculate mean, standard deviation, and confidence intervals (90%, 95%, 99%). Get sample or population stats, standard error, and quartiles instantly.
 h1: Standard Deviation & Confidence Interval Calculator
 lead: Two classes can share the same average and still look nothing alike. Paste your numbers to see how far they spread, and how precisely they pin down the true mean.
 ---
@@ -29,10 +29,18 @@ The sample standard deviation is **9.15** points, which means a typical score si
 
 With 11 degrees of freedom the 95 % t value is 2.201, so the margin is **± 5.81** and the interval runs from **75.7 to 87.3**. At 99 % it widens to 73.3–89.7; at 90 % it narrows to 76.8–86.2. The histogram shows most scores between 70 and 90 with no outliers.
 
+### Confidence interval levels compared (n = 12, mean = 81.5, SE = 2.64)
+| Confidence level | t-critical (df = 11) | Margin of error | Lower bound | Upper bound |
+| --- | ---: | ---: | ---: | ---: |
+| 90 % | 1.796 | ± 4.74 | 76.8 | 86.2 |
+| 95 % | 2.201 | ± 5.81 | 75.7 | 87.3 |
+| 99 % | 3.106 | ± 8.20 | 73.3 | 89.7 |
+
 ## tips | Tips
 - Use the sample setting unless you really measured every member of the group. Dividing by n − 1 corrects the small bias that comes from estimating the mean from the same data.
 - To halve the margin of error you need roughly four times as many values, because it shrinks with √n.
 - Check the dot plot for a single extreme value before you trust the mean. When one point drags it away, report the median and IQR instead.
+- Working with course scores or curving an exam? Pair these spread metrics with the [Overall GPA & Final Grade Calculator](/gpa-final-grade-calculator/) to see what score you need on the final.
 
 ## faq | FAQ
 ### What does a 95 % confidence interval actually mean?
@@ -43,3 +51,9 @@ The true spread is unknown and estimated from the data. The t distribution accou
 
 ### Can I paste numbers with decimal commas?
 Yes. "1,5" is read as 1.5. Separate values with spaces or semicolons, not commas, when they have decimals.
+
+### What is the formula for the standard error of the mean?
+Divide the sample standard deviation by the square root of the sample size: SE = s ÷ √n. Standard error measures how precisely your sample mean estimates the true population mean, and it shrinks as your sample grows.
+
+### How can I convert a confidence interval back to standard deviation?
+Take half the total width of the interval to get the margin of error, divide by the critical t-value (or 1.96 for large 95 % samples) to find standard error, then multiply by the square root of the sample size n.
