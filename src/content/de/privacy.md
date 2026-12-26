@@ -1,6 +1,6 @@
 ---
 title: Datenschutzerklärung | CalcuDay
-description: Welche Daten CalcuDay verarbeitet, wie Google-AdSense-Cookies eingesetzt werden, wie Sie personalisierte Werbung abschalten und welche Rechte Sie nach der DSGVO haben.
+description: Welche Daten CalcuDay verarbeitet, wie Google-AdSense-Cookies genutzt werden, wie Sie Anzeigen abschalten und welche Rechte Sie nach der DSGVO haben.
 h1: Datenschutzerklärung
 ---
 **Stand: 10. Dezember 2026**
