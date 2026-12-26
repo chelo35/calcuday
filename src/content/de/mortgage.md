@@ -28,10 +28,18 @@ Variante 1: Nach dem ersten Jahr fließt eine **einmalige Sondertilgung von 10.0
 
 Variante 2: Statt der Einmalzahlung werden **jeden Monat 400 € zusätzlich** überwiesen. Jetzt sinken die Zinskosten um rund **54.274 €** und das Haus ist **5 Jahre und 11 Monate** früher abbezahlt. Regelmäßigkeit schlägt hier die Einzelaktion deutlich. Im Diagramm „Restschuld“ sehen Sie, wie weit die beiden Kurven schon nach zehn Jahren auseinanderliegen – genau die Summe, die bei der Anschlussfinanzierung zählt.
 
+### Vergleich der Tilgungsvarianten (400.000 €, 3,6 % Sollzins, 25 Jahre)
+| Variante | Laufzeit | Restschuld (10 J.) | Gesamtzinsen | Zinsersparnis |
+| --- | --- | --- | --- | --- |
+| Ohne Sondertilgung | 25 Jahre | 281.189 € | 207.203 € | — |
+| 10.000 € einmalig nach 1 Jahr | 24 J. 1 M. | 267.411 € | 193.949 € | 13.254 € |
+| + 400 € monatlich extra | 19 J. 1 M. | 223.515 € | 152.929 € | 54.274 € |
+
 ## tips | Drei Tipps für Ihre Baufinanzierung
 - Vereinbaren Sie das Sondertilgungsrecht schon beim Abschluss. Üblich sind 5 % der Darlehenssumme pro Jahr ohne Aufpreis; ohne Vereinbarung kann die Bank eine Vorfälligkeitsentschädigung verlangen.
 - Denken Sie an das Ende der Zinsbindung. Die hier berechnete Restschuld zeigt, welche Summe Sie nach 10 oder 15 Jahren zu einem dann unbekannten Zins anschlussfinanzieren müssen.
 - Vergleichen Sie Angebote immer über den effektiven Jahreszins, rechnen Sie Ihre Rate aber mit dem Sollzins. Nur so stimmen Ihre Zahlen mit dem Tilgungsplan der Bank überein.
+- Für eine separate Sondertilgungs-Analyse nutzen Sie den [Rechner für vorzeitige Kreditrückzahlung](/de/kredit-vorzeitig-tilgen-rechner/). Wenn Sie Kauf und Miete vergleichen oder mehrere Kredite ordnen möchten, helfen der [Mieten-oder-Kaufen-Rechner](/de/mieten-oder-kaufen-rechner/) und der [Schulden-tilgen-Rechner](/de/schulden-tilgen-rechner/).
 
 ## faq | Häufige Fragen zur Tilgung
 ### Laufzeit verkürzen oder Rate senken – was ist besser?
@@ -45,3 +53,9 @@ Nein. Der Rechner betrachtet nur das Darlehen selbst. Kaufnebenkosten, Kontofüh
 
 ### Warum weicht mein Bankangebot leicht ab?
 Banken runden Raten unterschiedlich, rechnen manchmal mit taggenauen Zinsen oder legen den ersten Zahlungstermin auf einen Teilmonat. Kleine Abweichungen von wenigen Euro sind deshalb normal.
+
+### Wie hoch ist die Restschuld am Ende einer 10-jährigen Zinsbindung?
+Im Rechenbeispiel (400.000 €, 3,6 % Sollzins, 25 Jahre Laufzeit) bleiben nach zehn Jahren ohne Sonderzahlung noch 281.189 € offen. Mit monatlich 400 € Zusatztilgung sinkt diese Anschlussfinanzierungssumme bereits auf 223.515 € — über 57.000 € weniger Zinsrisiko.
+
+### Lohnt sich eine monatliche Sondertilgung mehr als eine Einmalzahlung?
+In aller Regel ja, sofern derselbe Gesamtbetrag frühzeitig fließt: Jeder zusätzliche Euro senkt die Restschuld schon im laufenden Monat statt erst am Jahresende, wodurch über viele Jahre spürbar weniger Zinseszinsen anfallen.
