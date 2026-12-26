@@ -27,10 +27,22 @@ Anna legt **10.000 €** einmalig an und bespart einen breit gestreuten ETF mit 
 
 Eingezahlt hat sie etwa **156.000 €**, die restlichen **278.100 € (64 %)** sind Erträge. Bei 2 % Inflation entspricht das Endkapital einer Kaufkraft von etwa **239.700 € in heutigen Euro**. Nach der 4-%-Regel ließen sich daraus rund **799 € im Monat** entnehmen, ebenfalls in heutiger Kaufkraft.
 
+### Zinseszins-Tabelle für Annas ETF-Sparplan (6 % Rendite, 2 % Dynamik, 2 % Inflation)
+
+| Laufzeit | Einzahlungen gesamt | Zinsen & Erträge | Endkapital nominal | Kaufkraft heute |
+|---|---:|---:|---:|---:|
+| 5 Jahre | 28.735 € | 6.488 € | 35.222 € | 31.902 € |
+| 10 Jahre | 49.419 € | 22.086 € | 71.505 € | 58.659 € |
+| 20 Jahre | 97.471 € | 97.611 € | 195.082 € | 131.285 € |
+| 30 Jahre | 156.045 € | 278.104 € | 434.149 € | 239.681 € |
+
+*Zum Vergleich nach 30 Jahren: Bei 4 % Rendite ergeben sich 298.686 € nominal (164.896 € Kaufkraft, 550 € monatliche 4-%-Entnahme), bei 8 % Rendite 650.303 € nominal (359.013 € Kaufkraft, 1.197 € monatlich).*
+
 ## tips | Tipps
 - Nutzen Sie den Sparerpauschbetrag von 1.000 € pro Person und Jahr mit einem Freistellungsauftrag bei Ihrer Bank.
 - Achten Sie auf die Kosten: Ein ETF mit 0,2 % laufenden Kosten statt eines aktiven Fonds mit 1,8 % kann über 30 Jahre fünfstellige Beträge ausmachen.
 - Rechnen Sie mit einer vorsichtigen Rendite. Wer mit 4 % plant und 6 % erzielt, wird positiv überrascht.
+- Für konkrete Zielbeträge hilft der [Sparziel-Rechner](/de/sparziel-rechner/), den Kaufkraftverlust prüft der [Inflationsrechner](/de/inflationsrechner/), und freie Mittel gegen bestehende Schulden vergleichen Sie im [Tilgungsrechner mit Sondertilgung](/de/tilgungsrechner-sondertilgung/).
 
 ## faq | Häufige Fragen
 ### Ist die Abgeltungsteuer berücksichtigt?
@@ -44,3 +56,9 @@ Sie stammt aus US-Studien: Wer im ersten Rentenjahr 4 % des Vermögens entnimmt 
 
 ### Kann ich auch die gesetzliche Rente einrechnen?
 Nein, der Rechner betrachtet nur Ihr privates Vermögen. Ihre Renteninformation gibt Auskunft über die gesetzliche Rente.
+
+### Gibt es einen Unterschied zwischen täglicher und monatlicher Verzinsung beim Tagesgeld?
+Rechnerisch wächst Kapital bei täglicher Zinsgutschrift minimal schneller als bei monatlicher oder jährlicher, weil Zinsen früher mitverzinst werden. Bei 3 % Nominalzins liegt der Unterschied zwischen täglicher und monatlicher Gutschrift allerdings bei weniger als 0,01 Prozentpunkten pro Jahr – die Zinshöhe und die Gutschriftintervalle der Bank zählen in der Praxis deutlich stärker.
+
+### Wirkt der Zinseszins auch bei einem Kredit?
+Ja, allerdings gegen Sie: Je höher der Zinssatz und je länger die Laufzeit, desto größer ist der Anteil der gezahlten Zinsen. Bei einem Annuitätendarlehen tilgen Sie deshalb am besten zügig oder mit Sondertilgungen, statt parallel zu geringen Zinsen zu sparen.
