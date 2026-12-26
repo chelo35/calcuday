@@ -22,3 +22,13 @@ CalcuDay is free to use. To cover hosting and development, the site may show adv
 
 ## Get in touch
 Spotted a wrong number or missing feature? Visit the [contact page](/contact/) or write to [{email}](mailto:{email}). Please also read the [disclaimer](/disclaimer/): results are estimates for planning, not professional advice.
+
+## Frequently asked questions
+### Do I need to create an account to use the calculators?
+No. There is no account to create, no e-mail sign-up, and nothing you type is sent to an external server.
+
+### How are calculator results verified for accuracy?
+Before a tool is published, its outputs are checked against hand calculations and published reference values such as building standards, tax tables, or official price lists.
+
+### Are the calculators localized for different languages?
+Yes. CalcuDay is available in English, German, French, Spanish, Portuguese, and Turkish, with local units, currencies, and examples in each language.
