@@ -1,7 +1,7 @@
 ---
 title: Klimaanlage berechnen – BTU & kW | CalcuDay
 description: Wie viel Kühlleistung braucht ein Raum? Der Rechner ermittelt BTU/h und kW aus Fläche, Raumhöhe, Sonne, Dämmung und Personen und zeigt die Heizlast in Watt.
-h1: Klimaanlage & Heizlast für einen Raum berechnen
+h1: Klimaanlage BTU & Heizlast berechnen
 lead: Ein zu kleines Split-Gerät läuft im Juli ununterbrochen, ein zu großes taktet ständig und entfeuchtet schlecht. Ermitteln Sie die passende Größe aus den Eigenschaften Ihres Raumes.
 ---
 ## how | So gehen Sie vor
@@ -28,10 +28,20 @@ Bei der Normaußentemperatur von **−12 °C** beträgt die Heizlast rund **1.49
 
 Läuft das Gerät **4 Stunden an 45 Tagen** mit einem COP von 4, verbraucht es etwa **38 kWh** und kostet bei 0,36 € je kWh rund **13,73 €** pro Sommer.
 
+### Richtwerte: Raumgröße → BTU/h, kW & Split-Gerät (Deckenhöhe 2,60 m, Normalbedingungen)
+| Raumfläche | Kühlbedarf (Basis) | Leistung in kW | Empfohlenes Split-Gerät |
+| --- | --- | --- | --- |
+| 15 m² | ca. 3.436 BTU/h | 1,0 kW | 7.000 BTU/h (2,0 kW) |
+| 20 m² | ca. 4.582 BTU/h | 1,3 kW | 7.000 BTU/h (2,0 kW) |
+| 30 m² | ca. 6.873 BTU/h | 2,0 kW | 7.000–9.000 BTU/h (2,0–2,6 kW) |
+| 40 m² | ca. 9.164 BTU/h | 2,7 kW | 12.000 BTU/h (3,5 kW) |
+| 55 m² | ca. 12.600 BTU/h | 3,7 kW | 18.000 BTU/h (5,3 kW) |
+
 ## tips | Praxistipps
 - Außenliegender Sonnenschutz senkt die Kühllast stärker als jede Innenjalousie.
 - Wählen Sie bei Zwischengrößen das kleinere Inverter-Gerät. Es moduliert und arbeitet effizienter.
 - Mobile Monoblock-Geräte verlieren durch den Abluftschlauch viel Leistung. Planen Sie dort 30 % mehr ein.
+- Für die genaue Stromrechnung aller Haushaltsgeräte nutzen Sie den [Stromverbrauchsrechner](/de/stromverbrauch-rechner-geraete/). Wenn Sie die Kühlung mit eigenem Solarstrom decken oder den Raum renovieren, helfen der [Photovoltaik-Amortisationsrechner](/de/photovoltaik-rechner-amortisation/) und der [Rechner für Farbe, Tapete und Fliesen](/de/farbe-tapete-fliesen-rechner/).
 
 ## faq | Häufige Fragen
 ### Wie viel Watt Kühlleistung pro m² brauche ich?
@@ -42,3 +52,9 @@ Der COP gibt an, wie viel Kälte pro Kilowattstunde Strom erzeugt wird. Moderne 
 
 ### Brauche ich eine Genehmigung?
 Für das Außengerät können Mietvertrag, Eigentümergemeinschaft oder Bebauungsplan eine Zustimmung verlangen. Klären Sie das vor dem Kauf.
+
+### Für wie viele Quadratmeter reicht eine Klimaanlage mit 12.000 BTU?
+12.000 BTU/h entsprechen rund 3,5 kW Kühlleistung. Bei normaler Dämmung und 2,60 m Deckenhöhe deckt ein solches Split-Gerät meist etwa 40 bis 50 m² ab; unter einem schlecht gedämmten Dach oder bei starker Südlage sinkt die Reichweite auf rund 30 bis 40 m².
+
+### Wie kann ich mit einer Klimaanlage die Heizleistung berechnen?
+Moderne Split-Klimaanlagen arbeiten als Luft-Luft-Wärmepumpe. Die Heizlast eines Raumes hängt vom Luftvolumen, dem Dämmstandard und der Differenz zwischen 20 °C Innentemperatur und der Normaußentemperatur ab — in der Übergangszeit reicht die Heizleistung eines Geräts meist vollständig aus.
