@@ -397,12 +397,14 @@ for (const c of site.categories) {
     const t = L[lang], u = t.ui, C = CATS[lang][c.id], p = url(lang, key);
     const live = liveOf(c);
     const cards = live.map((id) => `<div class="tile feat" data-id="${id}"><a href="${url(lang, id)}">${img(ART[id] || 'coin', 'art')}<span><strong>${esc(t.tools[id])}</strong><p>${esc(t.t[id].short)}</p></span></a>${starBtn(lang, id)}</div>`).join('');
+    const faqHtml = C.faq?.length ? `<section class="card faq"><h2>${esc(N[lang].faqH)}</h2>${C.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>` : '';
     const html = `<ol class="crumbs"><li><a href="${base(lang)}">${esc(u.home)}</a></li><li aria-current="page">${esc(t.cats[c.id])}</li></ol>
 <div class="thead"><div class="thead-t"><span class="badge">${esc(CATS[lang].count.replace('{n}', live.length))}</span><h1>${esc(C.h1)}</h1><p class="lead">${esc(C.description)}</p></div><div class="thead-a">${img(CART[c.id], 'art', false)}</div></div>
-<div class="feats">${cards}</div>`;
+<div class="feats">${cards}</div>${faqHtml}`;
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: C.h1, url: abs(p), inLanguage: lang, description: C.description, mainEntity: { '@type': 'ItemList', itemListElement: live.map((id, i) => ({ '@type': 'ListItem', position: i + 1, name: t.tools[id], url: abs(url(lang, id)) })) } },
-      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[c.id], item: abs(p) }] }
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[c.id], item: abs(p) }] },
+      ...(C.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: C.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])
     ];
     write(p, page(lang, { title: C.title, description: C.description, path: p, alternates, jsonld, cat: c.id }, html));
     pages.push({ alternates, pri: '0.8' });
