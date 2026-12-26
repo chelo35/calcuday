@@ -1,6 +1,6 @@
 ---
 title: Quiénes somos – Calculadoras gratis | CalcuDay
-description: CalcuDay es un sitio independiente de calculadoras gestionado por Çelebi Şahin. Descubre cómo se crean, revisan y actualizan las herramientas y cómo se financia el sitio.
+description: Quiénes somos en CalcuDay: un sitio de calculadoras gratis para finanzas, construcción y energía. Resultados al instante sin necesidad de registro.
 h1: Quiénes somos
 ---
 CalcuDay es un sitio web independiente con calculadoras gratuitas para finanzas personales, costes de IA y tecnología, energía, construcción, matemáticas y cocina. Lo creó y lo gestiona **Çelebi Şahin**, desarrollador afincado en Turquía, y se publica en español, inglés, alemán, francés, portugués y turco.
