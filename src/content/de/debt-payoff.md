@@ -1,6 +1,6 @@
 ---
 title: Schulden tilgen Rechner – Tilgungsplan | CalcuDay
-description: Bis zu fünf Kredite eintragen und sehen, wann Sie schuldenfrei sind: Lawinen- und Schneeballmethode im Vergleich, mit Zinskosten und Tilgungsplan zum Ausdrucken.
+description: Bis zu fünf Kredite eintragen und sehen, wann Sie schuldenfrei sind: Lawinen- und Schneeballmethode im Vergleich, mit Zinskosten und Tilgungsplan als PDF.
 h1: Schuldenabbau planen: Lawine oder Schneeball?
 lead: Dispo, Kreditkarte, Autokredit – alles auf einen Blick. Legen Sie ein Monatsbudget fest und sehen Sie, welche Reihenfolge Sie schneller und günstiger schuldenfrei macht.
 ---
@@ -28,10 +28,19 @@ Ein Haushalt hat **3.500 € Kreditkarte zu 16,5 %**, **15.000 € Autokredit zu
 
 Beide Methoden machen den Haushalt nach **3 Jahren** schuldenfrei. Die **Lawine** kostet rund **3.556 € Zinsen**, der **Schneeball** etwa **3.657 €**. Der Unterschied von gut **100 €** ist klein. Der Schneeball tilgt dafür den Dispo schon im 10. statt im 18. Monat, was spürbar Luft auf dem Girokonto schafft.
 
+### Tilgungsreihenfolge im Beispiel (29.000 €, Budget 930 €/Monat)
+| Posten | Restbetrag | Zinssatz | Priorität Lawine | Priorität Schneeball |
+| --- | --- | --- | --- | --- |
+| Kreditkarte | 3.500 € | 16,5 % | 1. (höchster Zins) | 2. |
+| Dispo | 2.500 € | 11,5 % | 2. | 1. (kleinster Betrag) |
+| Ratenkredit | 8.000 € | 7,9 % | 3. | 3. |
+| Autokredit | 15.000 € | 6,9 % | 4. (niedrigster Zins) | 4. |
+
 ## tips | Tipps für den Schuldenabbau
 - Der Dispo ist oft teurer als gedacht. Ein günstiger Ratenkredit zur Ablösung kann sinnvoll sein, wenn Sie den Rahmen danach senken.
 - Prüfen Sie Sondertilgungsrechte: Ratenkredite dürfen in Deutschland jederzeit vorzeitig zurückgezahlt werden, die Vorfälligkeitsentschädigung ist gesetzlich auf höchstens 1 % begrenzt.
 - Bei Überschuldung helfen kostenlose Schuldnerberatungsstellen von Verbraucherzentralen und Wohlfahrtsverbänden.
+- Für eine einzelne Sondertilgung nutzen Sie den [Rechner für vorzeitige Kreditrückzahlung](/de/kredit-vorzeitig-tilgen-rechner/). Sobald die Schulden abgebaut sind, leiten Sie die freie Rate in den [Sparziel-Rechner](/de/sparziel-rechner/) oder den [Zinseszinsrechner](/de/zinseszinsrechner/) um.
 
 ## faq | Häufige Fragen
 ### Welche Methode ist besser?
@@ -45,3 +54,9 @@ Tragen Sie den effektiven Jahreszins ein, wenn Gebühren enthalten sind. Für di
 
 ### Kann ich eine Umschuldung testen?
 Ja: Ersetzen Sie die abzulösenden Posten durch einen neuen Kredit und vergleichen Sie mit „A mit B vergleichen“.
+
+### Wie hoch ist die Vorfälligkeitsentschädigung bei Ratenkrediten?
+In Deutschland ist sie gesetzlich gedeckelt: Bei mehr als zwölf Monaten Restlaufzeit höchstens 1 % des vorzeitig zurückgezahlten Betrags, bei kürzerer Restlaufzeit maximal 0,5 %. Im Vergleich zu hohen Dispo- oder Kreditkartenzinsen rechnet sich eine Ablösung daher oft schnell.
+
+### Was bringt ein fester monatlicher Zusatzbetrag?
+Jeder Euro über den Mindestraten senkt sofort die Restschuld des Zielkredits und verhindert weitere Zinseszinsen darauf. Ist der erste Kredit getilgt, bleibt seine volle Rate im Monatsbudget und beschleunigt die Tilgung der verbleibenden Posten spürbar.
