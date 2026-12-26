@@ -50,6 +50,12 @@ const inline = (s) => esc(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
   .replace(/`([^`]+)`/g, '<code>$1</code>')
   .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
+const plainMd = (s) => s
+  .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '$1')
+  .replace(/\*\*(.+?)\*\*/g, '$1')
+  .replace(/`([^`]+)`/g, '$1')
+  .replace(/\s+/g, ' ')
+  .trim();
 function md(text) {
   const out = []; const lines = text.trim().split('\n'); let i = 0;
   while (i < lines.length) {
@@ -344,7 +350,7 @@ ${toolbar}
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'WebApplication', name: t.tools[id], url: abs(p), applicationCategory: APPCAT[cat.id], operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: doc.meta.description },
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[cat.id], item: abs(url(lang, `cat-${cat.id}`)) }, { '@type': 'ListItem', position: 3, name: t.tools[id], item: abs(p) }] },
-      { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }
+      { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems.map((f) => ({ '@type': 'Question', name: plainMd(f.q), acceptedAnswer: { '@type': 'Answer', text: plainMd(f.a) } })) }
     ];
     const toolBoot = { id, name: t.tools[id], cur, inputs: inputs.map((i) => ({ id: i.id, type: i.type, min: i.min, max: i.max, def: i.def, opt: i.opt })), S, presets: T.presets || null, data: T.data || undefined };
     const scripts = `<script>window.CD.tool=${JSON.stringify(toolBoot).replace(/</g, '\\u003c')}</script>
@@ -381,7 +387,7 @@ ${directory(lang)}
   const jsonld = [
     orgLd,
     { '@context': 'https://schema.org', '@type': 'WebSite', name: 'CalcuDay', url: abs(base(lang)), inLanguage: lang, description: h.description },
-    ...(n.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: n.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])
+    ...(n.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: n.faq.map(([q, a]) => ({ '@type': 'Question', name: plainMd(q), acceptedAnswer: { '@type': 'Answer', text: plainMd(a) } })) }] : [])
   ];
   write(base(lang), page(lang, { title: h.title, description: h.description, path: base(lang), alternates, jsonld, home: true, bodyClass: 'home' }, main, `<script src="/assets/sci.js?v=${V}" defer></script>`));
   pages.push({ alternates, pri: '1.0' });
@@ -404,7 +410,7 @@ for (const c of site.categories) {
     const jsonld = [
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: C.h1, url: abs(p), inLanguage: lang, description: C.description, mainEntity: { '@type': 'ItemList', itemListElement: live.map((id, i) => ({ '@type': 'ListItem', position: i + 1, name: t.tools[id], url: abs(url(lang, id)) })) } },
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: u.home, item: abs(base(lang)) }, { '@type': 'ListItem', position: 2, name: t.cats[c.id], item: abs(p) }] },
-      ...(C.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: C.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])
+      ...(C.faq?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: C.faq.map(([q, a]) => ({ '@type': 'Question', name: plainMd(q), acceptedAnswer: { '@type': 'Answer', text: plainMd(a) } })) }] : [])
     ];
     write(p, page(lang, { title: C.title, description: C.description, path: p, alternates, jsonld, cat: c.id }, html));
     pages.push({ alternates, pri: '0.8' });
