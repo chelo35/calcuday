@@ -1,6 +1,6 @@
 ---
 title: Kontakt – Fehler melden oder Rechner vorschlagen | CalcuDay
-description: Schreiben Sie CalcuDay per E-Mail, um einen Rechenfehler zu melden, einen neuen Rechner vorzuschlagen, Fragen zum Datenschutz zu stellen oder eine Kooperation anzufragen.
+description: Schreiben Sie CalcuDay per E-Mail: Rechenfehler melden, neue Rechner vorschlagen, Datenschutzfragen stellen oder Kooperationen anfragen.
 h1: Kontakt
 ---
 Am schnellsten erreichen Sie CalcuDay per E-Mail: **[{email}](mailto:{email})**. Nachrichten liest der Betreiber Çelebi Şahin persönlich; in der Regel antworten wir innerhalb von zwei bis drei Werktagen.
