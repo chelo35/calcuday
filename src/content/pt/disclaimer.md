@@ -1,6 +1,6 @@
 ---
 title: Isenção de responsabilidade | CalcuDay
-description: Os resultados do CalcuDay são apenas informativos e não constituem orientação financeira, jurídica ou de engenharia. Conheça os limites das calculadoras de finanças, obra e energia.
+description: Os resultados do CalcuDay são informativos e não substituem orientação financeira, jurídica ou de engenharia. Veja os limites de nossas calculadoras.
 h1: Isenção de responsabilidade
 ---
 **Os resultados têm caráter apenas informativo e não constituem orientação financeira, jurídica ou de engenharia.**
