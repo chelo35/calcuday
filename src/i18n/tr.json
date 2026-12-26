@@ -36,7 +36,7 @@
   "slugs": { "mortgage": "konut-kredisi-hesaplama", "about": "hakkimizda", "privacy": "gizlilik", "contact": "iletisim", "terms": "kullanim-kosullari", "disclaimer": "sorumluluk-reddi" },
   "home": {
     "badges": ["%100 tarayıcıda", "Çevrimdışı çalışır", "6 dil"],
-    "title": "CalcuDay – Ücretsiz Mühendislik, Finans ve Yapay Zekâ Hesaplayıcıları",
+    "title": "CalcuDay – Ücretsiz Finans, Teknik ve Yapay Zekâ Araçları",
     "description": "Konut kredisi, enerji, inşaat, yapay zekâ maliyeti ve daha fazlası için hızlı ve gizli hesaplayıcılar. Net rakamlar, isteğe bağlı grafikler, çevrimdışı çalışır.",
     "h1": "Resmin tamamını gösteren hesaplayıcılar",
     "lead": "Önce net rakamlar, istediğinizde grafikler. Her araç tarayıcınızda çalışır; anında sonuç verir, verinizi saklamaz ve internet olmadan da açılır.",
