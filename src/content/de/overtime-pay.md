@@ -1,6 +1,6 @@
 ---
-title: Überstunden-Rechner mit Zuschlägen | CalcuDay
-description: Stundenlohn aus dem Monats- oder Jahresgehalt ermitteln und Überstunden mit 25 %, 50 % oder 100 % Zuschlag, Sonn- und Feiertagsarbeit sowie Nachtzuschlag berechnen.
+title: Überstunden auszahlen: Brutto-Netto-Rechner | CalcuDay
+description: Überstunden auszahlen Rechner: Stundenlohn und Zuschläge (25 %, 50 %, 100 %) sowie Sonn-, Feiertags- und Nachtarbeit brutto und netto berechnen.
 h1: Überstunden-Rechner
 lead: Überstunden werden pro Stunde vergütet, das Gehalt steht aber meist als Monatsbetrag im Vertrag. Geben Sie Gehalt, Mehrstunden und Zuschläge ein und sehen Sie, was die Mehrarbeit wirklich bringt.
 ---
@@ -24,10 +24,19 @@ Bei 173,33 Stunden ergibt sich ein Stundenlohn von **21,92 €**. Acht Überstun
 
 Zusammen sind das **252,12 €** mehr, der Monat schließt mit **4.052,12 €** brutto. Mit rund 40 % Steuern und Sozialabgaben bleiben von der Mehrarbeit etwa **151 €** netto.
 
+### Vergleich nach Zuschlagsart (3.800 € Monatsgehalt, 40 h/Woche = 21,92 €/Std.)
+| Vergütungsart | Stunden | Faktor | Betrag brutto | Netto-Schätzung (ca. 40 % Abzüge) |
+| --- | --- | --- | --- | --- |
+| Überstunden (+25 % Zuschlag) | 8 Std. | 1,25× | 219,23 € | ca. 131,54 € |
+| Überstunden (+50 % Zuschlag) | 8 Std. | 1,50× | 263,08 € | ca. 157,85 € |
+| Feiertagsarbeit (+100 % Zuschlag) | 8 Std. | 2,00× | 350,77 € | ca. 210,46 € |
+| Nachtzuschlag (zusätzlich +25 %) | 6 Std. | 0,25× | 32,88 € | ca. 19,73 € |
+
 ## tips | Hinweise
 - Einen gesetzlichen Überstundenzuschlag gibt es in Deutschland nicht. Er steht im Tarif- oder Arbeitsvertrag, 25 % sind verbreitet.
 - Sonntags-, Feiertags- und Nachtzuschläge sind in gewissen Grenzen steuerfrei. Der Rechner zieht pauschal ab, die echte Abrechnung fällt dann etwas günstiger aus.
 - Steht im Vertrag, dass Überstunden mit dem Gehalt abgegolten sind, gilt das nur in engen Grenzen. Im Zweifel lohnt sich eine Beratung.
+- Für die exakte Erfassung Ihrer Schichten und Pausen nutzen Sie den [Stundenrechner für Arbeitszeit](/de/stundenrechner-arbeitszeit/). Den Gesamtvergleich von Brutto und Netto sowie Arbeitstagen pro Jahr bieten der [Brutto-Netto-Rechner](/de/brutto-netto-rechner/) und der [Arbeitstage-Rechner](/de/arbeitstage-rechner/).
 
 ## faq | Häufige Fragen
 ### Wie berechne ich meinen Stundenlohn aus dem Gehalt?
@@ -41,3 +50,9 @@ Ja, wenn Vertrag oder Betrieb das vorsehen. Für die Berechnung des Gegenwerts h
 
 ### Gilt der Rechner auch für Minijobs und Teilzeit?
 Ja. Geben Sie das Monatsgehalt und die vertraglich bezahlten Stunden ein. Mehrarbeit bis zur Vollzeit wird oft ohne Zuschlag vergütet; setzen Sie den Faktor dann auf 1.
+
+### Wann sind Nacht-, Sonntags- und Feiertagszuschläge steuerfrei?
+Nach § 3b EStG bleiben Zuschläge für tatsächlich geleistete Nacht-, Sonntags- und Feiertagsarbeit bis zu festen Höchstgrenzen steuerfrei — etwa bis zu 25 % für Nachtarbeit (20 bis 6 Uhr), 50 % für Sonntagsarbeit und bis zu 125 % an gesetzlichen Feiertagen (bezogen auf einen begrenzten Grundlohn). Reguläre Überstundenzuschläge sind hingegen voll steuerpflichtig.
+
+### Wie viele bezahlte Stunden hat ein Monat bei 38,5 oder 40 Wochenstunden?
+Man rechnet mit dem Jahresdurchschnitt von 52 Wochen geteilt durch 12 Monate (Faktor 4,333): Eine 40-Stunden-Woche ergibt 173,33 Monatsstunden, eine 38,5-Stunden-Woche rund 166,83 Stunden und eine 35-Stunden-Woche 151,67 Stunden.
