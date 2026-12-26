@@ -1,6 +1,6 @@
 ---
 title: Disclaimer – results are estimates, not advice | CalcuDay
-description: CalcuDay results are for information only and are not financial, legal, tax or engineering advice. Read the limits of our finance, construction and energy calculators.
+description: CalcuDay results are estimates for information only. They do not constitute financial, legal, engineering, or tax advice for your specific situation.
 h1: Disclaimer
 ---
 **Results are for information purposes only and are not financial, legal or engineering advice.**
