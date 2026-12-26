@@ -1,6 +1,6 @@
 ---
-title: Louer ou acheter ? (30 ans) | CalcuDay
-description: Faut-il acheter sa résidence principale ou louer et placer la différence ? Comparez le patrimoine année après année avec frais de notaire, entretien, valorisation et rendement.
+title: Louer ou acheter : simulateur sur 30 ans | CalcuDay
+description: Utilisez ce simulateur pour comparer l’achat d’une maison et la location. Calculez votre patrimoine final selon les frais de notaire et le rendement.
 h1: Louer ou acheter : le comparatif sur 30 ans
 lead: « Acheter, c’est s’enrichir, louer, c’est jeter son argent » : ce simulateur vérifie l’adage en donnant au locataire le droit de placer son apport.
 ---
@@ -24,10 +24,18 @@ Un couple achète **300 000 €** avec **15 % d’apport**, un crédit à **3,3 
 
 Avec une valorisation de 2 % par an, l’achat ne devient gagnant qu’au bout de **19 ans**. Après 30 ans, le propriétaire détient environ **602 200 €** contre **597 100 €** pour le locataire : un écart de seulement **5 100 €**. Autrement dit, le résultat dépend presque entièrement des hypothèses de prix et de rendement.
 
+### Sensibilité à la valorisation du bien (300 000 €, loyer 1 000 €, placement 5 %, charges 1,2 %, revente 4 %)
+| Valorisation / an | Point d’équilibre | Patrimoine acheteur (30 ans) | Patrimoine locataire (30 ans) | Écart (achat − location) |
+| --- | --- | --- | --- | --- |
+| 1 % / an | Jamais sur 30 ans | 477 041 € | 569 027 € | −91 986 € |
+| 2 % / an | 19 ans | 602 259 € | 596 666 € | +5 593 € |
+| 3 % / an | 7 ans | 768 913 € | 628 555 € | +140 358 € |
+
 ## tips | Conseils
 - Gardez en tête la durée de détention : revendre avant le point d’équilibre transforme les frais de notaire en perte sèche.
 - Comparez avec un placement réaliste net de fiscalité, par exemple une assurance-vie en unités de compte ou un PEA plutôt qu’un rendement brut.
 - Intégrez les gros travaux : ravalement, toiture ou rénovation énergétique imposée par le DPE peuvent doubler les charges certaines années.
+- Pour détailler vos mensualités et votre capacité d’emprunt, utilisez le [simulateur de prêt immobilier](/fr/simulateur-pret-immobilier/) et le [simulateur de remboursement anticipé](/fr/simulateur-remboursement-anticipe/). Pour projeter l’épargne placée par le locataire, passez au [calculateur d’intérêts composés](/fr/calculateur-interets-composes/).
 
 ## faq | Questions fréquentes
 ### Les frais de notaire sont-ils vraiment perdus ?
@@ -41,3 +49,9 @@ Un loyer élevé par rapport au prix réduit l’effort supplémentaire de l’a
 
 ### Le simulateur tient-il compte de la plus-value ?
 La résidence principale est exonérée d’impôt sur la plus-value en France, c’est donc l’hypothèse retenue.
+
+### Quel est l’impact d’une revente rapide sur la rentabilité de l’achat ?
+Les frais de notaire (environ 7 à 8 % dans l’ancien) et les frais de revente éventuels pèsent immédiatement sur votre patrimoine. Revendre avant le point d’équilibre se traduit presque toujours par un avantage financier net en faveur de la location, surtout si l’immobilier progresse lentement.
+
+### Quel rendement de placement retenir pour le scénario locataire ?
+Utilisez un taux réaliste net de frais et de fiscalité plutôt qu’un rendement brut optimiste. Sur longue durée, un placement diversifié (PEA ou assurance-vie en unités de compte) se situe souvent entre 4 % et 5 % net, tandis qu’un livret réglementé offre une sécurité supérieure mais un rendement plus modeste.
