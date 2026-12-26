@@ -1,7 +1,7 @@
 ---
 title: Kabelquerschnitt berechnen – Spannungsfall | CalcuDay
-description: Den richtigen Leitungsquerschnitt in mm² aus Strom, Leitungslänge und zulässigem Spannungsfall berechnen. Für Kupfer und Aluminium, Wechsel-, Dreh- und Gleichstrom, mit AWG-Vergleich.
-h1: Kabelquerschnitt & Spannungsfall berechnen
+description: Leitungsquerschnitt in mm² aus Strom, Länge und Spannungsfall berechnen. Für Kupfer und Aluminium, Wechsel-, Dreh- und Gleichstrom, mit AWG-Vergleich.
+h1: Kabelquerschnitt & Spannungsabfall berechnen
 lead: Eine Leitung muss zwei Bedingungen erfüllen: Sie darf nicht zu warm werden, und am Ende muss genug Spannung ankommen. Bei langen Leitungen entscheidet fast immer der Spannungsfall.
 ---
 ## how | So geht’s
@@ -30,10 +30,23 @@ Mit **4 mm²** sinkt er auf **2,18 %**, also 5,0 V. In der Leitung gehen dabei e
 
 Für eine **11-kW-Wallbox** an 400 V Drehstrom mit 40 m Zuleitung genügen dagegen 2,5 mm² mit 2,3 % Spannungsfall; die Sicherung verlangt aber meist 4 mm² oder mehr.
 
+### Schnellvergleich: Wechsel-, Dreh- und Gleichstrom (cos φ = 1)
+Berechnet mit ρ Kupfer = 0,0209 Ω·mm²/m und ρ Aluminium = 0,0339 Ω·mm²/m bei Betriebstemperatur:
+
+| Stromkreis | Strom | Einfache Länge | Leiter / Querschnitt | Spannungsfall (V) | Anteil (%) |
+| --- | --- | --- | --- | --- | --- |
+| 230 V Wechselstrom | 16 A | 30 m | Kupfer 2,5 mm² | 8,03 V | 3,49 % |
+| 230 V Wechselstrom | 16 A | 30 m | Kupfer 4 mm² | 5,02 V | 2,18 % |
+| 230 V Wechselstrom | 20 A | 25 m | Kupfer 4 mm² | 5,22 V | 2,27 % |
+| 230 V Wechselstrom | 20 A | 25 m | Aluminium 6 mm² | 5,65 V | 2,46 % |
+| 400 V Drehstrom | 16 A | 40 m | Kupfer 2,5 mm² | 9,27 V | 2,32 % |
+| 12 V Gleichstrom | 20 A | 5 m | Kupfer 16 mm² | 0,26 V | 2,18 % |
+
 ## tips | Hinweise
 - Messen Sie die tatsächliche Kabelführung, nicht die Luftlinie. Steigleitungen und Umwege summieren sich.
 - Häufung mehrerer Leitungen und hohe Umgebungstemperatur senken die Belastbarkeit deutlich.
 - Der Querschnitt muss immer zur Sicherung passen. Im Zweifel entscheidet die Elektrofachkraft.
+- Zur schnellen Bestimmung von Strom, Leistung und Widerstand nutzen Sie den [Rechner für das Ohmsche Gesetz](/de/ohmsches-gesetz-rechner/). Ergänzend helfen der [Stromverbrauchsrechner für Haushaltsgeräte](/de/stromverbrauch-rechner-geraete/) und der [Photovoltaik-Amortisationsrechner](/de/photovoltaik-rechner-amortisation/).
 
 ## faq | Häufige Fragen
 ### Wie viel Spannungsfall ist erlaubt?
@@ -44,3 +57,9 @@ Der Faktor k berücksichtigt Hin- und Rückleiter bereits.
 
 ### Gilt der Rechner für Photovoltaik?
 Ja. Wählen Sie Gleichstrom und tragen Sie Modulspannung und Strom ein. Für DC-Strings sind 1 % Verlust ein gutes Ziel.
+
+### Was ist der Unterschied zwischen Spannungsfall und Spannungsabfall?
+Fachlich bezeichnet die Norm DIN VDE den Spannungsverlust entlang einer Leitung als Spannungsfall. Im Alltag und in Suchanfragen wird fast genauso häufig von Spannungsabfall gesprochen — gemeint ist derselbe Wert in Volt oder Prozent.
+
+### Wie stark unterscheiden sich Kupfer und Aluminium beim Leitungsquerschnitt?
+Aluminium besitzt bei Betriebstemperatur einen rund 62 % höheren spezifischen Widerstand als Kupfer (0,0339 statt 0,0209 Ω·mm²/m). Um denselben Spannungsfall zu erreichen, muss eine Aluminiumleitung deshalb meist ein bis zwei Normstufen stärker gewählt werden.
