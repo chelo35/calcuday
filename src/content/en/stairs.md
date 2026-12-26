@@ -1,6 +1,6 @@
 ---
-title: Stair Calculator – Risers, Treads & Angle | CalcuDay
-description: Enter the floor-to-floor height to get the number of risers, riser height, tread depth, stair angle, total run and stringer length, with a side-view drawing and alternative layouts.
+title: Stair Calculator with Diagram & Formula | CalcuDay
+description: Plan your stairs with this rise and run calculator. Find the number of risers, tread depth, and stringer length using the 2R + T step rule formula.
 h1: Stair Calculator: Risers, Treads & Angle
 lead: A comfortable stair has equal risers, a tread that fits a natural stride and an angle between 30 and 37 degrees. Start from the total rise and let the calculator lay out the rest.
 ---
@@ -31,10 +31,20 @@ The angle is **33.0°**, comfortably inside the 30–37° range. The stair runs 
 
 With 14 risers the angle rises to 37.5° and the tread shrinks to 10.1 in: legal, but steep.
 
+### Common floor-to-floor stair layouts (7.5 in max riser, 25.5 in step rule)
+| Total rise | Risers (height) | Tread depth | Total run | Angle | Stringer (before cuts) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 8 ft (96 in) | 13 @ 7.38 in | 10.7 in | 128.8 in | 34.5° | 161 in |
+| 9 ft (108 in) | 15 @ 7.20 in | 11.1 in | 155.4 in | 33.0° | 189 in |
+| 10 ft (120 in) | 16 @ 7.50 in | 10.5 in | 157.5 in | 35.5° | 198 in |
+| 11 ft (132 in) | 18 @ 7.33 in | 10.8 in | 184.2 in | 34.1° | 227 in |
+| 12 ft (144 in) | 20 @ 7.20 in | 11.1 in | 210.9 in | 33.0° | 255 in |
+
 ## tips | Tips
 - Measure the rise after flooring is installed, or add its thickness to the bottom and top.
 - Allow at least 6 ft 8 in of headroom above the nosing line all the way up.
 - Riser heights in one flight may differ by no more than ⅜ in, so the first and last steps need the same care as the middle ones.
+- Check related geometry and materials: convert pitch or angle in the [Slope Calculator](/slope-calculator-degrees-percent/), verify adjacent framing with the [Roof Pitch & Area Calculator](/roof-pitch-area-calculator/), or estimate poured steps in the [Concrete Calculator](/concrete-calculator-bags/).
 
 ## faq | Stair questions
 ### What is the minimum tread depth?
@@ -48,3 +58,9 @@ Above about 42° a stair feels like a ladder. Space-saving stairs and ship ladde
 
 ### Does the stringer length include the cut?
 No. Add the top and bottom connection details and buy a board at least 2 ft longer.
+
+### What is the maximum riser height and minimum headroom under IRC code?
+For residential stairs, the IRC sets a maximum riser height of 7¾ in (many builders target 7½ in for comfort) and requires at least 6 ft 8 in of clear headroom measured vertically above the sloped nosing line.
+
+### What is the step rule formula for comfortable stairs?
+The classic comfort rule is 2R + T ≈ 24–25 in (or roughly 63 cm in metric), where R is the riser height and T is the tread depth. Sizing the tread from this formula keeps each step matched to a natural stride.
