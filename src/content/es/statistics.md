@@ -1,6 +1,6 @@
 ---
-title: Desviación estándar e intervalo | CalcuDay
-description: Pega una lista de números y obtén media, mediana, cuartiles, desviación estándar muestral o poblacional, error estándar e intervalo de confianza al 90, 95 o 99 %.
+title: Desviación estándar e intervalo de confianza | CalcuDay
+description: Calcula la desviación estándar, media, mediana y el intervalo de confianza (90%, 95%, 99%) de tus datos. Obtén histogramas, varianza y error estándar.
 h1: Desviación estándar e intervalo de confianza
 lead: Dos grupos pueden tener la misma media y repartirse de forma muy distinta. Pega tus datos y descubre cuánto se dispersan y con qué precisión estiman la media real.
 ---
@@ -29,10 +29,18 @@ La desviación estándar muestral es **9,15**: un repartidor típico queda a uno
 
 Con 11 grados de libertad, t = 2,201, así que el margen es **± 5,81** y el intervalo al 95 % va de **75,7 a 87,3**. Al 99 % se amplía a 73,3 – 89,7; al 90 % se estrecha a 76,8 – 86,2.
 
+### Comparativa de intervalos de confianza (n = 12 · media 81,5 · EE 2,64)
+| Nivel de confianza | Valor crítico t (gl = 11) | Margen de error | Intervalo estimado |
+| --- | --- | --- | --- |
+| 90 % | 1,796 | ± 4,74 | 76,8 – 86,2 |
+| 95 % | 2,201 | ± 5,81 | 75,7 – 87,3 |
+| 99 % | 3,106 | ± 8,20 | 73,3 – 89,7 |
+
 ## tips | Consejos
 - Usa la opción de muestra salvo que tengas a todos los individuos. Dividir entre n − 1 corrige el sesgo de estimar la media con los mismos datos.
 - Para reducir el margen a la mitad necesitas unas cuatro veces más datos.
 - Si un valor extremo arrastra la media, informa mejor de la mediana y el rango intercuartílico.
+- Si estás calculando calificaciones ponderadas o la nota necesaria para aprobar, prueba también la [calculadora de nota media y examen final](/es/calculadora-nota-media-examen-final/).
 
 ## faq | Preguntas frecuentes
 ### ¿Qué significa un intervalo de confianza del 95 %?
@@ -43,3 +51,9 @@ Porque la dispersión real se desconoce y se estima. Con más de 30 datos, t se 
 
 ### ¿Puedo usar coma decimal?
 Sí, «7,5» se lee como 7,5. Separa entonces los valores con espacios o punto y coma.
+
+### ¿Cuál es la diferencia entre desviación estándar muestral y poblacional?
+La desviación muestral (s) divide entre n − 1 para corregir el sesgo que aparece al estimar la media a partir de los mismos datos recogidos; es la opción correcta en encuestas y experimentos. La poblacional (σ) divide entre n y solo se usa cuando dispones de todos los individuos del grupo completo.
+
+### ¿Cómo puedo reducir el margen de error del intervalo de confianza?
+El error estándar disminuye según la raíz cuadrada del tamaño de la muestra (s ÷ √n). Por eso, para reducir el margen de error a la mitad hace falta multiplicar los datos por cuatro; otra opción es bajar el nivel de confianza (por ejemplo, del 99 % al 95 %), asumiendo algo menos de certeza.
