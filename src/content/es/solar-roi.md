@@ -1,6 +1,6 @@
 ---
-title: Rentabilidad de placas solares | CalcuDay
-description: ¿En cuántos años se amortizan las placas solares? Calcula el ahorro a 25 años y la TIR con autoconsumo, compensación de excedentes, pérdida de rendimiento y subida de la luz.
+title: Calcula la rentabilidad de placas solares | CalcuDay
+description: ¿Cuánto ahorrarás con placas solares? Calcula el tiempo de amortización, la ganancia neta a largo plazo y la rentabilidad anual (TIR) de tu inversión.
 h1: Calculadora de rentabilidad de placas solares
 lead: Instalar placas en el tejado es una inversión a largo plazo. Comprueba en qué año empiezas a ganar dinero y cuánto influye aprovechar la energía mientras la produces.
 ---
@@ -30,10 +30,19 @@ Con una subida de la luz del 2 % anual y una pérdida del 0,5 % de rendimiento, 
 
 Si sube el autoconsumo al 70 % poniendo lavadora y lavavajillas a mediodía, la amortización baja a unos 5 años y 5 meses.
 
+### Impacto del autoconsumo en la amortización (5 kWp · 7.800 € · 25 años)
+| Autoconsumo | Ahorro año 1 | Periodo de amortización | Ganancia neta a 25 años | TIR estimada |
+| --- | --- | --- | --- | --- |
+| 30 % | 807 € | 9 años y 1 mes | 16.222 € | 10,6 % |
+| 50 % | 1.101 € | 6 años y 9 meses | 25.065 € | 14,9 % |
+| 70 % | 1.396 € | 5 años y 5 meses | 33.907 € | 19,0 % |
+| 85 % | 1.617 € | 4 años y 8 meses | 40.539 € | 22,0 % |
+
 ## tips | Consejos
 - Pide al menos tres presupuestos y compara el precio por vatio instalado.
 - Pregunta en tu ayuntamiento por la bonificación del IBI y del ICIO para autoconsumo.
 - Cuenta con cambiar el inversor una vez en la vida de la instalación.
+- Para completar tu estudio energético, usa la [calculadora de consumo eléctrico de electrodomésticos](/es/calculadora-consumo-electrico-electrodomesticos/), compara el gasto de un [coche eléctrico frente a gasolina](/es/calculadora-coche-electrico-vs-gasolina/) y calcula tu cubierta en la [calculadora de pendiente de tejado](/es/calculadora-pendiente-tejado/).
 
 ## faq | Preguntas frecuentes
 ### ¿Qué producción por kWp uso?
@@ -44,3 +53,9 @@ La comercializadora descuenta de tu factura cada kWh vertido a un precio pactado
 
 ### ¿Merece la pena una batería?
 Sube el autoconsumo, pero su coste alarga la amortización. Pruébala sumando su precio y elevando el porcentaje de autoconsumo.
+
+### ¿Por qué el autoconsumo acelera tanto la amortización?
+Porque cada kWh que consumes directamente de tus placas te ahorra el precio íntegro de la tarifa eléctrica (por ejemplo, 0,25 €/kWh), mientras que el kWh vertido a la red suele compensarse solo a unos céntimos (0,04–0,08 €/kWh). Desplazar lavadora, termo o carga del coche a horas de sol multiplica la rentabilidad real.
+
+### ¿Cuánto influye la subida anual del precio de la luz en la TIR?
+Cuando la electricidad encarece año tras año, el valor económico de cada kWh autoproducido también sube. Por eso una subida moderada del 2 % al 3 % anual mejora notablemente el ahorro acumulado a 25 años y acorta el tiempo de recuperación.
