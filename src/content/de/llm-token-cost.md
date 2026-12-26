@@ -1,6 +1,6 @@
 ---
 title: LLM-Token- & API-Kostenrechner | CalcuDay
-description: Berechnen Sie die monatlichen KI-API-Kosten aus Token pro Anfrage und Anfragevolumen. GPT, Claude, Gemini und DeepSeek im direkten Preisvergleich, inklusive Cache- und Batch-Rabatt.
+description: Monatliche KI-API-Kosten aus Token und Anfragevolumen berechnen. GPT, Claude, Gemini und DeepSeek im Vergleich, inklusive Cache- und Batch-Rabatt.
 h1: KI-LLM Token- & API-Kostenrechner
 lead: Beschreiben Sie eine typische Anfrage und wie oft sie läuft. Der Rechner bepreist genau diese Last für 32 aktuelle Modelle von OpenAI, Anthropic, Google, xAI, Mistral, Alibaba, DeepSeek, Amazon und Meta – bevor die erste Rechnung kommt.
 ---
@@ -29,10 +29,19 @@ Mit Claude Sonnet 5.5 (2 $ Eingabe / 10 $ Ausgabe je Million) kostet eine Anfrag
 
 Liegt die Hälfte des Prompts im Cache, sinkt der Betrag auf **669 $**; per Batch-API halbiert er sich auf **420 $**. Dieselbe Last kostet mit Opus 5.5 rund 1.680 $ und mit dem günstigsten Modell, Ministral 3 8B, nur 34,20 $.
 
+### Einfluss von Prompt-Cache und Batch-API (60.000 Anfragen/Monat, Claude Sonnet 5.5)
+| Abrechnungsart | Kosten / Anfrage | Kosten / 1.000 Anfragen | Monatskosten | Ersparnis |
+| --- | --- | --- | --- | --- |
+| Standard (ohne Cache) | 0,0140 $ | 14,00 $ | 840,00 $ | — |
+| 50 % Prompt im Cache (0,10 $/M) | 0,0112 $ | 11,15 $ | 669,00 $ | −20,4 % |
+| Batch-API / Nebenzeit (−50 %) | 0,0070 $ | 7,00 $ | 420,00 $ | −50,0 % |
+| 50 % Cache + Batch-API | 0,0056 $ | 5,58 $ | 334,50 $ | −60,2 % |
+
 ## tips | So sparen Sie Token-Kosten
 - Kürzen Sie zuerst die Antworten. Ein eingespartes Ausgabe-Token wiegt drei bis sechs Eingabe-Token auf.
 - Stellen Sie lange, gleichbleibende Prompt-Teile an den Anfang und halten Sie sie zeichengenau identisch – nur so greift der Cache.
 - Leiten Sie einfache Fälle an ein kleines Modell und nur schwierige an das große. Oft sinken die Kosten damit um zwei Drittel.
+- Wenn Sie eine API mit dem Betrieb eigener GPUs vergleichen möchten, nutzen Sie den [GPU-VRAM-Rechner für LLMs](/de/gpu-vram-rechner-llm/). Ergänzend helfen der [SaaS-Rechner für Churn, LTV & Bewertung](/de/saas-churn-ltv-bewertung-rechner/) und der [Video-Bitraten- und Speicherrechner](/de/video-bitrate-speicher-rechner/).
 
 ## faq | Häufige Fragen
 ### Wie viele Token hat ein deutsches Wort?
@@ -46,3 +55,9 @@ Nein. Es sind Netto-Listenpreise in US-Dollar. Für Firmen in der EU kommt je na
 
 ### Wie aktuell sind die Preise?
 Sie stammen von den offiziellen Preisseiten zum angezeigten Datum. Anbieter ändern Tarife häufig, prüfen Sie vor großen Projekten nach.
+
+### Wann lohnt sich Prompt-Caching wirklich?
+Sobald derselbe lange Präfix — etwa Systemprompt, Wissensbasis oder Beispiele — in vielen zeitlich nahen Anfragen unverändert mitgeschickt wird. Im Beispiel mit 3.000 Eingabe-Token spart bereits ein Cache-Anteil von 50 % rund 171 $ pro Monat ohne Qualitätsverlust.
+
+### Ändern sich die Preise bei sehr langen Prompts?
+Ja, einige Modelle wechseln oberhalb einer bestimmten Eingabelänge in eine teurere Preisstufe (etwa ab 100.000 oder 200.000 Token). Prüfen Sie deshalb, ob sich lange Dokumente vorab kürzen oder per Retrieval gezielt filtern lassen.
