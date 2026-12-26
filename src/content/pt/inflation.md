@@ -24,10 +24,20 @@ Com inflação média de **4,5% ao ano**, uma cesta que hoje custa **R$ 1.000** 
 
 Aplicado a **11% ao ano**, o mesmo dinheiro tem juro real de **6,2% ao ano** e chega a valer uns **R$ 1.828 em dinheiro de hoje**. No ritmo de 4,5%, o dinheiro parado perde metade do valor em cerca de **15 anos e 9 meses**.
 
+### Perda do poder de compra de R$ 1.000 ao longo do tempo
+| Inflação anual | Cesta de R$ 1.000 em 10 anos | Poder de compra (10 anos) | Poder de compra (20 anos) | Tempo para cair pela metade |
+| --- | ---: | ---: | ---: | ---: |
+| 3,0% | R$ 1.344 | R$ 744 | R$ 554 | 23 anos e 5 meses |
+| 4,5% | R$ 1.553 | R$ 644 | R$ 415 | 15 anos e 9 meses |
+| 6,0% | R$ 1.791 | R$ 558 | R$ 312 | 11 anos e 11 meses |
+| 8,0% | R$ 2.159 | R$ 463 | R$ 215 | 9 anos e 0 meses |
+| 10,0% | R$ 2.594 | R$ 386 | R$ 149 | 7 anos e 3 meses |
+
 ## tips | Dicas
 - Desconte o imposto de renda: o juro real líquido de um CDB é menor que o bruto. LCI, LCA e a poupança são isentas para pessoa física.
 - O Tesouro IPCA+ garante um juro real fixo acima da inflação se levado até o vencimento.
 - A meta de inflação do Banco Central é de 3%, mas o IPCA passou dela em vários anos recentes; faça um cenário pessimista.
+- Planeje o restante das finanças com ferramentas relacionadas: simule aportes de longo prazo na [Calculadora de Juros Compostos](/pt/calculadora-juros-compostos/), defina objetivos na [Calculadora de Meta de Poupança](/pt/calculadora-meta-poupanca/) e compare moradia em [Alugar ou Comprar Imóvel](/pt/alugar-ou-comprar-imovel/).
 
 ## faq | Perguntas frequentes
 ### Qual inflação devo usar?
@@ -41,3 +51,9 @@ A calculadora projeta para frente com uma média. Para o passado, use a inflaç�
 
 ### Por que não basta subtrair a inflação da taxa?
 Porque os efeitos se multiplicam. A equação de Fisher dá o valor exato, e a diferença cresce quando as taxas são altas.
+
+### Quanto tempo leva para o dinheiro parado perder metade do valor?
+Pela regra prática dos 70, divida 70 pela inflação anual em porcentagem (por exemplo, 70 ÷ 4,5 ≈ 15,6 anos). Para o resultado exato exibido na calculadora, divide-se ln 2 por ln(1 + inflação).
+
+### Como calcular o preço futuro de um produto ou cesta de compras?
+Multiplique o valor atual por (1 + inflação anual) elevado ao número de anos. Com 4,5% de IPCA ao ano, uma compra de R$ 1.000 hoje passa a custar R$ 1.553 daqui a 10 anos.
