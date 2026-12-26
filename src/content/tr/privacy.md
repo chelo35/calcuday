@@ -1,6 +1,6 @@
 ---
 title: Gizlilik Politikası | CalcuDay
-description: CalcuDay'in hangi verileri işlediği, Google AdSense çerezlerinin nasıl kullanıldığı, kişiselleştirilmiş reklamların nasıl kapatılacağı ve KVKK ile GDPR kapsamındaki haklarınız.
+description: CalcuDay hesaplamaları cihazınızda yerel olarak yapar. Verileriniz sunucuya iletilmez; Google AdSense çerezleri ve KVKK/GDPR haklarınız hakkında bilgi alın.
 h1: Gizlilik politikası
 ---
 **Son güncelleme: 10 Aralık 2026**
