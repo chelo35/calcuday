@@ -1,7 +1,7 @@
 ---
-title: Calcul écart type et confiance | CalcuDay
-description: Collez une série de nombres et obtenez moyenne, médiane, quartiles, écart type d'échantillon ou de population, erreur type et intervalle de confiance à 90, 95 ou 99 %.
-h1: Écart type et intervalle de confiance
+title: Calcul d'écart type et intervalle de confiance | CalcuDay
+description: Calculez l'intervalle de confiance (90 %, 95 %, 99 %), l'écart type et la moyenne. Collez vos données pour obtenir l'erreur type et les quartiles.
+h1: Calcul d'écart type et d'intervalle de confiance
 lead: Deux classes peuvent avoir la même moyenne et des profils très différents. Collez vos données pour mesurer leur dispersion et la précision avec laquelle elles estiment la vraie moyenne.
 ---
 ## how | Mode d'emploi
@@ -29,10 +29,18 @@ L'écart type d'échantillon atteint **9,15** points ; une copie s'écarte donc 
 
 Avec 11 degrés de liberté, t = 2,201 : la marge est de **± 5,81** et l'intervalle à 95 % va de **75,7 à 87,3**. À 99 %, il s'élargit à 73,3 – 89,7 ; à 90 %, il se resserre à 76,8 – 86,2.
 
+### Comparatif des intervalles de confiance (n = 12 · moyenne 81,5 · ET 2,64)
+| Niveau de confiance | Valeur critique t (dl = 11) | Marge d'erreur | Intervalle estimé |
+| --- | --- | --- | --- |
+| 90 % | 1,796 | ± 4,74 | 76,8 – 86,2 |
+| 95 % | 2,201 | ± 5,81 | 75,7 – 87,3 |
+| 99 % | 3,106 | ± 8,20 | 73,3 – 89,7 |
+
 ## tips | Conseils
 - Gardez le mode échantillon sauf si vous avez mesuré chaque individu. Le n − 1 corrige le biais lié à l'estimation de la moyenne.
 - Pour diviser la marge par deux, il faut environ quatre fois plus de données.
 - Une valeur extrême isolée ? Présentez plutôt la médiane et l'écart interquartile.
+- Pour calculer une moyenne pondérée ou la note nécessaire à l'examen, utilisez notre outil de [moyenne pondérée et note visée](/fr/calcul-moyenne-ponderee-note-examen/).
 
 ## faq | Questions fréquentes
 ### Que signifie un intervalle de confiance à 95 % ?
@@ -43,3 +51,9 @@ Parce que la dispersion réelle est inconnue et estimée. Au-delà d'une trentai
 
 ### Les virgules décimales sont-elles acceptées ?
 Oui, « 12,5 » est lu comme 12,5. Séparez alors les valeurs par des espaces ou des points-virgules.
+
+### Comment importer une colonne depuis Excel ?
+Copiez directement la colonne depuis Excel ou Google Sheets et collez-la dans la zone de saisie. Les retours à la ligne, espaces et points-virgules sont reconnus automatiquement comme séparateurs.
+
+### Quelle différence entre écart type d'échantillon et de population ?
+L'écart type d'échantillon (s) divise par n − 1 pour corriger le biais lié au fait que la moyenne est estimée sur les mêmes données ; c'est le mode adapté aux sondages et mesures partielles. L'écart type de population (σ) divise par n et ne sert que si vous possédez l'intégralité des individus.
