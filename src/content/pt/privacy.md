@@ -1,6 +1,6 @@
 ---
 title: Política de Privacidade | CalcuDay
-description: Quais dados o CalcuDay trata, como os cookies do Google AdSense são usados, como desativar anúncios personalizados e quais são seus direitos pela LGPD e pelo GDPR.
+description: Entenda como protegemos sua privacidade. Veja como o Google AdSense usa cookies e como você pode exercer seus direitos conforme a LGPD e o GDPR.
 h1: Política de privacidade
 ---
 **Última atualização: 10 de dezembro de 2026**
