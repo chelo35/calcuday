@@ -30,10 +30,19 @@ Un **modèle 70B en FP16** occupe **140 Go** rien que pour ses poids. Un context
 
 Pour 32 utilisateurs simultanés, chacun a son propre cache KV : il faut alors 248 Go, donc quatre cartes.
 
+### Comparatif mémoire et coût H100 (modèle 70B, contexte 8 192 tokens, marge 10 %)
+| Configuration | Poids | Cache KV | Total (+10 %) | H100 (80 Go) | Coût mensuel (730 h) |
+| --- | --- | --- | --- | --- | --- |
+| 70B FP16 · 1 utilisateur | 140 Go | 2,7 Go | 157 Go | 2 cartes | 5 095 $ |
+| 70B FP8 · 1 utilisateur | 70 Go | 2,7 Go | 80 Go | 1 carte | 2 548 $ |
+| 70B INT4 · 1 utilisateur | 39,2 Go | 2,7 Go | 46,1 Go | 1 carte | 2 548 $ |
+| 70B FP16 · 32 utilisateurs | 140 Go | 86,4 Go | 249 Go | 4 cartes | 10 191 $ |
+
 ## tips | Bonnes pratiques
 - Gardez de la marge : les serveurs d’inférence réservent de la mémoire pour regrouper les requêtes, et une carte pleine à 98 % refusera les longs prompts.
 - Essayez le FP8 avant l’INT4. Il divise la mémoire par deux avec une perte de qualité minime ; l’INT4 peut dégrader le raisonnement des petits modèles.
 - Avec beaucoup d’utilisateurs, le cache KV domine : cache en FP8, contextes plus courts ou paged attention libèrent plus que des cartes plus grosses.
+- Pour comparer la location de GPU avec une facturation à l’usage, utilisez le [calculateur coût tokens LLM et API](/fr/calculateur-cout-tokens-llm-api/). Pour modéliser la rentabilité d’un produit IA ou le stockage média associé, voyez aussi le [calculateur SaaS (churn, LTV et valorisation)](/fr/calculateur-saas-churn-ltv-valorisation/) et le [calculateur débit vidéo et stockage](/fr/calculateur-debit-video-stockage/).
 
 ## faq | Questions fréquentes
 ### Peut-on faire tourner un modèle 8B sur une carte grand public ?
@@ -47,3 +56,9 @@ Le plus souvent. LoRA gèle le modèle de base et n’entraîne que de petits ad
 
 ### La vitesse en tokens est-elle exacte ?
 Non, c’est un plafond théorique qui ignore calcul, interconnexion et logiciel. En pratique, un utilisateur obtient souvent 50 à 80 % de cette valeur.
+
+### Comment le cache KV fait-il exploser la VRAM avec plusieurs utilisateurs ?
+Chaque conversation active maintient son propre cache KV proportionnel à la longueur du contexte et au nombre de couches du modèle. Sur un 70B en contexte 8 192 tokens, passer de 1 à 32 utilisateurs simultanés fait grimper le cache KV de 2,7 Go à environ 86 Go, ce qui oblige à doubler le nombre de H100.
+
+### Quelle précision choisir entre FP16, FP8 et INT4 ?
+Le FP16 sert de référence sans perte, mais coûte cher en mémoire. Le FP8 offre aujourd’hui le meilleur compromis sur les GPU récents (H100, H200) : moitié moins de VRAM pour une qualité quasiment inchangée. L’INT4 devient précieux sur des cartes à 24 Go ou 48 Go, en acceptant une légère dégradation possible sur les raisonnements complexes.
