@@ -26,10 +26,21 @@ With **3% average inflation**, a basket that costs **$1,000 today** will cost ab
 
 If the money sits in a savings account paying **4%**, the real return is about **1% a year** and the balance is worth roughly **$1,101 in today’s money** after ten years. At 3% inflation, cash loses half its value in about **23 years and 5 months**.
 
+### How fast inflation erodes $1,000 of purchasing power
+| Annual inflation | Same basket in 10 years | Value of $1,000 cash (10 yr) | Value of $1,000 cash (20 yr) | Time to halve value |
+| --- | ---: | ---: | ---: | ---: |
+| 2% | $1,219 | $820 | $673 | 35 yr 0 mo |
+| 3% | $1,344 | $744 | $554 | 23 yr 5 mo |
+| 4% | $1,480 | $676 | $456 | 17 yr 8 mo |
+| 5% | $1,629 | $614 | $377 | 14 yr 2 mo |
+| 7% | $1,967 | $508 | $258 | 10 yr 3 mo |
+| 10% | $2,594 | $386 | $149 | 7 yr 3 mo |
+
 ## tips | Tips to protect your money
 - Keep only an emergency fund in cash; money you will not need for years usually belongs in assets that historically beat inflation.
 - Inflation-linked bonds such as US TIPS or I Bonds adjust the principal to official inflation.
 - Your personal inflation can differ from the official index. Rent, childcare and insurance often rise faster than the average.
+- Put inflation alongside your wider plan: model long-term growth with the [Compound Interest Calculator](/compound-interest-calculator/), set inflation-aware targets in the [Savings Goal Calculator](/savings-goal-calculator/), and compare fixed housing costs using the [Rent vs Buy Calculator](/rent-vs-buy-calculator/).
 
 ## faq | Inflation questions
 ### Which inflation rate should I use?
@@ -43,3 +54,9 @@ This tool projects forward with an average rate. To look back, enter the average
 
 ### Why does the “halving” time matter?
 It makes inflation tangible. At 7% inflation money halves in about ten years; at 2% it takes about 35.
+
+### What is the formula for future prices and money over time?
+Multiply today's price by (1 + inflation rate) raised to the number of years. For example, at 3% inflation over 10 years, $1,000 × 1.03^10 equals $1,344. The same math works in any currency, whether US dollars, pounds, or euros.
+
+### How can I estimate how quickly my money will lose half its value?
+For a quick mental check, divide 70 by the annual inflation percentage (for example, 70 ÷ 3 ≈ 23 years). For the exact figure used in the calculator, divide the natural log of 2 by the natural log of (1 + inflation rate).
