@@ -1,6 +1,6 @@
 ---
-title: GPA & Final Grade Calculator | CalcuDay
-description: Calculate your credit-weighted GPA on a 4.0, 100-point, 20-point, 10-point or German scale, and find the exact final exam score you need for a target grade or to pass.
+title: Overall GPA & Final Grade Calculator | CalcuDay
+description: Find your weighted GPA and the final exam percentage required to hit your goal. Supports 4.0, 100-point, and international grading scales.
 h1: GPA & Final Exam Grade Calculator
 lead: Two questions every term: where does my GPA stand, and what do I have to score on the final? Enter your courses and your current class grade to answer both.
 ---
@@ -27,10 +27,27 @@ In calculus the student currently has **82 %**, the final is worth **25 %** and 
 
 A perfect final would lift the class grade to 86.5, so every point counts.
 
+### Common US percentage to 4.0 GPA conversion table
+Exact cutoffs vary by school, especially for plus and minus grades, so treat this table as a standard reference:
+
+| Letter grade | Typical percentage | 4.0 scale points |
+| --- | ---: | ---: |
+| A | 93–100% | 4.0 |
+| A− | 90–92% | 3.7 |
+| B+ | 87–89% | 3.3 |
+| B | 83–86% | 3.0 |
+| B− | 80–82% | 2.7 |
+| C+ | 77–79% | 2.3 |
+| C | 73–76% | 2.0 |
+| C− | 70–72% | 1.7 |
+| D | 60–69% | 1.0 |
+| F | Below 60% | 0.0 |
+
 ## tips | Tips
 - Enter grade points, not letters: A = 4.0, A− = 3.7, B+ = 3.3, B = 3.0 and so on. Check your school's table, as some give A+ 4.3.
 - Pass/fail courses usually do not count toward GPA. Leave their credits empty.
 - If the needed score is above 100, ask about extra credit or a curve before the exam, not after.
+- Analyzing curved exam scores or class averages? Use the [Standard Deviation & Confidence Interval Calculator](/standard-deviation-confidence-interval-calculator/) to see where a score sits relative to the mean.
 
 ## faq | FAQ
 ### Is this my cumulative or semester GPA?
@@ -41,3 +58,9 @@ Yes. Enter the weighted points (for example 5.0 for an A in an AP course) and ch
 
 ### What if my class uses points instead of percentages?
 Convert your current standing to a percentage first, or use the 0–100 scale with points that add up to 100.
+
+### What is an 86.5% grade on a 4.0 GPA scale?
+On most standard US college scales, 86.5% falls right between a B (3.0, typically 83–86%) and a B+ (3.3, typically 87–89%). Schools that round 86.5% up to 87% record it as a 3.3; schools that do not round record it as a 3.0.
+
+### How are final exam grades calculated into a course percentage?
+Multiply your current class percentage by the remaining weight (1 minus the final exam weight), then add your final exam score multiplied by the final exam weight. For example, an 82% going into a 25% final worth 94% gives (82 × 0.75) + (94 × 0.25) = 85%.
