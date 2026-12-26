@@ -25,10 +25,20 @@ Suppose you borrow **$350,000 at 6.8% for 30 years**. The required payment is **
 
 Now add **$250 per month** on top and keep the term-shortening option. Total interest falls to roughly **$335,348**, a saving of about **$136,078 (28.9%)**. The loan is cleared after 271 payments, which means you are debt-free **7 years and 5 months earlier**. The balance chart shows the two paths drifting apart from the very first year.
 
+### Extra monthly payment impact ($350,000 at 6.8%, 30 years)
+| Extra per month | Payments | Total interest | Interest saved | Time shaved off |
+| --- | ---: | ---: | ---: | ---: |
+| $0 (scheduled) | 360 | $471,426 | $0 | — |
+| $100 | 317 | $403,687 | $67,739 | 3 yr 7 mo |
+| $250 | 271 | $335,348 | $136,078 | 7 yr 5 mo |
+| $500 | 221 | $264,478 | $206,948 | 11 yr 7 mo |
+| $1,000 | 165 | $188,512 | $282,914 | 16 yr 3 mo |
+
 ## tips | Three tips before you overpay
 - Check your contract for a prepayment penalty or an annual cap on overpayments. Many lenders allow a set percentage per year for free.
 - An emergency fund comes first. Money paid into a mortgage is hard to get back quickly, so keep three to six months of expenses in cash before prepaying.
 - Compare the mortgage rate with what your savings could safely earn. When the loan rate is clearly higher, prepaying is a guaranteed, tax-free “return” equal to that rate.
+- Weigh related decisions before locking in: compare owning against renting with the [Rent vs Buy Calculator](/rent-vs-buy-calculator/), model a one-off lump sum in the [Loan Early Repayment Calculator](/loan-early-repayment-calculator/), or clear higher-APR cards first with the [Debt Payoff Calculator](/debt-payoff-calculator/).
 
 ## faq | Mortgage questions people ask
 ### Is it better to shorten the term or lower the payment?
@@ -42,3 +52,9 @@ With an annuity loan every payment is the same. With a linear loan you repay an 
 
 ### Why does my bank quote a different payment?
 Lenders may round differently, add fees into the loan, use a daily interest method, or show the APR rather than the nominal rate. Use the nominal rate from your loan offer for the closest match.
+
+### How can I model biweekly mortgage payments?
+Making half a payment every two weeks adds up to 26 half-payments, or 13 full monthly payments per year. You can model that easily by adding one-twelfth of your regular monthly payment (about $190 in the $350,000 example) into the extra monthly payment field.
+
+### Will extra payments reduce my total interest right away?
+Yes. Because mortgage interest is calculated each month on the remaining principal balance, every extra dollar paid directly toward principal stops accruing interest for the rest of the loan term. In the $350,000 example above, even $100 extra per month saves $67,739 in interest.
