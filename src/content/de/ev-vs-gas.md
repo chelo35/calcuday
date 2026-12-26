@@ -1,5 +1,5 @@
 ---
-title: Elektroauto vs. Benziner – 5 Jahre | CalcuDay
+title: Rechner: Elektroauto vs. Benziner (5 Jahre) | CalcuDay
 description: Laden an der Wallbox, DC-Schnellladen und Tanken über fünf Jahre verglichen. Mit Mehrpreis des E-Autos, Wartungsersparnis, Ladeverlusten und Break-even.
 h1: Elektroauto oder Benziner? Kostenvergleich über 5 Jahre
 lead: Ob sich ein E-Auto rechnet, hängt vor allem davon ab, wo Sie laden. Vergleichen Sie Haushaltsstrom, Schnelllader und Benzin mit Ihren eigenen Preisen und sehen Sie, wann der höhere Kaufpreis wieder drin ist.
@@ -29,10 +29,19 @@ Bei 80 % Heimladen zahlt er im ersten Jahr **1.139 €** für Strom statt **1.83
 
 Das E-Auto ist **3.000 € teurer**, spart aber jährlich 300 € Wartung. Der Mehrpreis ist nach **2 Jahren und 11 Monaten** eingespielt, nach fünf Jahren bleibt ein Vorteil von **2.209 €**. Wer ausschließlich am Schnelllader tankt, liegt dagegen nach fünf Jahren rund 531 € hinten.
 
+### Kostenvergleich über 5 Jahre (15.000 km/Jahr, Energiepreis +3 %/Jahr)
+| Szenario (Laden / Kraftstoff) | Kosten / 100 km (Jahr 1) | Energie (Jahr 1) | Energie (5 Jahre) | Mehrpreis − Wartung | Vergleichswert |
+| --- | --- | --- | --- | --- | --- |
+| 100 % Heimladen (0,36 €/kWh) | 6,73 € | 1.010 € | 5.361 € | +1.500 € | 6.861 € |
+| 80 % Heim / 20 % DC-Schnell | 7,59 € | 1.139 € | 6.046 € | +1.500 € | 7.546 € |
+| 100 % Schnelllader (0,59 €/kWh) | 11,03 € | 1.655 € | 8.786 € | +1.500 € | 10.286 € |
+| Benziner (7,0 L/100 km, 1,75 €/L) | 12,25 € | 1.838 € | 9.756 € | — | 9.756 € |
+
 ## tips | Tipps zum Sparen
 - Ein dynamischer Stromtarif oder PV-Strom vom eigenen Dach senkt den Heimladepreis oft deutlich unter 0,30 €.
 - Ladekarten mit Grundgebühr lohnen sich erst, wenn Sie regelmäßig unterwegs laden.
 - Rechnen Sie auch den Wiederverkaufswert mit ein. Der Rechner betrachtet nur Energie, Wartung und Mehrpreis.
+- Für weitere Energie- und Ladeplanungen helfen der [Stromverbrauchsrechner für Haushaltsgeräte](/de/stromverbrauch-rechner-geraete/), der [Photovoltaik-Amortisationsrechner](/de/photovoltaik-rechner-amortisation/) und der [Rechner für Kabelquerschnitt und Spannungsfall](/de/kabelquerschnitt-spannungsfall-rechner/).
 
 ## faq | Häufige Fragen
 ### Warum ist Schnellladen so teuer?
@@ -43,3 +52,9 @@ Nein. E-Autos sind in Deutschland bis 2030 von der Kfz-Steuer befreit. Tragen Si
 
 ### Welcher Verbrauch ist realistisch?
 Kompakte E-Autos brauchen 15–18 kWh, SUVs 19–24 kWh pro 100 km, im Winter etwa 20 % mehr.
+
+### Warum werden Ladeverluste von rund 10 % eingerechnet?
+Beim Wechsel von Wechselstrom aus dem Netz zu Gleichstrom im Akku geht ein Teil der Energie als Wärme verloren. Diese Verluste erscheinen auf der Stromrechnung, stehen aber nicht zum Fahren bereit — bei 17 kWh/100 km Verbrauch bezahlen Sie daher effektiv knapp 18,7 kWh/100 km am Zähler.
+
+### Ab wie vielen Kilometern pro Jahr lohnt sich ein Elektroauto?
+Je höher die jährliche Fahrleistung, desto schneller gleicht die Ersparnis pro Kilometer den höheren Kaufpreis aus. Mit überwiegendem Heimladen und 3.000 € Mehrpreis liegt der Break-even auf fünf Jahre meist bereits zwischen etwa 9.000 und 13.000 Kilometern jährlich.
