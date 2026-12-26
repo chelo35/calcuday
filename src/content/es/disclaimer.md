@@ -1,6 +1,6 @@
 ---
 title: Descargo de responsabilidad | CalcuDay
-description: Los resultados de CalcuDay son solo informativos y no constituyen asesoramiento financiero, legal ni técnico. Conoce los límites de nuestras calculadoras de finanzas, obra y energía.
+description: Los resultados de CalcuDay son solo informativos: no constituyen asesoramiento financiero, legal ni técnico. Límites de nuestras calculadoras online.
 h1: Descargo de responsabilidad
 ---
 **Los resultados son solo informativos y no constituyen asesoramiento financiero, legal ni de ingeniería.**
