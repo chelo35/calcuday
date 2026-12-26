@@ -1,6 +1,6 @@
 ---
 title: GPU-VRAM-Rechner für LLMs & Cloud | CalcuDay
-description: Wie viel GPU-Speicher braucht ein 7B- oder 70B-Modell in FP16, FP8 oder INT4? Anzahl A100/H100/H200, monatliche Cloud-Kosten und geschätzte Token-Geschwindigkeit.
+description: Wie viel VRAM braucht ein LLM in FP16, FP8 oder INT4? Finden Sie die passende GPU, berechnen Sie die Anzahl der Karten und die monatlichen Cloud-Kosten.
 h1: KI-GPU-VRAM- & Cloud-Server-Rechner
 lead: Modellgröße, Genauigkeit und Kontextlänge wählen – und sofort sehen, wie viel Grafikspeicher ein Sprachmodell belegt, wie viele GPUs nötig sind und was die Miete im Monat kostet.
 ---
@@ -30,10 +30,19 @@ Bei 3,49 $ pro GPU-Stunde und Dauerbetrieb (730 Stunden) ergibt das **5.095 $ im
 
 Sollen 32 Nutzer parallel arbeiten, braucht jeder seinen eigenen KV-Cache – der Bedarf klettert auf 248 GB, also vier Karten.
 
+### Vergleich: 70B-Modell auf H100 (8.192 Token Kontext, 10 % Reserve)
+| Konfiguration | Gewichte | KV-Cache | Gesamt (+10 %) | H100 (80 GB) | Monatskosten (730 h) |
+| --- | --- | --- | --- | --- | --- |
+| 70B FP16 · 1 Nutzer | 140 GB | 2,7 GB | 157 GB | 2 Karten | 5.095 $ |
+| 70B FP8 · 1 Nutzer | 70 GB | 2,7 GB | 80 GB | 1 Karte | 2.548 $ |
+| 70B INT4 · 1 Nutzer | 39,2 GB | 2,7 GB | 46,1 GB | 1 Karte | 2.548 $ |
+| 70B FP16 · 32 Nutzer | 140 GB | 86,4 GB | 249 GB | 4 Karten | 10.191 $ |
+
 ## tips | Praxistipps
 - Planen Sie Reserve ein. Inferenz-Server brauchen Platz für Batching; eine zu 98 % volle Karte lehnt längere Prompts ab.
 - Testen Sie FP8 vor INT4. FP8 halbiert den Speicher mit kaum messbarem Qualitätsverlust, INT4 kann kleinen Modellen beim logischen Denken schaden.
 - Bei vielen Nutzern dominiert der KV-Cache. FP8-Cache, kürzere Kontexte oder Paged Attention helfen oft mehr als größere Karten.
+- Zum Kostenvergleich zwischen eigener GPU-Miete und nutzungsbasierter API nutzen Sie den [LLM-Token- und API-Kostenrechner](/de/llm-token-api-kostenrechner/). Ergänzend stehen der [SaaS-Rechner für Churn, LTV & Bewertung](/de/saas-churn-ltv-bewertung-rechner/) und der [Video-Bitraten- und Speicherrechner](/de/video-bitrate-speicher-rechner/) bereit.
 
 ## faq | Häufige Fragen
 ### Läuft ein 8B-Modell auf einer Gaming-Grafikkarte?
@@ -47,3 +56,9 @@ Meist ja. LoRA friert das Basismodell ein und trainiert kleine Adapter; ein 7B-M
 
 ### Wie genau ist die Token-Geschwindigkeit?
 Sie ist eine theoretische Obergrenze ohne Rechen-, Netzwerk- und Software-Verluste. In der Praxis erreicht man für einen Nutzer meist 50–80 % davon.
+
+### Welche GPU eignet sich für ein LLM in der Praxis?
+Für kleine Modelle bis 8B in INT4 oder FP8 reicht oft eine Karte mit 16–24 GB VRAM (z. B. RTX 4090). Ein 70B-Modell benötigt in FP16 zwei H100 mit je 80 GB, während FP8 oder INT4 auf einer einzelnen 80-GB-Karte Platz finden — entscheidend sind Kontextlänge und gleichzeitige Nutzer.
+
+### Wie stark treibt der KV-Cache den Speicherbedarf nach oben?
+Jeder aktive Nutzer belegt einen eigenen KV-Cache, der linear mit Kontextlänge und Nutzerzahl wächst. Bei einem 70B-Modell mit 8.192 Token steigt der KV-Cache von 2,7 GB für einen Nutzer auf über 86 GB bei 32 parallelen Sitzungen.
