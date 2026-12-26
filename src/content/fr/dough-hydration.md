@@ -27,10 +27,20 @@ Il faut **616 g de farine T65**, **419 g d'eau** et **12,3 g de sel**. Avec de l
 
 Pour une pizza napolitaine au levain (quatre pâtons de 250 g, 63 %, 20 % de levain liquide), comptez 543 g de farine, 320 g d'eau, 121 g de levain et 17 g de sel.
 
+### Repères d'hydratation pour 1 000 g de farine
+| Style de pâte | Hydratation | Eau | Sel | Levure sèche (fraîche) | Poids de pâte (avec sèche) |
+| --- | --- | --- | --- | --- | --- |
+| Pizza classique / romaine | 58 % | 580 g | 20 g (2 %) | 5 g (15 g) | 1 605 g |
+| Pizza napolitaine | 63 % | 630 g | 28 g (2,8 %) | 3 g (9 g) | 1 661 g |
+| Baguette de tradition | 68 % | 680 g | 20 g (2 %) | 6 g (18 g) | 1 706 g |
+| Focaccia | 75 % | 750 g | 22 g (2,2 %) | 6 g (18 g) | 1 778 g |
+| Ciabatta | 80 % | 800 g | 20 g (2 %) | 5 g (15 g) | 1 825 g |
+
 ## tips | Conseils
 - Une T80 ou une farine complète boit davantage : partez de 3 à 5 points d'hydratation en plus.
 - Pesez sel et levure au dixième de gramme. Un cube de levure fraîche fait 42 g.
 - Au-delà de 75 %, préférez les rabats au pétrissage et farinez bien le plan de travail.
+- Pour ajuster vos quantités, utilisez notre [convertisseur de levure fraîche et sèche](/fr/convertisseur-levure-fraiche-seche/) et l'outil pour [convertir une recette au nombre de personnes](/fr/convertir-recette-nombre-personnes/).
 
 ## faq | Questions fréquentes
 ### Quelle hydratation pour une baguette ?
@@ -41,3 +51,9 @@ Non, seule l'eau compte. L'huile assouplit la mie mais n'hydrate pas la farine d
 
 ### Comment convertir levure sèche et levure fraîche ?
 Un gramme de levure sèche instantanée équivaut à environ trois grammes de levure fraîche.
+
+### Quelle hydratation choisir avec une farine T80 ou complète ?
+Les farines bises (T80) et complètes absorbent davantage d’eau que la T55 ou la T65. Augmentez généralement l’hydratation de 3 à 5 points par rapport à une recette de farine blanche pour éviter une pâte trop ferme.
+
+### Comment trouver le poids de farine à partir du poids total de pâte ?
+Additionnez tous les pourcentages du boulanger (farine = 100 %, plus hydratation, sel, levure et ajouts éventuels), puis divisez le poids de pâte souhaité par ce total divisé par 100. Chaque autre ingrédient s’obtient ensuite en multipliant cette masse de farine par son pourcentage.
