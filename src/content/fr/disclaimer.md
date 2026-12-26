@@ -1,6 +1,6 @@
 ---
 title: Avertissement – des estimations, pas des conseils | CalcuDay
-description: Les résultats de CalcuDay sont fournis à titre informatif et ne constituent pas un conseil financier, juridique ou technique. Les limites de nos calculateurs finance, travaux et énergie.
+description: Les résultats de CalcuDay sont fournis à titre informatif : ils ne remplacent pas un conseil financier, juridique ou technique. Limites de nos calculateurs.
 h1: Avertissement
 ---
 **Les résultats sont fournis à titre informatif uniquement et ne constituent pas un conseil financier, juridique ou d’ingénierie.**
